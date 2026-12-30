@@ -89,6 +89,7 @@ const server = http.createServer((req, res) => {
 });
 
 const port = Number(process.env.PORT || 4173);
-server.listen(port, '127.0.0.1', () => {
-  console.log('CFI 百宝箱  http://127.0.0.1:' + server.address().port + '/');
+const host = process.env.HOST || '127.0.0.1';
+server.listen(port, host, () => {
+  console.log('CFI 百宝箱  http://' + host + ':' + server.address().port + '/');
 });
