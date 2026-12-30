@@ -1192,7 +1192,7 @@
       if (certInfo && certInfo.notAfter) {
         out.appendChild(T.btn('导出到期日历 .ics', 'btn-ghost btn-sm', () => {
           const dt = certInfo.notAfter.toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
-          const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//WZ Toolbox//PEM//CN',
+          const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//CFI Toolbox//PEM//CN',
             'BEGIN:VEVENT', 'UID:' + fp + '@wz-toolbox', 'DTSTAMP:' + dt, 'DTSTART:' + dt,
             'SUMMARY:证书到期：' + (certInfo.san[0] || certInfo.subject),
             'DESCRIPTION:' + certInfo.subject, 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');

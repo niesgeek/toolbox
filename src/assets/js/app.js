@@ -56,6 +56,7 @@
     $$('[data-star]').forEach((b) => {
       const on = favs.has(b.dataset.star);
       b.classList.toggle('on', on);
+      b.textContent = on ? '★' : '☆';
       b.setAttribute('aria-pressed', String(on));
       b.title = on ? '取消收藏' : '收藏';
     });
@@ -74,11 +75,11 @@
   function toolRowHTML(entry) {
     const t = entry.tool;
     return `<a class="tool-open" href="/${t.slug}/">
-      <span class="tool-idx">${pixelIcon(t.slug)}</span>
+      <span class="tool-idx">${String(entry.idx + 1).padStart(2, '0')}</span>
       <span class="tool-info"><span class="tool-name">${t.name}</span>
       <span class="tool-desc">${t.desc}</span></span>
-      <span class="tool-arrow">→</span></a>
-      <button class="tool-star" data-star="${t.slug}" aria-label="收藏 ${t.name}">★</button>`;
+      <span class="tool-arrow">↗</span></a>
+      <button class="tool-star" data-star="${t.slug}" aria-label="收藏 ${t.name}">☆</button>`;
   }
   function paintPinned() {
     const wrap = $('#pinnedBox');
@@ -88,7 +89,7 @@
     const slugs = (favs.length ? favs : recent).slice(0, 6);
     if (countEl) countEl.textContent = String(favs.length).padStart(2, '0') + ' 件';
     if (!slugs.length) {
-      listEl.innerHTML = '<div class="pin-empty">点任意工具右边的 ★，它会出现在这里。最近用过的工具也会自动记下。</div>';
+      listEl.innerHTML = '<div class="pin-empty">点任意工具右上角的 ☆，它会出现在这里。最近用过的工具也会自动记下。</div>';
       return;
     }
     listEl.innerHTML = slugs.map((s) =>

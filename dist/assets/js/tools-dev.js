@@ -148,7 +148,7 @@
       meta.textContent = '✓ 校验通过 · ' + describe(data) + ' · 输入 ' + T.fmtBytes(byteLen(text)) +
         ' → 输出 ' + T.fmtBytes(byteLen(out.value));
     }
-    const example = '{"name":"WZ 百宝箱","version":"4.0.5","boxes":14,"tools":332,"login":false,"tags":["本地优先","免登录"],"nested":{"a":1,"b":[1,2,3]}}';
+    const example = '{"name":"CFI 百宝箱","version":"4.0.5","boxes":14,"tools":332,"login":false,"tags":["本地优先","免登录"],"nested":{"a":1,"b":[1,2,3]}}';
     const actions = T.h('div', { class: 'row wrap' }, [
       T.btn('格式化', 'btn-primary btn-sm', () => { mode = 'format'; run(); }),
       T.btn('压缩', 'btn-ghost btn-sm', () => { mode = 'minify'; run(); }),
@@ -202,7 +202,7 @@
 
   /* ================= 二维码生成 ================= */
   R.qr = function (root, T) {
-    const inp = T.textarea('输入网址或文字，例如 https://box.wz.org', 4);
+    const inp = T.textarea('输入网址或文字，例如 https://cfi.ccwu.cc', 4);
     const err = T.errorBox();
     const meta = T.h('span', { class: 'hint' });
     let level = 'M';
@@ -275,7 +275,7 @@
           if (canvas.toBlob) canvas.toBlob((b) => b && T.download('qrcode.png', b), 'image/png');
           else T.download('qrcode.png', canvas.toDataURL('image/png'));
         }),
-        T.btn('填入示例', 'btn-ghost btn-sm', () => { inp.value = 'https://box.wz.org'; run(); }),
+        T.btn('填入示例', 'btn-ghost btn-sm', () => { inp.value = 'https://cfi.ccwu.cc'; run(); }),
         T.btn('清空', 'btn-ghost btn-sm', () => { inp.value = ''; run(); inp.focus(); }),
       ]),
       meta,
@@ -289,7 +289,7 @@
     ]));
     root.appendChild(err.el);
     T.onInput([inp, sizeRange, fg, bg], run);
-    inp.value = 'https://box.wz.org'; run();
+    inp.value = 'https://cfi.ccwu.cc'; run();
   };
 
   /* ================= SHA 哈希 ================= */
@@ -374,9 +374,9 @@
     let matchSummary = '';
 
     const TEMPLATES = [
-      ['邮箱', '[\\w.+-]+@[\\w-]+(?:\\.[\\w-]+)+', 'gi', '联系 a@box.wz.org 或 support+dev@example.com'],
+      ['邮箱', '[\\w.+-]+@[\\w-]+(?:\\.[\\w-]+)+', 'gi', '联系 a@cfi.ccwu.cc 或 support+dev@example.com'],
       ['手机号', '1[3-9]\\d{9}', 'g', '客服电话 13800138000，备用 19912345678'],
-      ['URL', 'https?://[^\\s/$.?#].[^\\s]*', 'gi', '见 https://box.wz.org/json 和 http://example.com/a?b=1'],
+      ['URL', 'https?://[^\\s/$.?#].[^\\s]*', 'gi', '见 https://cfi.ccwu.cc/json 和 http://example.com/a?b=1'],
       ['IPv4', '\\b(?:\\d{1,3}\\.){3}\\d{1,3}\\b', 'g', '网关 192.168.1.1，DNS 8.8.8.8，广播 255.255.255.255'],
       ['日期', '\\d{4}[-/]\\d{1,2}[-/]\\d{1,2}', 'g', '发布于 2026-12-30，截止 2027/1/15'],
       ['中文字符', '[\\u4e00-\\u9fa5]+', 'g', 'Hello 百宝箱 world 工具'],
@@ -557,7 +557,7 @@
     const b64url = (obj) => bytesToB64(enc.encode(JSON.stringify(obj)))
       .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
     const example = b64url({ alg: 'HS256', typ: 'JWT' }) + '.' +
-      b64url({ sub: 'user-1001', name: '盒子用户', iss: 'box.wz.org', iat: 1767225600, exp: 1893456000 }) +
+      b64url({ sub: 'user-1001', name: '盒子用户', iss: 'cfi.ccwu.cc', iat: 1767225600, exp: 1893456000 }) +
       '.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c';
     root.appendChild(T.h('div', { class: 'tool-toolbar' }, [
       T.h('div', { class: 'row wrap' }, [
@@ -939,7 +939,7 @@
       () => { if (api) api.run(); });
     const yamlExample = [
       '# 工具盒配置',
-      'name: WZ 百宝箱',
+      'name: CFI 百宝箱',
       'version: 4.0.5',
       'login: false',
       'boxes:',
@@ -953,7 +953,7 @@
       'note: "打开就能用"',
     ].join('\n');
     const jsonExample = JSON.stringify({
-      name: 'WZ 百宝箱', version: '4.0.5', login: false,
+      name: 'CFI 百宝箱', version: '4.0.5', login: false,
       boxes: [{ id: 'net', zh: '网络盒', tools: 20 }],
       tags: ['本地优先', '免登录'],
     }, null, 2);
@@ -1126,7 +1126,7 @@
     }
     const example = [
       '<h1>百宝箱使用指南</h1>',
-      '<p>打开<strong>盒子</strong>，挑一件<em>顺手</em>的工具，<a href="https://box.wz.org">点开就能用</a>。</p>',
+      '<p>打开<strong>盒子</strong>，挑一件<em>顺手</em>的工具，<a href="https://cfi.ccwu.cc">点开就能用</a>。</p>',
       '<h2>特点</h2>',
       '<ul><li>免登录</li><li>本地处理<ul><li>文件不上传</li></ul></li><li>即开即用</li></ul>',
       '<blockquote><p>小工具，大用处。</p></blockquote>',

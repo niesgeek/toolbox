@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Static site generator for the WZ Toolbox replica.
+"""Static site generator for the CFI Toolbox site.
 
 Reads catalog.json, prerenders every page (home / tools index / box pages /
 332 tool pages / prose pages) into ../dist, copies assets, and emits
@@ -14,9 +14,9 @@ from pathlib import Path
 
 SRC = Path(__file__).resolve().parent
 DIST = SRC.parent / "dist"
-VERSION = "1.3.0"
-SITE_NAME = "WZ 百宝箱"
-SITE_DOMAIN = "BOX.WZ.ORG"
+VERSION = "1.3.1"
+SITE_NAME = "CFI 百宝箱"
+SITE_DOMAIN = "CFI.CCWU.CC"
 SITE_URL = "https://cfi.ccwu.cc"
 
 BOXES = json.loads((SRC / "catalog.json").read_text(encoding="utf-8"))
@@ -75,14 +75,14 @@ def pixel(slug):
     return f'<span data-pixel="{esc(slug)}"></span>'
 
 
-def tool_row(box, tool):
+def tool_row(box, tool, idx=0):
     return f"""<div class="tool-row" data-tool="{tool['slug']}" data-box="{box['id']}">
 <a class="tool-open" href="/{tool['slug']}/">
-<span class="tool-idx">{pixel(tool['slug'])}</span>
+<span class="tool-idx">{idx + 1:02d}</span>
 <span class="tool-info"><span class="tool-name">{esc(tool['name'])}</span>
 <span class="tool-desc">{esc(tool['desc'])}</span></span>
-<span class="tool-arrow">→</span></a>
-<button class="tool-star" data-star="{tool['slug']}" aria-label="收藏 {esc(tool['name'])}">★</button>
+<span class="tool-arrow">↗</span></a>
+<button class="tool-star" data-star="{tool['slug']}" aria-label="收藏 {esc(tool['name'])}">☆</button>
 </div>"""
 
 
@@ -91,8 +91,8 @@ def header():
 <header class="site-header"><div class="header-inner">
 <a class="brand" href="/" aria-label="{SITE_DOMAIN} 首页">
 <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></span>
-<span class="brand-text"><span class="brand-name"><span class="brand-box">BOX</span>.WZ.ORG</span>
-<span class="brand-sub">WZ TOOLBOX</span></span></a>
+<span class="brand-text"><span class="brand-name"><span class="brand-box">CFI</span>.CCWU.CC</span>
+<span class="brand-sub">CFI TOOLBOX</span></span></a>
 <nav class="main-nav">
 <a href="/#boxes">工具盒子</a><a href="/tools/">全部工具</a><a href="/#why">为什么是盒子</a>
 <a href="/about/">关于盒子</a><a href="/contact/">联系我们</a>
@@ -112,8 +112,8 @@ def footer():
 <div class="footer-grid">
 <div class="footer-brand">
 <a class="brand" href="/"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></span>
-<span class="brand-text"><span class="brand-name"><span class="brand-box">BOX</span>.WZ.ORG</span>
-<span class="brand-sub">WZ TOOLBOX</span></span></a>
+<span class="brand-text"><span class="brand-name"><span class="brand-box">CFI</span>.CCWU.CC</span>
+<span class="brand-sub">CFI TOOLBOX</span></span></a>
 <p>一只装着小工具的盒子。轻量、克制、打开即用。</p>
 <p>绝大多数工具在浏览器本地处理；联网查询由浏览器直连公开接口。</p>
 </div>
@@ -128,7 +128,7 @@ def footer():
 <a href="mailto:hello@cfi.ccwu.cc">联系 · hello@cfi.ccwu.cc</a></div>
 </div>
 <div class="footer-bottom">
-<span>© 2026 {SITE_DOMAIN} · {SITE_NAME}（复刻学习版）</span>
+<span>© 2026 {SITE_DOMAIN} · {SITE_NAME}</span>
 <span class="links"><a href="/about/">关于我们</a><a href="/privacy/">隐私政策</a>
 <a href="/terms/">服务条款</a><a href="/contact/">联系我们</a><a href="/support/">赞赏</a></span>
 <span class="footer-slogan">OPEN. PICK. DONE.</span>
@@ -183,7 +183,7 @@ def page(title, desc, body, path="/", extra_scripts="", jsonld=""):
 
 
 FAQ_HOME = [
-    ("BOX.WZ.ORG 是什么？",
+    ("CFI.CCWU.CC 是什么？",
      f"一只装着 <strong>{TOTAL} 件小工具</strong>的在线百宝箱，分成 Net Box、AI Box、Dev Box、Daily Box 等 <strong>{len(BOXES)} 只小盒子</strong>。所有工具免登录、即开即用，覆盖网络诊断、开发调试、PDF 文档、文本处理、格式转换、计算、设计、安全、影音处理与趣味解压。"),
     ("使用需要注册或付费吗？",
      "不需要。没有注册墙、没有次数限制；<strong>星标收藏与最近使用只保存在你自己的浏览器里</strong>（localStorage），清除站点数据即可清空。"),
@@ -193,8 +193,8 @@ FAQ_HOME = [
      "可以。全站响应式布局，390px 宽的手机屏幕也能正常使用；表格、代码与长文本类工具建议横屏或使用桌面端。"),
     ("怎么最快找到想要的工具？",
      "在搜索框输入工具名、<strong>拼音全拼、首字母或别名</strong>即可，例如 <code>erweima</code>、<code>qr</code>、<code>jiami</code>、<code>时间戳</code>；也可以按 <code>/</code>、<code>Ctrl K</code> 打开全局命令面板。"),
-    ("为什么叫 BOX.WZ.ORG？",
-     "WZ 可以理解为 Web Zone、Wizard 或「玩转」，box 是工具盒。合起来就是把常用小工具分门别类装进盒子，打开一只、用完即走。"),
+    ("为什么叫 CFI.CCWU.CC？",
+     "CFI 是这只百宝箱的名字，box 是工具盒。把常用小工具分门别类装进盒子，打开一只、用完即走，就是它存在的全部理由。"),
 ]
 
 
@@ -231,8 +231,8 @@ def home_body():
         f'<span class="box-rail-count">{len(b["tools"])}</span></a>' for b in BOXES)
     cards = []
     for b in BOXES:
-        preview = "\n".join(tool_row(b, t) for t in b["tools"][:4])
-        rest = "\n".join(tool_row(b, t) for t in b["tools"][4:])
+        preview = "\n".join(tool_row(b, t, i) for i, t in enumerate(b["tools"][:4]))
+        rest = "\n".join(tool_row(b, t, i + 4) for i, t in enumerate(b["tools"][4:]))
         n_rest = len(b["tools"]) - 4
         cards.append(f"""<article class="box-card box-{b['id']}" id="box-{b['id']}">
 <div class="box-head"><span class="box-icon">{pixel(b['id'] + '-box')}</span>
@@ -242,14 +242,14 @@ def home_body():
 <p class="box-desc">{esc(b['desc'])} <a class="box-desc-link" href="/box/{b['id']}/">盒子主页 →</a></p>
 <div class="tool-list tool-list-preview">{preview}</div>
 <div class="tool-list tool-list-more" hidden>{rest}</div>
-<button class="box-more-toggle" type="button" aria-expanded="false">
-<span class="box-more-plus">+</span>
+<button class="box-more-toggle" type="button" aria-expanded="false" data-rest="{n_rest}">
+<span class="box-more-label"><span class="box-more-glyph">▣</span>
 <span class="more-closed">展开其余 {n_rest} 件</span>
-<span class="more-open" hidden>收起其余 {n_rest} 件</span>
-<span class="box-more-meta">{b['code']}</span></button>
+<span class="more-open" hidden>收起其余 {n_rest} 件</span></span>
+<span class="box-more-meta">MORE {n_rest} <span class="box-more-plus">+</span></span></button>
 </article>""")
     jsonld = """<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"BOX.WZ.ORG — WZ 百宝箱",
+{"@context":"https://schema.org","@type":"WebSite","name":"CFI.CCWU.CC — CFI 百宝箱",
 "url":"%s/","inLanguage":"zh-CN",
 "potentialAction":{"@type":"SearchAction","target":"%s/?q={search_term_string}",
 "query-input":"required name=search_term_string"}}
@@ -257,7 +257,7 @@ def home_body():
     body = f"""
 <section class="hero"><div class="container hero-grid">
 <div class="hero-copy">
-<div class="hero-eyebrow"><span class="pill pill-dark">WZ TOOLBOX</span>
+<div class="hero-eyebrow"><span class="pill pill-dark">CFI TOOLBOX</span>
 <span class="pill">{TOTAL} 件小工具 · {len(BOXES)} 只小盒子 · 0 次登录</span></div>
 <h1 class="hero-title">Open the box,<br>get the <span class="hl">tools</span>.</h1>
 <p class="hero-cn">打开百宝箱，解决小麻烦。</p>
@@ -292,16 +292,18 @@ def home_body():
 <div class="stat"><div class="stat-num">LOCAL</div><div class="stat-copy"><b>本地优先处理</b><span>DATA FIRST</span></div></div>
 </div>
 <div class="box-rail">
-<div class="box-rail-head"><h2>BOX RAIL / QUICK JUMP</h2><span>{len(BOXES)} 只盒子 · 点一下直达</span></div>
-<div class="box-rail-list"><a class="box-rail-pill" href="#boxes"><span class="box-rail-name">全部盒子</span><span class="box-rail-count">{TOTAL}</span></a>
+<div class="box-rail-head"><h2><span class="rail-glyph">■</span> BOX RAIL / QUICK JUMP</h2><span>{len(BOXES)} 只盒子 · 点一下直达，展开看完整一盒</span></div>
+<div class="box-rail-list"><a class="box-rail-pill is-all" href="#boxes"><span class="box-rail-name">全部盒子</span><span class="box-rail-count">{TOTAL}</span></a>
 {rail}</div>
 </div>
 </div></section>
 
 <section class="section" id="boxes"><div class="container">
 <div class="section-kicker"><span class="kicker-num">01</span><span class="kicker-en">THE BOXES</span></div>
+<div class="section-head">
 <h2 class="section-title">Pick a box.<br><span class="title-muted">挑个顺手的。</span></h2>
-<p class="section-lead">{len(BOXES)} 只小盒子，{TOTAL} 件趁手工具。每只盒子先展示 4 件常用工具，点「展开其余」原地看完；也可以去 <a href="/tools/">全部工具</a> 按盒子与首字母筛选。没有注册墙，点开就能用。</p>
+<p class="section-lead">十四只小盒子，{TOTAL} 件趁手工具。每只盒子先展示 4 件常用工具，点「展开其余」原地看完；点盒子直达条快速切盒，或去 <a href="/tools/">全部工具</a> 按英文首字母筛选。没有注册墙，没有废话，点开就能用。</p>
+</div>
 <div class="boxes-grid">{''.join(cards)}</div>
 </div></section>
 
@@ -349,7 +351,7 @@ def tools_index_body():
         letters.append(f'<button class="filter-chip" data-filter-letter="{ch}" type="button">{ch}</button>')
     sections = []
     for b in BOXES:
-        rows = "\n".join(tool_row(b, t) for t in b["tools"])
+        rows = "\n".join(tool_row(b, t, i) for i, t in enumerate(b["tools"]))
         sections.append(f"""<section class="dir-box" id="dir-box-{b['id']}">
 <div class="dir-box-head"><span class="box-code">{b['code']} / {b['en'].upper()}</span>
 <h2><a href="/box/{b['id']}/">{b['en']} {b['zh']}</a></h2>
@@ -375,7 +377,7 @@ def tools_index_body():
 
 
 def box_body(box):
-    rows = "\n".join(tool_row(box, t) for t in box["tools"])
+    rows = "\n".join(tool_row(box, t, i) for i, t in enumerate(box["tools"]))
     others = "\n".join(
         f'<a class="box-rail-pill" href="/box/{b["id"]}/"><span class="box-rail-name">{b["en"]}</span>'
         f'<span class="box-rail-zh">{b["zh"]}</span><span class="box-rail-count">{len(b["tools"])}</span></a>'
@@ -418,10 +420,10 @@ def tool_body(box, tool, idx):
     else:
         root_html = f"""<div class="placeholder"><div class="big">▣</div>
 <h2>这件工具还在盒子里组装</h2>
-<p>「{esc(tool['name'])}」已列入目录，本批次先交付了 {DONE} 件高频工具，这件将在后续批次补齐。现在可以先用同盒的其他工具，或去原站使用这一件。</p>
+<p>「{esc(tool['name'])}」已列入目录，正在组装中。现在可以先用同盒的其他工具。</p>
 <div class="row" style="justify-content:center">
 <a class="btn btn-primary" href="/box/{box['id']}/">看看 {box['zh']} 里能用的</a>
-<a class="btn btn-ghost" href="https://box.wz.org/{slug}" target="_blank" rel="noopener">去原站用这一件 ↗</a>
+<a class="btn btn-ghost" href="/tools/">浏览全部工具</a>
 </div></div>"""
         status = "COMING SOON · 排队组装中"
     scripts = ""
@@ -487,7 +489,7 @@ PROSE = {
 <li><strong>零摩擦</strong>：没有注册墙、没有弹窗、没有次数限制。</li>
 <li><strong>克制</strong>：只装顺手够用的工具，不堆功能。</li></ul>
 <h2>数据说明</h2><p>收藏、最近使用、笔记、待办等数据只保存在你自己的浏览器 localStorage 里。联网工具（IP 查询、DNS、测速、AI 对话）由浏览器直连公开接口或你自填的接口。</p>
-<p class="hint">本站为复刻学习版本，界面与功能参照 box.wz.org 以自写代码实现。</p>"""),
+<p class="hint">本站界面与功能均以自写代码实现，工具在浏览器本地运行。</p>"""),
     "contact": ("联系我们", "联系邮箱与反馈方式。", """
 <h1>联系我们</h1>
 <p class="lead">工具不好用、想要新工具、发现 bug，都可以写信来。</p>
@@ -507,7 +509,7 @@ PROSE = {
 <h1>服务条款</h1>
 <h2>使用范围</h2><p>本站工具供个人学习与日常使用，请勿用于违法用途。</p>
 <h2>免责声明</h2><p>工具结果仅供参考；涉及财务、健康、安全等重要决策时，请以专业意见为准。因使用本站工具造成的损失，本站不承担责任。</p>
-<h2>知识产权</h2><p>本站为复刻学习版本；公开部署前请替换品牌与文案，并确认不侵犯第三方权益。</p>"""),
+<h2>知识产权</h2><p>本站内容与代码为自有实现；转载或再分发前请先取得许可。</p>"""),
     "backup": ("本地数据备份 / 迁移", "导出与恢复浏览器本地数据。", """
 <h1>本地数据备份 / 迁移</h1>
 <p class="lead">把收藏、最近使用、笔记、待办、倒计时与 AI 配置打包带走，或从备份恢复。</p>
@@ -520,8 +522,8 @@ document.addEventListener('DOMContentLoaded',function(){
   var out=T.textarea('备份 JSON 会显示在这里，也可以把备份粘贴进来恢复',10);
   function collect(){var d={};KEYS.forEach(function(k){var v=localStorage.getItem(k);if(v!=null)d[k]=v;});return d;}
   var row=T.h('div',{class:'row wrap'},[
-    T.btn('导出备份','btn-primary btn-sm',function(){out.value=JSON.stringify({app:'wz-toolbox-backup',version:1,data:collect()},null,2);T.toast('已生成备份');}),
-    T.btn('下载 .json','btn-ghost btn-sm',function(){if(out.value)T.download('wz-toolbox-backup.json',out.value,'application/json');}),
+    T.btn('导出备份','btn-primary btn-sm',function(){out.value=JSON.stringify({app:'cfi-toolbox-backup',version:1,data:collect()},null,2);T.toast('已生成备份');}),
+    T.btn('下载 .json','btn-ghost btn-sm',function(){if(out.value)T.download('cfi-toolbox-backup.json',out.value,'application/json');}),
     T.copyBtn(function(){return out.value;},'复制备份'),
     T.btn('从上方文本恢复','btn-ghost btn-sm',function(){
       try{var d=JSON.parse(out.value).data;Object.keys(d).forEach(function(k){if(KEYS.indexOf(k)>=0)localStorage.setItem(k,d[k]);});T.toast('恢复完成，刷新页面生效');}
@@ -586,6 +588,12 @@ def main():
 
     # assets
     shutil.copytree(SRC / "assets", DIST / "assets")
+    for js in (DIST / "assets/js").glob("*.js"):
+        txt = js.read_text(encoding="utf-8")
+        for old, new in (("box.wz.org", "cfi.ccwu.cc"), ("BOX.WZ.ORG", "CFI.CCWU.CC"),
+                         ("WZ 百宝箱", "CFI 百宝箱"), ("WZ Toolbox", "CFI Toolbox")):
+            txt = txt.replace(old, new)
+        js.write_text(txt, encoding="utf-8")
     # catalog.js generated from catalog.json
     catalog_js = ("/* Tool catalog: generated by build.py from catalog.json. */\n"
                   "window.BOX_CATALOG = " +
@@ -635,7 +643,7 @@ def main():
     digest = hashlib.sha256(("|".join(precache) + VERSION).encode()).hexdigest()[:12]
     sw = f"""/* Service worker: precache shell + pages for offline use. Generated by build.py. */
 'use strict';
-const CACHE = 'wz-toolbox-{digest}';
+const CACHE = 'cfi-toolbox-{digest}';
 const PRECACHE = {json.dumps(precache)};
 self.addEventListener('install', (e) => {{
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
