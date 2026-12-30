@@ -125,7 +125,7 @@ def footer():
 <div class="footer-col"><h4>THE BOX</h4>
 <div class="footer-meta">v{VERSION} / 2026<br>{TOTAL} 件工具 · {len(BOXES)} 只盒子<br>免登录 · 本地优先</div>
 <a href="/backup/">本地数据备份 / 迁移</a>
-<a href="mailto:hello@box.wz.org">联系 · hello@box.wz.org</a></div>
+<a href="mailto:hello@cfi.ccwu.cc">联系 · hello@cfi.ccwu.cc</a></div>
 </div>
 <div class="footer-bottom">
 <span>© 2026 {SITE_DOMAIN} · {SITE_NAME}（复刻学习版）</span>
@@ -491,7 +491,7 @@ PROSE = {
     "contact": ("联系我们", "联系邮箱与反馈方式。", """
 <h1>联系我们</h1>
 <p class="lead">工具不好用、想要新工具、发现 bug，都可以写信来。</p>
-<h2>邮箱</h2><p><a href="mailto:hello@box.wz.org">hello@box.wz.org</a></p>
+<h2>邮箱</h2><p><a href="mailto:hello@cfi.ccwu.cc">hello@cfi.ccwu.cc</a></p>
 <h2>反馈时请带上</h2><ul><li>工具名称或网址</li><li>你输入了什么（敏感内容请打码）</li><li>期望结果与实际结果</li><li>浏览器与设备</li></ul>"""),
     "support": ("赞赏", "自愿赞赏，不解锁额外功能。", """
 <h1>赞赏</h1>
