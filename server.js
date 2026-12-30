@@ -90,5 +90,5 @@ const server = http.createServer((req, res) => {
 
 const port = Number(process.env.PORT || 4173);
 server.listen(port, '127.0.0.1', () => {
-  console.log('WZ 百宝箱  http://127.0.0.1:' + server.address().port + '/');
+  console.log('CFI 百宝箱  http://127.0.0.1:' + server.address().port + '/');
 });

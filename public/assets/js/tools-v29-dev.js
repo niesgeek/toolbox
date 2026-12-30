@@ -488,7 +488,7 @@
   <channel>
     <title>cfi.ccwu.cc 更新日志</title>
     <link>https://cfi.ccwu.cc/</link>
-    <description>WZ 百宝箱的新工具与版本更新</description>
+    <description>CFI 百宝箱的新工具与版本更新</description>
     <language>zh-CN</language>
     <lastBuildDate>Thu, 24 Dec 2026 10:00:00 +0800</lastBuildDate>
     <item>
@@ -527,7 +527,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>cfi.ccwu.cc Atom Feed</title>
   <link href="https://cfi.ccwu.cc/" rel="alternate"/>
-  <subtitle>WZ 百宝箱 · 打开就能用的极客工具盒</subtitle>
+  <subtitle>CFI 百宝箱 · 打开就能用的极客工具盒</subtitle>
   <updated>2026-12-24T10:00:00+08:00</updated>
   <entry>
     <title>v2.9.0 发布</title>
@@ -681,7 +681,7 @@
       fields: [
         ['name', '网站名称', 'text', true, 'cfi.ccwu.cc'],
         ['url', '网站地址', 'url', true, 'https://cfi.ccwu.cc/'],
-        ['description', '网站简介', 'textarea', false, 'WZ 百宝箱 · 打开就能用的极客工具盒'],
+        ['description', '网站简介', 'textarea', false, 'CFI 百宝箱 · 打开就能用的极客工具盒'],
         ['language', '语言代码', 'text', false, 'zh-CN'],
         ['searchUrl', '站内搜索地址（含 {search_term_string}）', 'text', false, 'https://cfi.ccwu.cc/tools?q={search_term_string}'],
       ],

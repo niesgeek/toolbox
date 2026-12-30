@@ -906,7 +906,7 @@ gBhw02vfJuuZoflD6kVo2BC7tJdhpQ2YCI6H/92Xj3nQ0b8lhxosW8y/9kouqpri
     }
     async function loadSample() {
       const now = Math.floor(Date.now() / 1000);
-      const payload = { sub: '10086', name: 'WZ Box', role: 'admin', iat: now - 60, exp: now + 3600 };
+      const payload = { sub: '10086', name: 'CFI Box', role: 'admin', iat: now - 60, exp: now + 3600 };
       const data = b64uText(JSON.stringify(SAMPLE_HEADER)) + '.' + b64uText(JSON.stringify(payload));
       const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(SAMPLE_SECRET), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
       const sig = await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(data));
@@ -923,7 +923,7 @@ gBhw02vfJuuZoflD6kVo2BC7tJdhpQ2YCI6H/92Xj3nQ0b8lhxosW8y/9kouqpri
     $('#jwtSample', root).addEventListener('click', loadSample);
     $('#jwtClear', root).addEventListener('click', () => { input.value = ''; err.hidden = true; stats.innerHTML = ''; headerEl.textContent = '—'; payloadEl.textContent = '—'; claimsEl.innerHTML = ''; state = null; resetVerify(); input.focus(); });
     $('#jwtCopyPayload', root).addEventListener('click', () => ctx.copy(payloadEl.textContent === '—' ? '' : payloadEl.textContent, 'Payload 已复制'));
-    (async () => { try { await loadSample(); } catch (e) { input.value = b64uText(JSON.stringify(SAMPLE_HEADER)) + '.' + b64uText(JSON.stringify({ sub: '10086', name: 'WZ Box', role: 'admin' })) + '.ZGVtbw'; runDecode(); } })();
+    (async () => { try { await loadSample(); } catch (e) { input.value = b64uText(JSON.stringify(SAMPLE_HEADER)) + '.' + b64uText(JSON.stringify({ sub: '10086', name: 'CFI Box', role: 'admin' })) + '.ZGVtbw'; runDecode(); } })();
   };
 
   /* ======================================================================
@@ -931,7 +931,7 @@ gBhw02vfJuuZoflD6kVo2BC7tJdhpQ2YCI6H/92Xj3nQ0b8lhxosW8y/9kouqpri
      ====================================================================== */
   BT.jwtsign = function (root, ctx) {
     const now = Math.floor(Date.now() / 1000);
-    const samplePayload = JSON.stringify({ sub: '10086', name: 'WZ Box', role: 'admin', iat: now, exp: now + 3600 }, null, 2);
+    const samplePayload = JSON.stringify({ sub: '10086', name: 'CFI Box', role: 'admin', iat: now, exp: now + 3600 }, null, 2);
     root.innerHTML = `
       <div class="panel v39">
         <div class="opt-bar">
@@ -1100,7 +1100,7 @@ gBhw02vfJuuZoflD6kVo2BC7tJdhpQ2YCI6H/92Xj3nQ0b8lhxosW8y/9kouqpri
     $('#jwCopy', root).addEventListener('click', () => { if (!out.value) { ctx.toast('请先生成 JWT'); return; } ctx.copy(out.value, 'JWT 已复制'); });
     $('#jwSample', root).addEventListener('click', async () => {
       const n = Math.floor(Date.now() / 1000);
-      $('#jwPayload', root).value = JSON.stringify({ sub: '10086', name: 'WZ Box', role: 'admin', iat: n, exp: n + 3600 }, null, 2);
+      $('#jwPayload', root).value = JSON.stringify({ sub: '10086', name: 'CFI Box', role: 'admin', iat: n, exp: n + 3600 }, null, 2);
       algSel.value = 'HS256'; $('#jwExp', root).value = '60';
       updateKeyUI(true);
       await run();

@@ -4,7 +4,7 @@
 (function () {
   'use strict';
 
-  const DEFAULT_TITLE = 'WZ 百宝箱 · 打开就能用的极客工具盒 — cfi.ccwu.cc';
+  const DEFAULT_TITLE = 'CFI 百宝箱 · 打开就能用的极客工具盒 — cfi.ccwu.cc';
 
   /* ---------- Pixel icon maps (16 × 16) ---------- */
   const PIXEL_ICONS = {

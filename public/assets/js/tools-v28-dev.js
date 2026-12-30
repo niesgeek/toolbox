@@ -256,7 +256,7 @@
     return decl + body + '\n';
   }
   BT.xmlfmt = function (root, ctx) {
-    const SAMPLE = '<?xml version="1.0" encoding="UTF-8"?>\n<catalog store="cfi.ccwu.cc"><book id="bk101" lang="zh"><title>WZ 百宝箱</title><author>Box</author><price currency="CNY">39.00</price><tags><tag>tools</tag><tag>pixel</tag></tags></book><!-- 一本示例书 --><book id="bk102" lang="en"><title>Lime Guide</title><price currency="USD">12.50</price></book></catalog>';
+    const SAMPLE = '<?xml version="1.0" encoding="UTF-8"?>\n<catalog store="cfi.ccwu.cc"><book id="bk101" lang="zh"><title>CFI 百宝箱</title><author>Box</author><price currency="CNY">39.00</price><tags><tag>tools</tag><tag>pixel</tag></tags></book><!-- 一本示例书 --><book id="bk102" lang="en"><title>Lime Guide</title><price currency="USD">12.50</price></book></catalog>';
     K.textTransform(root, ctx, {
       prefix: 'xmlf',
       inputLabel: 'XML 内容', outputLabel: '输出结果',
@@ -519,7 +519,7 @@
   function b64urlFromText(text) { return b64urlFromBytes(new TextEncoder().encode(text)); }
   BT.jwtsign = function (root, ctx) {
     const now = Math.floor(Date.now() / 1000);
-    const samplePayload = JSON.stringify({ sub: '10086', name: 'WZ Box', role: 'admin', iat: now, exp: now + 3600 }, null, 2);
+    const samplePayload = JSON.stringify({ sub: '10086', name: 'CFI Box', role: 'admin', iat: now, exp: now + 3600 }, null, 2);
     root.innerHTML = `
       <div class="panel">
         <div class="opt-bar">
@@ -588,7 +588,7 @@
     $('#jwCopy', root).addEventListener('click', () => { if (!out.value) { ctx.toast('请先生成 JWT'); return; } ctx.copy(out.value, 'JWT 已复制'); });
     $('#jwSample', root).addEventListener('click', () => {
       const n = Math.floor(Date.now() / 1000);
-      $('#jwPayload', root).value = JSON.stringify({ sub: '10086', name: 'WZ Box', role: 'admin', iat: n, exp: n + 3600 }, null, 2);
+      $('#jwPayload', root).value = JSON.stringify({ sub: '10086', name: 'CFI Box', role: 'admin', iat: n, exp: n + 3600 }, null, 2);
       $('#jwAlg', root).value = 'HS256'; $('#jwExp', root).value = '60';
       $('#jwRun', root).click();
     });

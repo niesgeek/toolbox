@@ -92,8 +92,8 @@
     }
   }
   BT.properties = function (root, ctx) {
-    const SAMPLE_P = `# cfi.ccwu.cc 应用配置\napp.name = cfi.ccwu.cc\napp.title = WZ 百宝箱\napp.desc = 打开箱，顺手解决小麻烦\nserver.port: 8080\nserver.host = 127.0.0.1\nfeature.search = true\nfeature.favorites = true\nui.accent = #D4FF33\nmessage = 欢迎使用 \\\n  cfi.ccwu.cc\nunicode = \\u4e2d\\u6587`;
-    const SAMPLE_J = JSON.stringify({ app: { name: 'cfi.ccwu.cc', title: 'WZ 百宝箱' }, server: { port: 8080, host: '127.0.0.1' }, feature: { search: true, favorites: true }, ui: { accent: '#D4FF33' } }, null, 2);
+    const SAMPLE_P = `# cfi.ccwu.cc 应用配置\napp.name = cfi.ccwu.cc\napp.title = CFI 百宝箱\napp.desc = 打开箱，顺手解决小麻烦\nserver.port: 8080\nserver.host = 127.0.0.1\nfeature.search = true\nfeature.favorites = true\nui.accent = #D4FF33\nmessage = 欢迎使用 \\\n  cfi.ccwu.cc\nunicode = \\u4e2d\\u6587`;
+    const SAMPLE_J = JSON.stringify({ app: { name: 'cfi.ccwu.cc', title: 'CFI 百宝箱' }, server: { port: 8080, host: '127.0.0.1' }, feature: { search: true, favorites: true }, ui: { accent: '#D4FF33' } }, null, 2);
     root.innerHTML = `
       <div class="panel">
         <div class="alert alert-info">解析 Java <code>.properties</code> 配置文件并转成 JSON，或把 JSON 展平成 <code>a.b.c=value</code>。支持注释、续行、<code>\\uXXXX</code> 转义与嵌套键。</div>

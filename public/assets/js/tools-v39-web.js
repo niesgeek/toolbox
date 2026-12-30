@@ -551,7 +551,7 @@ server {
      ====================================================================== */
   const MANIFEST_SAMPLE = {
     id: '/',
-    name: 'cfi.ccwu.cc — WZ 百宝箱',
+    name: 'cfi.ccwu.cc — CFI 百宝箱',
     short_name: 'cfi.ccwu.cc',
     description: '免登录、本地优先的在线小工具百宝箱',
     start_url: '/',

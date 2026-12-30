@@ -704,8 +704,8 @@
     return blocks.filter(Boolean).join('\n\n') + '\n';
   }
   BT.tomljson = function (root, ctx) {
-    const SAMPLE_TOML = `# cfi.ccwu.cc 配置示例\n title = "WZ 百宝箱"\nversion = 2.8\nenabled = true\nports = [ 8000, 8001, 8002 ]\n\n[owner]\nname = "Box"\nemail = "box@example.com"\ndob = 1979-05-27T07:32:00Z\n\n[database]\nserver = "192.168.1.1"\nports = [ 8001, 8001, 8002 ]\nconnection_max = 5000\nenabled = true\n\n[[products]]\nname = "Hammer"\nsku = 738594937\n\n[[products]]\nname = "Nail"\nsku = 284758393\ncolor = "gray"`;
-    const SAMPLE_JSON = JSON.stringify({ title: 'WZ 百宝箱', version: 2.8, enabled: true, ports: [8000, 8001, 8002], owner: { name: 'Box', email: 'box@example.com' }, database: { server: '192.168.1.1', ports: [8001, 8001, 8002], connection_max: 5000, enabled: true }, products: [{ name: 'Hammer', sku: 738594937 }, { name: 'Nail', sku: 284758393, color: 'gray' }] }, null, 2);
+    const SAMPLE_TOML = `# cfi.ccwu.cc 配置示例\n title = "CFI 百宝箱"\nversion = 2.8\nenabled = true\nports = [ 8000, 8001, 8002 ]\n\n[owner]\nname = "Box"\nemail = "box@example.com"\ndob = 1979-05-27T07:32:00Z\n\n[database]\nserver = "192.168.1.1"\nports = [ 8001, 8001, 8002 ]\nconnection_max = 5000\nenabled = true\n\n[[products]]\nname = "Hammer"\nsku = 738594937\n\n[[products]]\nname = "Nail"\nsku = 284758393\ncolor = "gray"`;
+    const SAMPLE_JSON = JSON.stringify({ title: 'CFI 百宝箱', version: 2.8, enabled: true, ports: [8000, 8001, 8002], owner: { name: 'Box', email: 'box@example.com' }, database: { server: '192.168.1.1', ports: [8001, 8001, 8002], connection_max: 5000, enabled: true }, products: [{ name: 'Hammer', sku: 738594937 }, { name: 'Nail', sku: 284758393, color: 'gray' }] }, null, 2);
     let runFn = null;
     runFn = K.textTransform(root, ctx, {
       prefix: 'tj',
