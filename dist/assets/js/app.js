@@ -81,21 +81,36 @@
       <span class="tool-arrow">↗</span></a>
       <button class="tool-star" data-star="${t.slug}" aria-label="收藏 ${t.name}">☆</button>`;
   }
+  let pinTab = 'fav';
   function paintPinned() {
     const wrap = $('#pinnedBox');
     if (!wrap) return;
-    const favs = getFavs(), recent = readList(RECENT_KEY);
-    const listEl = $('#pinnedList'), countEl = $('#pinnedCount');
-    const slugs = (favs.length ? favs : recent).slice(0, 6);
-    if (countEl) countEl.textContent = String(favs.length).padStart(2, '0') + ' 件';
+    const listEl = $('#pinnedList');
+    const slugs = (pinTab === 'fav' ? getFavs() : readList(RECENT_KEY)).slice(0, 12);
+    $$('[data-pin-tab]', wrap).forEach((b) =>
+      b.classList.toggle('on', b.dataset.pinTab === pinTab));
     if (!slugs.length) {
-      listEl.innerHTML = '<div class="pin-empty">点任意工具右上角的 ☆，它会出现在这里。最近用过的工具也会自动记下。</div>';
+      listEl.innerHTML = '<div class="pin-empty">' + (pinTab === 'fav'
+        ? '点任意工具右上角的 ☆，它会出现在这里。'
+        : '最近用过的工具会自动记下，方便下次直达。') + '</div>';
       return;
     }
-    listEl.innerHTML = slugs.map((s) =>
-      `<div class="tool-row" data-tool="${s}">${toolRowHTML(BY_SLUG[s])}</div>`).join('');
-    paintStars();
+    listEl.innerHTML = slugs.map((slug) => {
+      const e = BY_SLUG[slug];
+      return `<span class="pin-tool"><a class="pin-tool-link" href="/${slug}/">` +
+        `<span class="pin-tool-px"></span>${e.tool.name}` +
+        `<span class="pin-tool-box">${e.box.en.toUpperCase()}</span></a></span>`;
+    }).join('');
   }
+  $$('[data-pin-tab]').forEach((b) => b.addEventListener('click', () => {
+    pinTab = b.dataset.pinTab; paintPinned();
+  }));
+  const pinClear = $('#pinnedClear');
+  if (pinClear) pinClear.addEventListener('click', () => {
+    writeList(pinTab === 'fav' ? FAV_KEY : RECENT_KEY, []);
+    paintStars(); paintPinned();
+    if (window.T) T.toast(pinTab === 'fav' ? '已清空收藏' : '已清空最近使用');
+  });
 
   /* ---------- theme ---------- */
   const THEME_KEY = 'boxwz_theme';
@@ -215,18 +230,26 @@
   const params = new URLSearchParams(location.search);
   if (params.get('q')) openCmdk(params.get('q'));
 
-  /* random pills */
+  /* quick pills: fixed popular set */
   const randomWrap = $('#randomPills');
   if (randomWrap) {
-    const done = INDEX.filter((e) => e.tool.done);
-    const picks = [];
-    while (picks.length < 8 && done.length) {
-      const e = done[Math.floor(Math.random() * done.length)];
-      if (!picks.includes(e)) picks.push(e);
-    }
+    const picks = ['ip', 'json', 'qr', 'time', 'password', 'base64', 'dns', 'hash']
+      .filter((slug) => BY_SLUG[slug]).map((slug) => BY_SLUG[slug]);
     randomWrap.innerHTML = picks.map((e) =>
       `<a class="quick-pill" href="/${e.tool.slug}/">${pixelIcon(e.tool.slug, 'pill-px')}${e.tool.name}</a>`).join('');
   }
+  const randomOpen = $('#randomOpen');
+  if (randomOpen) randomOpen.addEventListener('click', () => {
+    const done = INDEX.filter((e) => e.tool.done);
+    const e = done[Math.floor(Math.random() * done.length)];
+    if (e) location.href = '/' + e.tool.slug + '/';
+  });
+  const ctaSearch = $('#ctaSearch');
+  if (ctaSearch) ctaSearch.addEventListener('click', () => openCmdk(''));
+  const faqTry = $('#faqTrySearch');
+  if (faqTry) faqTry.addEventListener('click', () => openCmdk('IP 查询'));
+  const indexSearch = $('#indexSearch');
+  if (indexSearch) indexSearch.addEventListener('click', () => openCmdk(''));
 
   /* expand boxes on home */
   $$('.box-more-toggle').forEach((btnEl) => btnEl.addEventListener('click', () => {

@@ -14,7 +14,7 @@ from pathlib import Path
 
 SRC = Path(__file__).resolve().parent
 DIST = SRC.parent / "dist"
-VERSION = "1.3.1"
+VERSION = "1.3.2"
 SITE_NAME = "CFI 百宝箱"
 SITE_DOMAIN = "CFI.CCWU.CC"
 SITE_URL = "https://cfi.ccwu.cc"
@@ -70,6 +70,13 @@ VENDOR = {"qr": ["qrcode.js"], "pdfmerge": ["pdf-lib.min.js"], "pdfsplit": ["pdf
 
 esc = html.escape
 
+ONLINE_SLUGS = set("ip dns speed rdap dnslookup chat metachecker feedcheck".split())
+
+
+def box_stats(box):
+    online = sum(1 for t in box["tools"] if t["slug"] in ONLINE_SLUGS)
+    return len(box["tools"]) - online, online
+
 
 def pixel(slug):
     return f'<span data-pixel="{esc(slug)}"></span>'
@@ -106,8 +113,11 @@ def header():
 
 
 def footer():
-    box_links = "\n".join(
-        f'<a href="/box/{b["id"]}/">{b["en"]} · {b["zh"]}</a>' for b in BOXES)
+    half = (len(BOXES) + 1) // 2
+    box_links = ('<div class="footer-boxes"><div>' + "\n".join(
+        f'<a href="/box/{b["id"]}/">{b["en"]} · {b["zh"]}</a>' for b in BOXES[:half]) +
+        '</div><div>' + "\n".join(
+        f'<a href="/box/{b["id"]}/">{b["en"]} · {b["zh"]}</a>' for b in BOXES[half:]) + '</div></div>')
     return f"""<footer class="site-footer"><div class="container">
 <div class="footer-grid">
 <div class="footer-brand">
@@ -120,7 +130,7 @@ def footer():
 <div class="footer-col"><h4>EXPLORE</h4>
 <a href="/#boxes">按盒子浏览</a><a href="/tools/">全部工具索引（{TOTAL}）</a>
 <a href="/#why">为什么是盒子</a><a href="/about/">关于我们</a>
-<a href="/contact/">联系我们 / 反馈</a><a href="/support/">赞赏 · Buy Me a Coffee</a></div>
+<a href="/contact/">联系我们 / 反馈</a><a href="/support/">赞赏 <span class="heart">♥</span> · Buy Me a Coffee</a></div>
 <div class="footer-col"><h4>THE BOXES</h4>{box_links}</div>
 <div class="footer-col"><h4>THE BOX</h4>
 <div class="footer-meta">v{VERSION} / 2026<br>{TOTAL} 件工具 · {len(BOXES)} 只盒子<br>免登录 · 本地优先</div>
@@ -130,7 +140,7 @@ def footer():
 <div class="footer-bottom">
 <span>© 2026 {SITE_DOMAIN} · {SITE_NAME}</span>
 <span class="links"><a href="/about/">关于我们</a><a href="/privacy/">隐私政策</a>
-<a href="/terms/">服务条款</a><a href="/contact/">联系我们</a><a href="/support/">赞赏</a></span>
+<a href="/terms/">服务条款</a><a href="/contact/">联系我们</a><a href="/support/">赞赏 <span class="heart">♥</span></a></span>
 <span class="footer-slogan">OPEN. PICK. DONE.</span>
 <a class="btn btn-ghost btn-sm" href="#top">回到顶部 ↑</a>
 </div></div></footer>
@@ -263,24 +273,27 @@ def home_body():
 <p class="hero-cn">打开百宝箱，解决小麻烦。</p>
 <p class="hero-sub"><strong>{SITE_DOMAIN}</strong> — 轻量、免登录、即开即用的个人效率与网络工具集。</p>
 <div class="hero-search"><span aria-hidden="true">⌕</span>
-<input id="heroSearch" type="text" placeholder="搜索工具，试试 erweima / qr / 时间戳" autocomplete="off">
-<kbd>Ctrl K</kbd></div>
-<p class="hero-note">支持拼音 / 首字母 / 别名匹配 · 按 / 或 Ctrl K 打开全局命令面板</p>
-<div class="hero-random"><div class="hero-random-label">RANDOM · 随机推荐</div>
-<div class="quick-pills" id="randomPills"></div></div>
-<div class="hero-trust"><span><span class="status-dot"></span>无需注册</span>
-<span>本地优先处理</span><span>免费直接用</span></div>
+<input id="heroSearch" type="text" placeholder="搜索工具" autocomplete="off">
+<kbd>/</kbd></div>
+<p class="hero-note">支持拼音 / 首字母 / 别名匹配 · 按 <kbd>/</kbd> 或 <kbd>Ctrl K</kbd> 打开全局命令面板</p>
+<div class="pin-box" id="pinnedBox">
+<div class="pin-head"><div class="pin-tabs" role="tablist">
+<button class="pin-tab on" type="button" data-pin-tab="fav">★ 我的常用 <span class="pin-tab-en">PINNED</span></button>
+<button class="pin-tab" type="button" data-pin-tab="recent">最近使用 <span class="pin-tab-en">RECENT</span></button></div>
+<button class="pin-clear" id="pinnedClear" type="button">清空</button></div>
+<div id="pinnedList"></div>
+</div>
+<div class="hero-random"><span class="hero-random-label">随机：</span>
+<span class="quick-pills" id="randomPills"></span></div>
+<div class="hero-trust"><span class="trust-check">✓</span><span>无需注册 · 本地优先处理 · 免费直接用</span></div>
 </div>
 <div>
 <div class="hero-art">
 <div class="hero-art-head"><span>FIG.01 / TREASURE BOX</span><span>{TOTAL} TOOLS INSIDE</span></div>
 {hero_svg()}
+<button class="hero-art-open" id="randomOpen" type="button">点一下 · 随机开箱</button>
+<div class="hero-art-grid">GRID 40 / CFI-BOX REV.01</div>
 <div class="hero-art-foot"><span>OPEN. PICK. DONE.</span><span class="acid">NO LOGIN REQUIRED</span></div>
-</div>
-<div class="pin-box" id="pinnedBox">
-<div class="pin-head"><span class="pin-title">★ 我的常用</span>
-<span class="pin-count">PINNED · <span id="pinnedCount">00 件</span></span></div>
-<div id="pinnedList"></div>
 </div>
 </div>
 </div>
@@ -310,7 +323,7 @@ def home_body():
 <section class="section" id="why"><div class="container">
 <div class="section-kicker"><span class="kicker-num">02</span><span class="kicker-en">WHY THIS BOX</span></div>
 <h2 class="section-title">Small box.<br><span class="title-muted">Sharp tools.</span></h2>
-<p class="section-lead">原则很简单：只装高频、顺手、够用的小工具——打开、用完、关上，不打扰。</p>
+<p class="section-lead">十四只小盒子，{TOTAL} 件趁手工具，原则很简单：只装高频、顺手、够用的小工具——打开、用完、关上，不打扰。</p>
 <div class="why-grid">
 <div class="why-card"><div class="why-top"><span class="why-num">01</span><span class="why-glyph">▣</span></div>
 <h3>打开就能用</h3><p>免登录、免安装、免教程。搜索或点开一只盒子，输入内容，结果立刻出现。</p>
@@ -319,20 +332,32 @@ def home_body():
 <h3>本地优先</h3><p>文本、转换、计算、安全、设计等绝大多数工具都在浏览器里完成；内容不上传服务器。需要联网的查询，也会明确告诉你数据去了哪里。</p>
 <span class="why-tag">BROWSER FIRST</span></div>
 <div class="why-card"><div class="why-top"><span class="why-num">03</span><span class="why-glyph">◐</span></div>
-<h3>克制，所以好用</h3><p>没有弹窗、没有花哨动效。像素只是点缀，工具本身永远排在第一位。</p>
+<h3>克制，所以好用</h3><p>没有弹窗、没有追踪脚本、没有花哨动效。像素只是点缀，工具本身永远排在第一位。</p>
 <span class="why-tag">LESS, BUT BETTER</span></div>
 </div></div></section>
 
-<section class="section" id="faq"><div class="container-narrow">
+<section class="section" id="faq"><div class="container">
+<div class="faq-grid">
+<div class="faq-intro">
 <div class="section-kicker"><span class="kicker-num">03</span><span class="kicker-en">QUESTIONS &amp; ANSWERS</span></div>
 <h2 class="section-title">A few things,<br><span class="title-muted">answered.</span></h2>
-<p class="section-lead">关于这只盒子，你可能想先知道的几件小事。</p>
-{faq_html(FAQ_HOME)}
+<p class="section-lead">关于这只盒子，你可能想先知道的几件小事。没有账号体系，没有隐藏收费，也没有云端存档。</p>
+<div class="faq-actions"><a class="btn btn-ghost btn-sm" href="/tools/">浏览全部 {TOTAL} 件工具 →</a>
+<button class="faq-try" id="faqTrySearch" type="button">试试搜索 IP 查询</button></div>
+</div>
+<div class="faq-card">{faq_html(FAQ_HOME)}</div>
+</div>
 <div class="cta">
-<h2>Need a quick fix?<br>Open the box.</h2>
+<span class="cta-pixels" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+<div class="cta-copy">
+<div class="cta-eyebrow"><span class="cta-glyph">■</span> READY WHEN YOU ARE</div>
+<h2>Need a quick fix?<br><span class="cta-hl">Open the box.</span></h2>
+</div>
+<div class="cta-side">
 <p>把这只盒子放进书签栏。下次遇到小麻烦，不用再翻十个网站。</p>
-<div class="row"><a class="btn btn-primary" href="#boxes">挑一只盒子 →</a>
-<a class="btn btn-ghost" href="/tools/">浏览全部 {TOTAL} 件工具</a></div>
+<div class="row"><a class="btn btn-primary" href="#boxes">挑一只盒子 ↑</a>
+<button class="btn btn-cta-ghost" id="ctaSearch" type="button">搜一件工具</button></div>
+</div>
 </div>
 </div></section>
 """
@@ -358,11 +383,24 @@ def tools_index_body():
 <span class="count">{len(b['tools'])} TOOLS</span></div>
 <p class="dir-box-desc">{esc(b['desc'])}</p>
 <div class="dir-list">{rows}</div></section>""")
+    rail = "\n".join(
+        f'<a class="box-rail-pill" href="#dir-box-{b["id"]}">{pixel(b["id"])}'
+        f'<span class="box-rail-name">{b["en"]}</span><span class="box-rail-zh">{b["zh"]}</span>'
+        f'<span class="box-rail-count">{len(b["tools"])}</span></a>' for b in BOXES)
     body = f"""
 <section class="page-hero"><div class="container">
+<nav class="crumbs"><a href="/">首页</a><span class="crumb-sep">/</span><span>全部工具</span></nav>
 <div class="section-kicker"><span class="kicker-num">{TOTAL}</span><span class="kicker-en">ALL TOOLS / FULL INDEX</span></div>
 <h1>All tools.<br>One box.</h1>
-<p class="lead">全部 <strong>{TOTAL} 件</strong>小工具，分成 <strong>{len(BOXES)} 只</strong>小盒子。免登录、即开即用；可以按盒子从头浏览，也可以按 / 或 Ctrl K 搜索工具名、拼音、首字母或别名。</p>
+<p class="lead">全部 <strong>{TOTAL} 件</strong>小工具，分成 <strong>{len(BOXES)} 只</strong>小盒子。免登录、即开即用；可以按盒子从头浏览，也可以直接搜索工具名、拼音、首字母或别名。</p>
+<div class="index-search-row">
+<button class="index-search" id="indexSearch" type="button"><span aria-hidden="true">⌕</span><span class="index-search-text">搜一件工具</span><kbd>/</kbd></button>
+<a class="btn btn-ghost" href="/">回到首页百宝箱</a></div>
+<p class="hero-note">按 <kbd>/</kbd> 或 <kbd>Ctrl K</kbd> 随时打开全局命令面板，输入拼音首字母也能直达</p>
+<div class="box-rail">
+<div class="box-rail-head"><h2><span class="rail-glyph">■</span> THE BOXES</h2><span>{len(BOXES)} BOXES / {TOTAL} TOOLS</span></div>
+<div class="box-rail-list">{rail}</div>
+</div>
 <div class="filter-bar" id="allToolsDir">
 <div class="filter-row"><span class="filter-label">BOX</span>{''.join(chips)}</div>
 <div class="filter-row"><span class="filter-label">A–Z</span>{''.join(letters)}</div>
@@ -378,19 +416,89 @@ def tools_index_body():
 
 def box_body(box):
     rows = "\n".join(tool_row(box, t, i) for i, t in enumerate(box["tools"]))
+    n_local, n_online = box_stats(box)
+    box_no = BOXES.index(box) + 1
     others = "\n".join(
-        f'<a class="box-rail-pill" href="/box/{b["id"]}/"><span class="box-rail-name">{b["en"]}</span>'
-        f'<span class="box-rail-zh">{b["zh"]}</span><span class="box-rail-count">{len(b["tools"])}</span></a>'
+        f'<a class="other-box-card" href="/box/{b["id"]}/">'
+        f'<span class="other-box-num">{BOXES.index(b) + 1:02d}</span>'
+        f'<span class="other-box-copy"><b>{b["en"]}</b> <span class="box-zh">{b["zh"]}</span>'
+        f'<span class="other-box-desc">{esc(b["desc"])} · {len(b["tools"])} 件</span></span>'
+        f'<span class="tool-arrow">↗</span></a>'
         for b in BOXES if b["id"] != box["id"])
+    first_names = "、".join(t["name"] for t in box["tools"][:6])
+    faq_items = [
+        (f"{box['en']} · {box['zh']}里有哪些工具？",
+         f"这只盒子共有 {len(box['tools'])} 件工具，包括{first_names}等。完整清单就在本页上方的工具目录里，每件工具都拥有独立页面与极简网址。"),
+        ("这些工具需要登录、注册或付费吗？",
+         f"都不需要。{box['en']} · {box['zh']}里的 {len(box['tools'])} 件工具全部免登录、无注册墙、无使用次数限制，打开独立页面即可使用。"),
+        ("工具是在本地运行还是会上传数据？",
+         f"按处理方式分为两类：{n_local} 件在浏览器本地运行，输入内容不会离开你的设备；{n_online} 件需要联网查询公开数据，由浏览器直接请求对应公开接口，不经过本站服务器。以每件工具页面的标注为准。"),
+        ("怎样快速找到这只盒子里的某个工具？",
+         "在首页搜索框输入工具名、拼音首字母或别名，或按 /、Ctrl K 打开全局命令面板；也可以打开全部工具索引，按盒子和英文名首字母筛选。"),
+        (f"{box['en']} · {box['zh']}和其他盒子有什么不同？",
+         f"全站共有 {len(BOXES)} 只盒子、{TOTAL} 件工具，每只盒子聚焦一类任务。{box['en']} · {box['zh']}主要覆盖：{esc(box['desc'])}。你可以从本页底部的其他盒子继续浏览。"),
+    ]
     body = f"""
 <section class="page-hero"><div class="container">
-<nav class="crumbs"><a href="/">首页</a><span class="crumb-sep">/</span><span>{box['en']} · {box['zh']}</span></nav>
-<div class="section-kicker"><span class="kicker-num">{box['code']}</span><span class="kicker-en">{box['en'].upper()} / {len(box['tools'])} TOOLS</span></div>
-<h1>{box['en']} {box['zh']}</h1>
+<nav class="crumbs"><a href="/">首页</a><span class="crumb-sep">/</span>
+<a href="/tools/">全部工具</a><span class="crumb-sep">/</span><span>{box['en']} · {box['zh']}</span></nav>
+<div class="page-hero-grid">
+<div>
+<div class="section-kicker"><span class="kicker-num">{box_no:02d}</span><span class="kicker-en">{box['code']} / {box['en'].upper()} / BOX HUB</span></div>
+<h1>{box['en']}<br><span class="title-muted">{box['zh']}</span></h1>
 <p class="lead">{esc(box['desc'])}</p>
-<div class="dir-list" style="margin-top:28px">{rows}</div>
-<div class="box-rail"><div class="box-rail-head"><h2>其他盒子</h2><span>THE OTHER BOXES</span></div>
-<div class="box-rail-list">{others}</div></div>
+<div class="meta-pills"><span class="meta-pill">{SITE_DOMAIN}/box/{box['id']}</span>
+<span class="meta-pill">{len(box['tools'])} 件工具</span><span class="meta-pill">免登录</span>
+<span class="meta-pill">即开即用</span><span class="meta-pill">第 {box_no:02d} / {len(BOXES)} 只盒子</span></div>
+<div class="row wrap" style="margin-top:22px">
+<a class="btn btn-ghost" href="/#box-{box['id']}">在首页展开这只盒子</a>
+<a class="btn btn-ghost" href="/tools/">全部 {TOTAL} 件工具索引</a></div>
+</div>
+<div class="fig-card">
+<div class="hero-art-head"><span>FIG.02 / BOX PAGE</span><span>NO. {box_no:02d} / {len(BOXES)}</span></div>
+<div class="fig-card-icon">{pixel(box['id'] + '-box')}</div>
+<div class="fig-card-code">{box_no:02d} · {box['code']} / {box['en'].upper()}</div>
+<div class="hero-art-foot"><span>OPEN. PICK. DONE.</span><span class="acid">{len(box['tools'])} TOOLS</span></div>
+</div>
+</div>
+<div class="dir-head">
+<div class="section-kicker"><span class="kicker-num">▣</span><span class="kicker-en">{box['en'].upper()} / BOX DIRECTORY</span></div>
+<p class="dir-head-note">{len(box['tools'])} 件工具 · 全部免登录 · 点击直达独立页面</p>
+</div>
+<div class="stats stats-3">
+<div class="stat"><div class="stat-copy"><b>TOOLS</b></div><div class="stat-num">{len(box['tools'])}</div><div class="stat-copy">件免登录工具</div></div>
+<div class="stat"><div class="stat-copy"><b>LOCAL</b></div><div class="stat-num">{n_local:02d}</div><div class="stat-copy">件浏览器本地处理</div></div>
+<div class="stat"><div class="stat-copy"><b>ONLINE</b></div><div class="stat-num">{n_online:02d}</div><div class="stat-copy">件直连公开接口</div></div>
+</div>
+<div class="dir-list" style="margin-top:26px">{rows}</div>
+<div class="guide-grid">
+<div class="panel"><div class="section-kicker"><span class="kicker-num">?</span><span class="kicker-en">HOW TO USE</span></div>
+<h2 class="guide-title">这只盒子怎么用</h2>
+<div class="guide-step"><span class="guide-step-no">01</span><span>把要处理的内容粘贴进来，或选择文件。</span></div>
+<div class="guide-step"><span class="guide-step-no">02</span><span>选择查询类型或调整参数。</span></div>
+<div class="guide-step"><span class="guide-step-no">03</span><span>复制结果或导出数据，用完即走。</span></div>
+<p class="hint">本盒子说明：{esc(box['desc'])}</p>
+</div>
+<div class="panel"><div class="section-kicker"><span class="kicker-num">i</span><span class="kicker-en">ABOUT THIS BOX</span></div>
+<h2 class="guide-title">关于「{box['en']} · {box['zh']}」</h2>
+<p>{esc(box['desc'])}</p>
+<p>{box['en']} · {box['zh']}是本站的第 {box_no} 只盒子（{box['code']}），共收录 {len(box['tools'])} 件工具，其中 {n_local} 件在浏览器本地处理、{n_online} 件浏览器直连公开接口。</p>
+<p>每件工具都有独立页面与极简网址，例如 <span class="meta-pill">{SITE_DOMAIN}/{box['tools'][0]['slug']}</span>。在首页按 / 或 Ctrl+K 可以搜索工具名、拼音首字母或别名。</p>
+</div>
+</div>
+<div class="faq-block">
+<div class="section-kicker"><span class="kicker-num">FAQ</span><span class="kicker-en">COMMON QUESTIONS</span></div>
+<h2 class="faq-block-title">常见问题</h2>
+{faq_html(faq_items)}
+</div>
+<div class="related">
+<div class="related-head"><div>
+<div class="section-kicker"><span class="kicker-num">↳</span><span class="kicker-en">MORE BOXES / {len(BOXES) - 1}</span></div>
+<h2>其他 {len(BOXES) - 1} 只盒子</h2></div>
+<div class="row"><a class="btn btn-ghost btn-sm" href="/tools/">全部 {TOTAL} 件工具索引</a>
+<a class="btn btn-ghost btn-sm" href="/">回到百宝箱</a></div></div>
+<div class="other-boxes-grid">{others}</div>
+</div>
 </div></section>
 """
     return page(f"{box['en']} · {box['zh']}（{len(box['tools'])} 件工具）— {SITE_DOMAIN}",
@@ -400,23 +508,25 @@ def box_body(box):
 def tool_body(box, tool, idx):
     slug = tool["slug"]
     siblings = box["tools"]
-    prev_t = siblings[idx - 1] if idx > 0 else None
-    next_t = siblings[idx + 1] if idx + 1 < len(siblings) else None
-    related = [t for j, t in enumerate(siblings) if j != idx][:6]
+    prev_t = siblings[idx - 1]
+    next_t = siblings[(idx + 1) % len(siblings)]
+    rel_idx = [j for j in range(len(siblings)) if j != idx]
+    rel_pick = rel_idx[:3] + [j for j in rel_idx[-3:] if j not in rel_idx[:3]]
     related_html = "\n".join(
-        f'<a class="related-card" href="/{t["slug"]}/"><span class="tool-idx">{pixel(t["slug"])}</span>'
-        f'<span class="related-copy"><b>{esc(t["name"])}</b><span>{esc(t["desc"])}</span></span>'
-        f'<span class="tool-arrow">→</span></a>' for t in related)
+        f'<a class="related-card" href="/{siblings[j]["slug"]}/"><span class="tool-idx">{j + 1:02d}</span>'
+        f'<span class="related-copy"><b>{esc(siblings[j]["name"])}</b><span>{esc(siblings[j]["desc"])}</span></span>'
+        f'<span class="tool-arrow">↗</span></a>' for j in rel_pick)
     pager = ""
     if prev_t or next_t:
-        left = (f'<a class="pager-link" href="/{prev_t["slug"]}/"><span class="pager-kicker">PREV / 上一件</span>'
-                f'<b>{esc(prev_t["name"])}</b></a>') if prev_t else '<span></span>'
-        right = (f'<a class="pager-link next" href="/{next_t["slug"]}/"><span class="pager-kicker">NEXT / 下一件</span>'
-                 f'<b>{esc(next_t["name"])}</b></a>') if next_t else '<span></span>'
+        left = (f'<a class="pager-link" href="/{prev_t["slug"]}/"><span class="pager-kicker">← PREV / 上一件</span>'
+                f'<b>{esc(prev_t["name"])}</b></a>')
+        right = (f'<a class="pager-link next" href="/{next_t["slug"]}/"><span class="pager-kicker">NEXT / 下一件 →</span>'
+                 f'<b>{esc(next_t["name"])}</b></a>')
         pager = f'<div class="pager">{left}{right}</div>'
     if tool["done"]:
         root_html = '<div id="toolRoot"></div>'
-        status = "TOOL READY · 本地优先处理"
+        status = ("TOOL READY · 联网查询 · 浏览器直连公开接口" if slug in ONLINE_SLUGS
+                  else "TOOL READY · 纯本地处理 · 内容不上传")
     else:
         root_html = f"""<div class="placeholder"><div class="big">▣</div>
 <h2>这件工具还在盒子里组装</h2>
@@ -439,29 +549,65 @@ def tool_body(box, tool, idx):
 <div class="tool-hero">
 <div class="tool-meta-line">{box['code']} / {box['en'].upper()} / {slug.upper()}</div>
 <div class="tool-hero-grid">
-<div><h1>{esc(tool['name'])}</h1><p class="sub">{esc(tool['desc'])}</p>
+<div><div class="tool-hero-icon">{pixel(slug)}</div>
+<h1>{esc(tool['name'])}</h1><p class="sub">{esc(tool['desc'])}</p>
 <div class="meta-pills"><span class="meta-pill">{SITE_DOMAIN}/{slug}</span>
 <span class="meta-pill">免登录</span><span class="meta-pill">即开即用</span>
 <span class="meta-pill">{box['en'].upper()} · {idx + 1:02d}/{len(siblings)}</span></div></div>
-<div class="tool-actions">
+<div class="tool-actions" style="margin-top:20px">
 <button class="btn btn-ghost btn-sm" id="toolPinToggle" data-slug="{slug}" type="button">☆ <span>收藏</span></button>
 <button class="btn btn-ghost btn-sm" id="toolShareBtn" type="button">分享</button>
-</div></div></div>
+</div></div>
+<div class="fig-card">
+<div class="hero-art-head"><span>FIG.02 / TOOL PAGE</span><span>NO. {idx + 1:02d} / {len(siblings)}</span></div>
+<div class="fig-card-icon">{pixel(slug)}</div>
+<div class="fig-card-code">{idx + 1:02d} · {box['code']} / {box['en'].upper()}</div>
+<div class="hero-art-foot"><span>OPEN. USE. DONE.</span><span class="acid">{slug.upper()}</span></div>
+</div>
+</div></div>
 <div class="tool-card">
-<div class="tool-status"><span class="dot"></span>{status}<span>·</span><span>内容不上传（联网工具除外）</span></div>
+<div class="tool-status"><span class="dot"></span>{status}</div>
 {root_html}
 </div>
+<div class="tool-guide">
 <div class="guide-grid">
-<div class="panel"><div class="section-kicker"><span class="kicker-num">HOW</span><span class="kicker-en">HOW TO USE</span></div>
+<div class="panel"><div class="section-kicker"><span class="kicker-num">?</span><span class="kicker-en">HOW TO USE</span></div>
 <h2 class="guide-title">三步用顺手</h2>
 <div class="guide-step"><span class="guide-step-no">01</span><span>把要处理的内容粘贴进来，或选择文件。</span></div>
-<div class="guide-step"><span class="guide-step-no">02</span><span>按需要调整选项，结果实时出现。</span></div>
-<div class="guide-step"><span class="guide-step-no">03</span><span>复制结果或下载文件，用完即走。</span></div>
+<div class="guide-step"><span class="guide-step-no">02</span><span>调整选项、参数或测试文本，结果实时出现。</span></div>
+<div class="guide-step"><span class="guide-step-no">03</span><span>复制结果、下载文件或直接预览，用完即走。</span></div>
+<p class="hint">本工具说明：{'联网查询，浏览器直连公开接口。' if slug in ONLINE_SLUGS else '纯本地处理 · 内容不上传。'}</p>
 </div>
-<div class="panel"><div class="section-kicker"><span class="kicker-num">ABOUT</span><span class="kicker-en">ABOUT THIS TOOL</span></div>
+<div class="panel"><div class="section-kicker"><span class="kicker-num">i</span><span class="kicker-en">ABOUT THIS TOOL</span></div>
 <h2 class="guide-title">关于「{esc(tool['name'])}」</h2>
-<p>{esc(tool['desc'])}。这件工具属于 {box['en']}（{box['zh']}），免登录、即开即用；处理尽量在你的浏览器本地完成。</p>
-<p><span class="meta-pill">{SITE_DOMAIN}/{slug}</span></p>
+<p>{esc(tool['desc'])}。</p>
+<p>「{esc(tool['name'])}」属于本站的 {box['en']} · {box['zh']}，处理方式为「{'联网查询' if slug in ONLINE_SLUGS else '本地处理'}」。免登录、即开即用。</p>
+<p><strong>使用提示</strong></p>
+<ul>
+<li>{'查询由浏览器直接请求公开接口，不经过本站服务器' if slug in ONLINE_SLUGS else '全部本地处理，内容不会离开浏览器'}</li>
+<li>每个工具都有独立 URL，方便收藏和分享</li>
+<li>当前页面地址为 <span class="meta-pill">{SITE_DOMAIN}/{slug}</span>，可以收藏、复制链接或直接分享给同事</li>
+</ul>
+<p>想逛完整只盒子？打开 <a href="/box/{box['id']}/">{box['en']} · {box['zh']} 盒子主页</a>。</p>
+</div>
+</div>
+<div class="faq-block">
+<div class="section-kicker"><span class="kicker-num">FAQ</span><span class="kicker-en">COMMON QUESTIONS</span></div>
+<h2 class="faq-block-title">常见问题</h2>
+{faq_html([
+    (f"使用「{tool['name']}」需要登录、注册或付费吗？",
+     f"不需要。全站免登录、无注册墙、无使用次数限制，「{tool['name']}」打开即用；它属于 {box['en']}（{box['zh']}），是站内 {TOTAL} 件小工具中的一件。"),
+    ("我输入的数据会被上传或保存吗？",
+     ("查询由浏览器直接请求公开接口，输入内容不经过本站服务器，也不会被本站保存。" if slug in ONLINE_SLUGS
+      else "不会离开浏览器。纯本地处理 · 内容不上传。所有计算都在你的设备上完成，本站不会收到你输入的内容。")),
+    (f"「{tool['name']}」需要联网才能使用吗？",
+     ("需要联网查询公开数据；页面本身加载完成后，输入与结果处理都在浏览器里完成。" if slug in ONLINE_SLUGS
+      else f"不需要。「{tool['name']}」属于本地优先工具，页面加载完成后即可在浏览器中离线完成处理，输入内容不会上传。")),
+    (f"可以在手机上使用「{tool['name']}」吗？",
+     "可以。页面采用响应式布局，在手机、平板与桌面浏览器中都能正常使用；涉及大段文本或表格的工具，建议横屏或使用桌面端获得更宽的视野。"),
+    (f"{box['en']} 里还有哪些相关工具？",
+     f"同一只盒子里还有{'、'.join(t['name'] for t in siblings[:4] if t['slug'] != slug)}等，共 {len(siblings)} 件工具。可以打开 {box['en']} · {box['zh']}盒子主页查看全部工具，或前往全部工具索引浏览站内全部 {TOTAL} 件工具。"),
+])}
 </div>
 </div>
 <div class="related">
