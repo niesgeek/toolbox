@@ -1,0 +1,3007 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WZ 百宝箱 · 打开就能用的极客工具盒 — BOX.WZ.ORG</title>
+<meta name="description" content="BOX.WZ.ORG 是一只装着 332 件小工具的百宝箱，共 14 只小盒子。免登录、即开即用。">
+<link rel="canonical" href="https://box.wz.org/">
+<meta name="theme-color" content="#F4F5F3">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BOX.WZ.ORG">
+<meta property="og:title" content="WZ 百宝箱 · 打开就能用的极客工具盒 — BOX.WZ.ORG">
+<meta property="og:description" content="BOX.WZ.ORG 是一只装着 332 件小工具的百宝箱，共 14 只小盒子。免登录、即开即用。">
+<meta property="og:url" content="https://box.wz.org/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<script src="/assets/js/theme-init.js?v=1.3.0"></script>
+<link rel="stylesheet" href="/assets/css/styles.css?v=1.3.0">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"BOX.WZ.ORG — WZ 百宝箱",
+"url":"https://box.wz.org/","inLanguage":"zh-CN",
+"potentialAction":{"@type":"SearchAction","target":"https://box.wz.org/?q={search_term_string}",
+"query-input":"required name=search_term_string"}}
+</script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="/" aria-label="BOX.WZ.ORG 首页">
+<span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></span>
+<span class="brand-text"><span class="brand-name"><span class="brand-box">BOX</span>.WZ.ORG</span>
+<span class="brand-sub">WZ TOOLBOX</span></span></a>
+<nav class="main-nav">
+<a href="/#boxes">工具盒子</a><a href="/tools/">全部工具</a><a href="/#why">为什么是盒子</a>
+<a href="/about/">关于盒子</a><a href="/contact/">联系我们</a>
+</nav>
+<div class="header-actions">
+<button class="cmd-trigger" id="cmdTrigger" type="button">⌕ <span class="cmd-trigger-text">搜索工具</span> <kbd>Ctrl K</kbd></button>
+<button class="theme-toggle" id="themeToggle" type="button" aria-label="切换主题">◐ <span class="theme-toggle-label">AUTO</span></button>
+<span class="header-status"><span class="status-dot"></span>332 TOOLS ONLINE</span>
+<a class="btn btn-primary btn-sm header-cta" href="/#boxes">打开百宝箱 ↓</a>
+</div></div></header>
+<main id="main">
+
+<section class="hero"><div class="container hero-grid">
+<div class="hero-copy">
+<div class="hero-eyebrow"><span class="pill pill-dark">WZ TOOLBOX</span>
+<span class="pill">332 件小工具 · 14 只小盒子 · 0 次登录</span></div>
+<h1 class="hero-title">Open the box,<br>get the <span class="hl">tools</span>.</h1>
+<p class="hero-cn">打开百宝箱，解决小麻烦。</p>
+<p class="hero-sub"><strong>BOX.WZ.ORG</strong> — 轻量、免登录、即开即用的个人效率与网络工具集。</p>
+<div class="hero-search"><span aria-hidden="true">⌕</span>
+<input id="heroSearch" type="text" placeholder="搜索工具，试试 erweima / qr / 时间戳" autocomplete="off">
+<kbd>Ctrl K</kbd></div>
+<p class="hero-note">支持拼音 / 首字母 / 别名匹配 · 按 / 或 Ctrl K 打开全局命令面板</p>
+<div class="hero-random"><div class="hero-random-label">RANDOM · 随机推荐</div>
+<div class="quick-pills" id="randomPills"></div></div>
+<div class="hero-trust"><span><span class="status-dot"></span>无需注册</span>
+<span>本地优先处理</span><span>免费直接用</span></div>
+</div>
+<div>
+<div class="hero-art">
+<div class="hero-art-head"><span>FIG.01 / TREASURE BOX</span><span>332 TOOLS INSIDE</span></div>
+<svg class="hero-svg" viewBox="0 0 100 90" role="img" aria-label="像素百宝箱"><rect x="20" y="10" width="10" height="10" fill="#111"/><rect x="30" y="10" width="10" height="10" fill="#111"/><rect x="40" y="10" width="10" height="10" fill="#111"/><rect x="50" y="10" width="10" height="10" fill="#111"/><rect x="60" y="10" width="10" height="10" fill="#111"/><rect x="70" y="10" width="10" height="10" fill="#111"/><rect x="10" y="20" width="10" height="10" fill="#111"/><rect x="20" y="20" width="10" height="10" fill="#111"/><rect x="30" y="20" width="10" height="10" fill="#111"/><rect x="40" y="20" width="10" height="10" fill="#111"/><rect x="50" y="20" width="10" height="10" fill="#111"/><rect x="60" y="20" width="10" height="10" fill="#111"/><rect x="70" y="20" width="10" height="10" fill="#111"/><rect x="80" y="20" width="10" height="10" fill="#111"/><rect x="10" y="40" width="10" height="10" fill="#111"/><rect x="80" y="40" width="10" height="10" fill="#111"/><rect x="10" y="50" width="10" height="10" fill="#111"/><rect x="80" y="50" width="10" height="10" fill="#111"/><rect x="10" y="60" width="10" height="10" fill="#111"/><rect x="80" y="60" width="10" height="10" fill="#111"/><rect x="10" y="70" width="10" height="10" fill="#111"/><rect x="20" y="70" width="10" height="10" fill="#111"/><rect x="30" y="70" width="10" height="10" fill="#111"/><rect x="40" y="70" width="10" height="10" fill="#111"/><rect x="50" y="70" width="10" height="10" fill="#111"/><rect x="60" y="70" width="10" height="10" fill="#111"/><rect x="70" y="70" width="10" height="10" fill="#111"/><rect x="80" y="70" width="10" height="10" fill="#111"/><rect x="20" y="40" width="60" height="30" fill="#D4FF33"/><rect x="45" y="30" width="10" height="20" fill="#111"/><rect x="47" y="36" width="6" height="6" fill="#D4FF33"/><rect x="3" y="3" width="4" height="4" fill="#111"/><rect x="93" y="3" width="4" height="4" fill="#111"/><rect x="3" y="33" width="4" height="4" fill="#111"/><rect x="93" y="53" width="4" height="4" fill="#111"/><rect x="23" y="83" width="4" height="4" fill="#111"/><rect x="73" y="83" width="4" height="4" fill="#111"/></svg>
+<div class="hero-art-foot"><span>OPEN. PICK. DONE.</span><span class="acid">NO LOGIN REQUIRED</span></div>
+</div>
+<div class="pin-box" id="pinnedBox">
+<div class="pin-head"><span class="pin-title">★ 我的常用</span>
+<span class="pin-count">PINNED · <span id="pinnedCount">00 件</span></span></div>
+<div id="pinnedList"></div>
+</div>
+</div>
+</div>
+<div class="container">
+<div class="stats">
+<div class="stat"><div class="stat-num">332</div><div class="stat-copy"><b>件顺手工具</b><span>HANDY TOOLS</span></div></div>
+<div class="stat"><div class="stat-num">14</div><div class="stat-copy"><b>只功能盒子</b><span>MINI BOXES</span></div></div>
+<div class="stat"><div class="stat-num">00</div><div class="stat-copy"><b>登录与注册</b><span>ZERO LOGIN</span></div></div>
+<div class="stat"><div class="stat-num">LOCAL</div><div class="stat-copy"><b>本地优先处理</b><span>DATA FIRST</span></div></div>
+</div>
+<div class="box-rail">
+<div class="box-rail-head"><h2>BOX RAIL / QUICK JUMP</h2><span>14 只盒子 · 点一下直达</span></div>
+<div class="box-rail-list"><a class="box-rail-pill" href="#boxes"><span class="box-rail-name">全部盒子</span><span class="box-rail-count">332</span></a>
+<a class="box-rail-pill" href="#box-net"><span data-pixel="net"></span><span class="box-rail-name">Net Box</span><span class="box-rail-zh">网络盒</span><span class="box-rail-count">20</span></a>
+<a class="box-rail-pill" href="#box-ai"><span data-pixel="ai"></span><span class="box-rail-name">AI Box</span><span class="box-rail-zh">智能盒</span><span class="box-rail-count">14</span></a>
+<a class="box-rail-pill" href="#box-dev"><span data-pixel="dev"></span><span class="box-rail-name">Dev Box</span><span class="box-rail-zh">开发盒</span><span class="box-rail-count">35</span></a>
+<a class="box-rail-pill" href="#box-doc"><span data-pixel="doc"></span><span class="box-rail-name">Doc Box</span><span class="box-rail-zh">文档盒</span><span class="box-rail-count">18</span></a>
+<a class="box-rail-pill" href="#box-daily"><span data-pixel="daily"></span><span class="box-rail-name">Daily Box</span><span class="box-rail-zh">日常盒</span><span class="box-rail-count">30</span></a>
+<a class="box-rail-pill" href="#box-text"><span data-pixel="text"></span><span class="box-rail-name">Text Box</span><span class="box-rail-zh">文本盒</span><span class="box-rail-count">25</span></a>
+<a class="box-rail-pill" href="#box-convert"><span data-pixel="convert"></span><span class="box-rail-name">Convert Box</span><span class="box-rail-zh">转换盒</span><span class="box-rail-count">30</span></a>
+<a class="box-rail-pill" href="#box-calc"><span data-pixel="calc"></span><span class="box-rail-name">Calc Box</span><span class="box-rail-zh">计算盒</span><span class="box-rail-count">26</span></a>
+<a class="box-rail-pill" href="#box-web"><span data-pixel="web"></span><span class="box-rail-name">Web Box</span><span class="box-rail-zh">站长盒</span><span class="box-rail-count">19</span></a>
+<a class="box-rail-pill" href="#box-safe"><span data-pixel="safe"></span><span class="box-rail-name">Safe Box</span><span class="box-rail-zh">安全盒</span><span class="box-rail-count">26</span></a>
+<a class="box-rail-pill" href="#box-design"><span data-pixel="design"></span><span class="box-rail-name">Design Box</span><span class="box-rail-zh">设计盒</span><span class="box-rail-count">39</span></a>
+<a class="box-rail-pill" href="#box-ref"><span data-pixel="ref"></span><span class="box-rail-name">Ref Box</span><span class="box-rail-zh">速查盒</span><span class="box-rail-count">15</span></a>
+<a class="box-rail-pill" href="#box-fun"><span data-pixel="fun"></span><span class="box-rail-name">Fun Box</span><span class="box-rail-zh">趣味盒</span><span class="box-rail-count">27</span></a>
+<a class="box-rail-pill" href="#box-media"><span data-pixel="media"></span><span class="box-rail-name">Media Box</span><span class="box-rail-zh">影音盒</span><span class="box-rail-count">8</span></a></div>
+</div>
+</div></section>
+
+<section class="section" id="boxes"><div class="container">
+<div class="section-kicker"><span class="kicker-num">01</span><span class="kicker-en">THE BOXES</span></div>
+<h2 class="section-title">Pick a box.<br><span class="title-muted">挑个顺手的。</span></h2>
+<p class="section-lead">14 只小盒子，332 件趁手工具。每只盒子先展示 4 件常用工具，点「展开其余」原地看完；也可以去 <a href="/tools/">全部工具</a> 按盒子与首字母筛选。没有注册墙，点开就能用。</p>
+<div class="boxes-grid"><article class="box-card box-net" id="box-net">
+<div class="box-head"><span class="box-icon"><span data-pixel="net-box"></span></span>
+<div class="box-heading"><div class="box-code">BOX_01 / NET BOX</div>
+<h3>Net Box <span class="box-zh">网络盒</span></h3></div>
+<span class="box-count">20</span></div>
+<p class="box-desc">查 IP、看 DNS、测网速、算子网。网络上的小问题，先在这里照一照 <a class="box-desc-link" href="/box/net/">盒子主页 →</a></p>
+<div class="tool-list tool-list-preview"><div class="tool-row" data-tool="ip" data-box="net">
+<a class="tool-open" href="/ip/">
+<span class="tool-idx"><span data-pixel="ip"></span></span>
+<span class="tool-info"><span class="tool-name">IP 查询</span>
+<span class="tool-desc">IP 情报工作台：归属地、ASN、点阵地图、线路画像与 DNS 批量查询</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="ip" aria-label="收藏 IP 查询">★</button>
+</div>
+<div class="tool-row" data-tool="dns" data-box="net">
+<a class="tool-open" href="/dns/">
+<span class="tool-idx"><span data-pixel="dns"></span></span>
+<span class="tool-info"><span class="tool-name">DNS 检测</span>
+<span class="tool-desc">DNS 工作台：记录总览、3 家公共解析器传播比对、CNAME 解析链、NS / SOA、DNSSEC 与 SPF / DMARC / DKIM / MX 邮件体检</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="dns" aria-label="收藏 DNS 检测">★</button>
+</div>
+<div class="tool-row" data-tool="speed" data-box="net">
+<a class="tool-open" href="/speed/">
+<span class="tool-idx"><span data-pixel="speed"></span></span>
+<span class="tool-info"><span class="tool-name">网络测速</span>
+<span class="tool-desc">测一测当前线路的延迟、下载与上传速度</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="speed" aria-label="收藏 网络测速">★</button>
+</div>
+<div class="tool-row" data-tool="ua" data-box="net">
+<a class="tool-open" href="/ua/">
+<span class="tool-idx"><span data-pixel="ua"></span></span>
+<span class="tool-info"><span class="tool-name">UA 解析</span>
+<span class="tool-desc">一眼看懂当前浏览器、系统与设备</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="ua" aria-label="收藏 UA 解析">★</button>
+</div></div>
+<div class="tool-list tool-list-more" hidden><div class="tool-row" data-tool="cidr" data-box="net">
+<a class="tool-open" href="/cidr/">
+<span class="tool-idx"><span data-pixel="cidr"></span></span>
+<span class="tool-info"><span class="tool-name">CIDR 子网计算</span>
+<span class="tool-desc">输入 IP/CIDR，算出网段、掩码、广播地址与可用主机范围</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="cidr" aria-label="收藏 CIDR 子网计算">★</button>
+</div>
+<div class="tool-row" data-tool="ipv6" data-box="net">
+<a class="tool-open" href="/ipv6/">
+<span class="tool-idx"><span data-pixel="ipv6"></span></span>
+<span class="tool-info"><span class="tool-name">IPv6 格式化</span>
+<span class="tool-desc">压缩、展开、校验 IPv6 地址，并识别地址类型</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="ipv6" aria-label="收藏 IPv6 格式化">★</button>
+</div>
+<div class="tool-row" data-tool="urlparse" data-box="net">
+<a class="tool-open" href="/urlparse/">
+<span class="tool-idx"><span data-pixel="urlparse"></span></span>
+<span class="tool-info"><span class="tool-name">URL 解析器</span>
+<span class="tool-desc">拆解协议、主机、端口、路径与查询参数，并高亮编码字符</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="urlparse" aria-label="收藏 URL 解析器">★</button>
+</div>
+<div class="tool-row" data-tool="hdr" data-box="net">
+<a class="tool-open" href="/hdr/">
+<span class="tool-idx"><span data-pixel="hdr"></span></span>
+<span class="tool-info"><span class="tool-name">HTTP 头解析</span>
+<span class="tool-desc">粘贴原始请求头或响应头，转成清晰表格并解释常见字段</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="hdr" aria-label="收藏 HTTP 头解析">★</button>
+</div>
+<div class="tool-row" data-tool="port" data-box="net">
+<a class="tool-open" href="/port/">
+<span class="tool-idx"><span data-pixel="port"></span></span>
+<span class="tool-info"><span class="tool-name">端口速查</span>
+<span class="tool-desc">常见 TCP / UDP 端口用途速查，支持搜索与复制</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="port" aria-label="收藏 端口速查">★</button>
+</div>
+<div class="tool-row" data-tool="rdap" data-box="net">
+<a class="tool-open" href="/rdap/">
+<span class="tool-idx"><span data-pixel="rdap"></span></span>
+<span class="tool-info"><span class="tool-name">域名查询工作台</span>
+<span class="tool-desc">域名注册信息工作台：RDAP / WHOIS 双通道查询、平台命名空间识别、注册 / 续费 / 转入参考价与批量对比 CSV</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="rdap" aria-label="收藏 域名查询工作台">★</button>
+</div>
+<div class="tool-row" data-tool="ipv4" data-box="net">
+<a class="tool-open" href="/ipv4/">
+<span class="tool-idx"><span data-pixel="ipv4"></span></span>
+<span class="tool-info"><span class="tool-name">IPv4 地址工具</span>
+<span class="tool-desc">把 IPv4 地址与整数、十六进制、二进制、PTR 域名互转，并判断类别与保留段</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="ipv4" aria-label="收藏 IPv4 地址工具">★</button>
+</div>
+<div class="tool-row" data-tool="subnet" data-box="net">
+<a class="tool-open" href="/subnet/">
+<span class="tool-idx"><span data-pixel="subnet"></span></span>
+<span class="tool-info"><span class="tool-name">子网划分计算</span>
+<span class="tool-desc">按指定数量把一个 IPv4 网段等分为多个子网，列出网络地址、可用范围与广播地址</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="subnet" aria-label="收藏 子网划分计算">★</button>
+</div>
+<div class="tool-row" data-tool="cidrmerge" data-box="net">
+<a class="tool-open" href="/cidrmerge/">
+<span class="tool-idx"><span data-pixel="cidrmerge"></span></span>
+<span class="tool-info"><span class="tool-name">CIDR 合并汇总</span>
+<span class="tool-desc">把多行 IPv4 CIDR 或地址范围合并成最小 CIDR 列表，并统计覆盖地址数</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="cidrmerge" aria-label="收藏 CIDR 合并汇总">★</button>
+</div>
+<div class="tool-row" data-tool="dnslookup" data-box="net">
+<a class="tool-open" href="/dnslookup/">
+<span class="tool-idx"><span data-pixel="dnslookup"></span></span>
+<span class="tool-info"><span class="tool-name">批量 DNS 查询</span>
+<span class="tool-desc">一次查询多个域名的 A / AAAA / MX / TXT 等记录，结果汇总成表格</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="dnslookup" aria-label="收藏 批量 DNS 查询">★</button>
+</div>
+<div class="tool-row" data-tool="ptr" data-box="net">
+<a class="tool-open" href="/ptr/">
+<span class="tool-idx"><span data-pixel="ptr"></span></span>
+<span class="tool-info"><span class="tool-name">IP 反向解析 PTR</span>
+<span class="tool-desc">在 IPv4 / IPv6 地址与 in-addr.arpa / ip6.arpa 反向域名之间互转，并可选查 PTR 记录</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="ptr" aria-label="收藏 IP 反向解析 PTR">★</button>
+</div>
+<div class="tool-row" data-tool="randomip" data-box="net">
+<a class="tool-open" href="/randomip/">
+<span class="tool-idx"><span data-pixel="randomip"></span></span>
+<span class="tool-info"><span class="tool-name">随机 IP / MAC 生成</span>
+<span class="tool-desc">按网段或前缀批量生成随机 IPv4、IPv6、ULA、MAC 地址与端口号</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="randomip" aria-label="收藏 随机 IP / MAC 生成">★</button>
+</div>
+<div class="tool-row" data-tool="transfer" data-box="net">
+<a class="tool-open" href="/transfer/">
+<span class="tool-idx"><span data-pixel="transfer"></span></span>
+<span class="tool-info"><span class="tool-name">传输时间计算器</span>
+<span class="tool-desc">输入文件大小与带宽，估算下载 / 上传所需时间，附常见带宽参考表</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="transfer" aria-label="收藏 传输时间计算器">★</button>
+</div>
+<div class="tool-row" data-tool="range2cidr" data-box="net">
+<a class="tool-open" href="/range2cidr/">
+<span class="tool-idx"><span data-pixel="range2cidr"></span></span>
+<span class="tool-info"><span class="tool-name">IP 范围转 CIDR</span>
+<span class="tool-desc">把 IPv4 起止地址范围合并为最简 CIDR 列表，也支持 CIDR 反查网络地址、广播地址、掩码与主机数</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="range2cidr" aria-label="收藏 IP 范围转 CIDR">★</button>
+</div>
+<div class="tool-row" data-tool="harview" data-box="net">
+<a class="tool-open" href="/harview/">
+<span class="tool-idx"><span data-pixel="harview"></span></span>
+<span class="tool-info"><span class="tool-name">HAR 性能分析</span>
+<span class="tool-desc">导入浏览器导出的 .har 文件，查看请求耗时瀑布图、状态码、响应头与慢请求排行</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="harview" aria-label="收藏 HAR 性能分析">★</button>
+</div>
+<div class="tool-row" data-tool="hdrcmp" data-box="net">
+<a class="tool-open" href="/hdrcmp/">
+<span class="tool-idx"><span data-pixel="hdrcmp"></span></span>
+<span class="tool-info"><span class="tool-name">HTTP 响应头对比</span>
+<span class="tool-desc">粘贴两组 HTTP 响应头，逐项高亮新增、缺失与值变化的字段，快速定位缓存与安全头差异</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="hdrcmp" aria-label="收藏 HTTP 响应头对比">★</button>
+</div></div>
+<button class="box-more-toggle" type="button" aria-expanded="false">
+<span class="box-more-plus">+</span>
+<span class="more-closed">展开其余 16 件</span>
+<span class="more-open" hidden>收起其余 16 件</span>
+<span class="box-more-meta">BOX_01</span></button>
+</article><article class="box-card box-ai" id="box-ai">
+<div class="box-head"><span class="box-icon"><span data-pixel="ai-box"></span></span>
+<div class="box-heading"><div class="box-code">BOX_02 / AI BOX</div>
+<h3>AI Box <span class="box-zh">智能盒</span></h3></div>
+<span class="box-count">14</span></div>
+<p class="box-desc">接上模型、拼好提示词、洗干净文本、看懂输出。让 AI 干活的准备与检查工作都在这里 <a class="box-desc-link" href="/box/ai/">盒子主页 →</a></p>
+<div class="tool-list tool-list-preview"><div class="tool-row" data-tool="chat" data-box="ai">
+<a class="tool-open" href="/chat/">
+<span class="tool-idx"><span data-pixel="chat"></span></span>
+<span class="tool-info"><span class="tool-name">AI 对话</span>
+<span class="tool-desc">接入 OpenAI 兼容接口，用自己的密钥对话</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="chat" aria-label="收藏 AI 对话">★</button>
+</div>
+<div class="tool-row" data-tool="prompt" data-box="ai">
+<a class="tool-open" href="/prompt/">
+<span class="tool-idx"><span data-pixel="prompt"></span></span>
+<span class="tool-info"><span class="tool-name">提示词工坊</span>
+<span class="tool-desc">把模糊想法拼成结构清晰的 AI 提示词</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="prompt" aria-label="收藏 提示词工坊">★</button>
+</div>
+<div class="tool-row" data-tool="clean" data-box="ai">
+<a class="tool-open" href="/clean/">
+<span class="tool-idx"><span data-pixel="clean"></span></span>
+<span class="tool-info"><span class="tool-name">文本清洗</span>
+<span class="tool-desc">去空格、空行、重复行，整理粘贴的脏文本</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="clean" aria-label="收藏 文本清洗">★</button>
+</div>
+<div class="tool-row" data-tool="tokens" data-box="ai">
+<a class="tool-open" href="/tokens/">
+<span class="tool-idx"><span data-pixel="tokens"></span></span>
+<span class="tool-info"><span class="tool-name">Token 估算</span>
+<span class="tool-desc">估算中英文内容的大模型 Token 与成本</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="tokens" aria-label="收藏 Token 估算">★</button>
+</div></div>
+<div class="tool-list tool-list-more" hidden><div class="tool-row" data-tool="promptlib" data-box="ai">
+<a class="tool-open" href="/promptlib/">
+<span class="tool-idx"><span data-pixel="promptlib"></span></span>
+<span class="tool-info"><span class="tool-name">提示词模板库</span>
+<span class="tool-desc">精选多场景提示词模板，支持搜索、变量填槽与一键复制</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="promptlib" aria-label="收藏 提示词模板库">★</button>
+</div>
+<div class="tool-row" data-tool="wordcount" data-box="ai">
+<a class="tool-open" href="/wordcount/">
+<span class="tool-idx"><span data-pixel="wordcount"></span></span>
+<span class="tool-info"><span class="tool-name">字数统计</span>
+<span class="tool-desc">统计字符、汉字、单词、行数、段落与预计阅读时间</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="wordcount" aria-label="收藏 字数统计">★</button>
+</div>
+<div class="tool-row" data-tool="diff" data-box="ai">
+<a class="tool-open" href="/diff/">
+<span class="tool-idx"><span data-pixel="diff"></span></span>
+<span class="tool-info"><span class="tool-name">文本对比</span>
+<span class="tool-desc">逐行对比两段文本，高亮新增、删除与修改内容</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="diff" aria-label="收藏 文本对比">★</button>
+</div>
+<div class="tool-row" data-tool="markdown" data-box="ai">
+<a class="tool-open" href="/markdown/">
+<span class="tool-idx"><span data-pixel="markdown"></span></span>
+<span class="tool-info"><span class="tool-name">Markdown 预览</span>
+<span class="tool-desc">边写边渲染 Markdown，支持导出干净 HTML</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="markdown" aria-label="收藏 Markdown 预览">★</button>
+</div>
+<div class="tool-row" data-tool="freq" data-box="ai">
+<a class="tool-open" href="/freq/">
+<span class="tool-idx"><span data-pixel="freq"></span></span>
+<span class="tool-info"><span class="tool-name">词频统计</span>
+<span class="tool-desc">统计高频词与关键词密度，支持中英文分词与停用词过滤</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="freq" aria-label="收藏 词频统计">★</button>
+</div>
+<div class="tool-row" data-tool="read" data-box="ai">
+<a class="tool-open" href="/read/">
+<span class="tool-idx"><span data-pixel="read"></span></span>
+<span class="tool-info"><span class="tool-name">可读性分析</span>
+<span class="tool-desc">评估文章易读性、句长分布与英文 Flesch 阅读难度</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="read" aria-label="收藏 可读性分析">★</button>
+</div>
+<div class="tool-row" data-tool="keywords" data-box="ai">
+<a class="tool-open" href="/keywords/">
+<span class="tool-idx"><span data-pixel="keywords"></span></span>
+<span class="tool-info"><span class="tool-name">关键词提取</span>
+<span class="tool-desc">从中英文文本里提取高频关键词与权重，帮助快速抓住主题</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="keywords" aria-label="收藏 关键词提取">★</button>
+</div>
+<div class="tool-row" data-tool="summary" data-box="ai">
+<a class="tool-open" href="/summary/">
+<span class="tool-idx"><span data-pixel="summary"></span></span>
+<span class="tool-info"><span class="tool-name">文本摘要</span>
+<span class="tool-desc">按句子权重自动抽取要点，生成一段可复制的简洁摘要</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="summary" aria-label="收藏 文本摘要">★</button>
+</div>
+<div class="tool-row" data-tool="outline" data-box="ai">
+<a class="tool-open" href="/outline/">
+<span class="tool-idx"><span data-pixel="outline"></span></span>
+<span class="tool-info"><span class="tool-name">Markdown 大纲提取</span>
+<span class="tool-desc">从 Markdown 文本中提取标题层级，生成缩进大纲与目录清单</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="outline" aria-label="收藏 Markdown 大纲提取">★</button>
+</div>
+<div class="tool-row" data-tool="redact" data-box="ai">
+<a class="tool-open" href="/redact/">
+<span class="tool-idx"><span data-pixel="redact"></span></span>
+<span class="tool-info"><span class="tool-name">文本隐私脱敏</span>
+<span class="tool-desc">一键把文本中的手机号、邮箱、身份证、IP 与银行卡号打码</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="redact" aria-label="收藏 文本隐私脱敏">★</button>
+</div></div>
+<button class="box-more-toggle" type="button" aria-expanded="false">
+<span class="box-more-plus">+</span>
+<span class="more-closed">展开其余 10 件</span>
+<span class="more-open" hidden>收起其余 10 件</span>
+<span class="box-more-meta">BOX_02</span></button>
+</article><article class="box-card box-dev" id="box-dev">
+<div class="box-head"><span class="box-icon"><span data-pixel="dev-box"></span></span>
+<div class="box-heading"><div class="box-code">BOX_03 / DEV BOX</div>
+<h3>Dev Box <span class="box-zh">开发盒</span></h3></div>
+<span class="box-count">35</span></div>
+<p class="box-desc">JSON、Base64、二维码、哈希、正则、SQL、JWT、Cron、Docker Compose。开发者每天要用的小零件，不绕路 <a class="box-desc-link" href="/box/dev/">盒子主页 →</a></p>
+<div class="tool-list tool-list-preview"><div class="tool-row" data-tool="json" data-box="dev">
+<a class="tool-open" href="/json/">
+<span class="tool-idx"><span data-pixel="json"></span></span>
+<span class="tool-info"><span class="tool-name">JSON 格式化</span>
+<span class="tool-desc">格式化、压缩、校验与排序 JSON 数据</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="json" aria-label="收藏 JSON 格式化">★</button>
+</div>
+<div class="tool-row" data-tool="base64" data-box="dev">
+<a class="tool-open" href="/base64/">
+<span class="tool-idx"><span data-pixel="base64"></span></span>
+<span class="tool-info"><span class="tool-name">Base64 编解码</span>
+<span class="tool-desc">UTF-8 文本与 Base64 双向转换，支持 URL 安全</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="base64" aria-label="收藏 Base64 编解码">★</button>
+</div>
+<div class="tool-row" data-tool="qr" data-box="dev">
+<a class="tool-open" href="/qr/">
+<span class="tool-idx"><span data-pixel="qr"></span></span>
+<span class="tool-info"><span class="tool-name">二维码生成</span>
+<span class="tool-desc">把网址或文字做成可下载的二维码</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="qr" aria-label="收藏 二维码生成">★</button>
+</div>
+<div class="tool-row" data-tool="hash" data-box="dev">
+<a class="tool-open" href="/hash/">
+<span class="tool-idx"><span data-pixel="hash"></span></span>
+<span class="tool-info"><span class="tool-name">SHA 哈希</span>
+<span class="tool-desc">本地计算 SHA-1 / SHA-256 / SHA-512 摘要</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="hash" aria-label="收藏 SHA 哈希">★</button>
+</div></div>
+<div class="tool-list tool-list-more" hidden><div class="tool-row" data-tool="regex" data-box="dev">
+<a class="tool-open" href="/regex/">
+<span class="tool-idx"><span data-pixel="regex"></span></span>
+<span class="tool-info"><span class="tool-name">正则测试器</span>
+<span class="tool-desc">实时测试正则表达式，高亮匹配、列出分组与替换结果，内置 12 个常用模板并可生成 6 种语言代码片段</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="regex" aria-label="收藏 正则测试器">★</button>
+</div>
+<div class="tool-row" data-tool="xmljson" data-box="dev">
+<a class="tool-open" href="/xmljson/">
+<span class="tool-idx"><span data-pixel="xmljson"></span></span>
+<span class="tool-info"><span class="tool-name">XML ↔ JSON</span>
+<span class="tool-desc">XML 与 JSON 双向转换，保留属性与文本节点</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="xmljson" aria-label="收藏 XML ↔ JSON">★</button>
+</div>
+<div class="tool-row" data-tool="sqlfmt" data-box="dev">
+<a class="tool-open" href="/sqlfmt/">
+<span class="tool-idx"><span data-pixel="sqlfmt"></span></span>
+<span class="tool-info"><span class="tool-name">SQL 格式化</span>
+<span class="tool-desc">格式化或压缩 SQL 语句，关键字自动大写</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="sqlfmt" aria-label="收藏 SQL 格式化">★</button>
+</div>
+<div class="tool-row" data-tool="jsonpath" data-box="dev">
+<a class="tool-open" href="/jsonpath/">
+<span class="tool-idx"><span data-pixel="jsonpath"></span></span>
+<span class="tool-info"><span class="tool-name">JSON 路径提取</span>
+<span class="tool-desc">用 JSONPath 或 JMESPath 查询 JSON：支持通配、切片、过滤表达式与递归下降，结果可一键复制</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="jsonpath" aria-label="收藏 JSON 路径提取">★</button>
+</div>
+<div class="tool-row" data-tool="mock" data-box="dev">
+<a class="tool-open" href="/mock/">
+<span class="tool-idx"><span data-pixel="mock"></span></span>
+<span class="tool-info"><span class="tool-name">Mock 数据生成</span>
+<span class="tool-desc">批量生成姓名、邮箱、手机号、地址、公司与时间等测试数据</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="mock" aria-label="收藏 Mock 数据生成">★</button>
+</div>
+<div class="tool-row" data-tool="json2ts" data-box="dev">
+<a class="tool-open" href="/json2ts/">
+<span class="tool-idx"><span data-pixel="json2ts"></span></span>
+<span class="tool-info"><span class="tool-name">JSON 转 TypeScript</span>
+<span class="tool-desc">根据 JSON 数据自动推导并生成 TypeScript 接口定义</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="json2ts" aria-label="收藏 JSON 转 TypeScript">★</button>
+</div>
+<div class="tool-row" data-tool="jwt" data-box="dev">
+<a class="tool-open" href="/jwt/">
+<span class="tool-idx"><span data-pixel="jwt"></span></span>
+<span class="tool-info"><span class="tool-name">JWT 解码器</span>
+<span class="tool-desc">解码 JWT 的 Header 与 Payload，并用 HMAC / PEM 公钥 / JWKS 验证签名与过期时间</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="jwt" aria-label="收藏 JWT 解码器">★</button>
+</div>
+<div class="tool-row" data-tool="htmlfmt" data-box="dev">
+<a class="tool-open" href="/htmlfmt/">
+<span class="tool-idx"><span data-pixel="htmlfmt"></span></span>
+<span class="tool-info"><span class="tool-name">HTML 美化压缩</span>
+<span class="tool-desc">整理缩进 HTML 结构，或一键压缩为精简代码</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="htmlfmt" aria-label="收藏 HTML 美化压缩">★</button>
+</div>
+<div class="tool-row" data-tool="cssfmt" data-box="dev">
+<a class="tool-open" href="/cssfmt/">
+<span class="tool-idx"><span data-pixel="cssfmt"></span></span>
+<span class="tool-info"><span class="tool-name">CSS 美化压缩</span>
+<span class="tool-desc">格式化 CSS 规则与声明，或压缩成一行</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="cssfmt" aria-label="收藏 CSS 美化压缩">★</button>
+</div>
+<div class="tool-row" data-tool="cron" data-box="dev">
+<a class="tool-open" href="/cron/">
+<span class="tool-idx"><span data-pixel="cron"></span></span>
+<span class="tool-info"><span class="tool-name">Cron 表达式解析</span>
+<span class="tool-desc">解析 5 段 Cron 表达式，说明含义并预测接下来 6 次执行时间</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="cron" aria-label="收藏 Cron 表达式解析">★</button>
+</div>
+<div class="tool-row" data-tool="jsondiff" data-box="dev">
+<a class="tool-open" href="/jsondiff/">
+<span class="tool-idx"><span data-pixel="jsondiff"></span></span>
+<span class="tool-info"><span class="tool-name">JSON 差异对比</span>
+<span class="tool-desc">逐个字段比较两份 JSON，按路径列出新增、删除与修改的内容</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="jsondiff" aria-label="收藏 JSON 差异对比">★</button>
+</div>
+<div class="tool-row" data-tool="yamljson" data-box="dev">
+<a class="tool-open" href="/yamljson/">
+<span class="tool-idx"><span data-pixel="yamljson"></span></span>
+<span class="tool-info"><span class="tool-name">YAML ↔ JSON 转换</span>
+<span class="tool-desc">在 YAML 与 JSON 之间双向转换，支持嵌套映射、列表与常用标量</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="yamljson" aria-label="收藏 YAML ↔ JSON 转换">★</button>
+</div>
+<div class="tool-row" data-tool="envparse" data-box="dev">
+<a class="tool-open" href="/envparse/">
+<span class="tool-idx"><span data-pixel="envparse"></span></span>
+<span class="tool-info"><span class="tool-name">.env 解析与生成</span>
+<span class="tool-desc">解析 .env 配置为表格与 JSON，也能反向导出环境变量格式</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="envparse" aria-label="收藏 .env 解析与生成">★</button>
+</div>
+<div class="tool-row" data-tool="html2md" data-box="dev">
+<a class="tool-open" href="/html2md/">
+<span class="tool-idx"><span data-pixel="html2md"></span></span>
+<span class="tool-info"><span class="tool-name">HTML 转 Markdown</span>
+<span class="tool-desc">把 HTML 片段转换成干净的 Markdown，保留标题、列表、链接、代码与表格</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="html2md" aria-label="收藏 HTML 转 Markdown">★</button>
+</div>
+<div class="tool-row" data-tool="hello" data-box="dev">
+<a class="tool-open" href="/hello/">
+<span class="tool-idx"><span data-pixel="hello"></span></span>
+<span class="tool-info"><span class="tool-name">Hello World 代码库</span>
+<span class="tool-desc">一次查看 50 门编程语言的 Hello World 示例代码</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="hello" aria-label="收藏 Hello World 代码库">★</button>
+</div>
+<div class="tool-row" data-tool="jsfmt" data-box="dev">
+<a class="tool-open" href="/jsfmt/">
+<span class="tool-idx"><span data-pixel="jsfmt"></span></span>
+<span class="tool-info"><span class="tool-name">JS 格式化 / 压缩</span>
+<span class="tool-desc">格式化或压缩 JavaScript 代码，自动缩进并做语法检查</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="jsfmt" aria-label="收藏 JS 格式化 / 压缩">★</button>
+</div>
+<div class="tool-row" data-tool="jsonschema" data-box="dev">
+<a class="tool-open" href="/jsonschema/">
+<span class="tool-idx"><span data-pixel="jsonschema"></span></span>
+<span class="tool-info"><span class="tool-name">JSON Schema 校验</span>
+<span class="tool-desc">用 JSON Schema 校验数据，逐条列出错误路径与原因，支持 draft-07 常用关键字</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="jsonschema" aria-label="收藏 JSON Schema 校验">★</button>
+</div>
+<div class="tool-row" data-tool="metachecker" data-box="dev">
+<a class="tool-open" href="/metachecker/">
+<span class="tool-idx"><span data-pixel="metachecker"></span></span>
+<span class="tool-info"><span class="tool-name">HTML Meta 体检</span>
+<span class="tool-desc">粘贴 HTML 或输入网址，检查标题、描述、canonical、OG、Twitter Card 与 robots 并给出评分</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="metachecker" aria-label="收藏 HTML Meta 体检">★</button>
+</div>
+<div class="tool-row" data-tool="feedcheck" data-box="dev">
+<a class="tool-open" href="/feedcheck/">
+<span class="tool-idx"><span data-pixel="feedcheck"></span></span>
+<span class="tool-info"><span class="tool-name">RSS / Atom 校验</span>
+<span class="tool-desc">校验 RSS 2.0 与 Atom 1.0 订阅源格式，并预览条目列表与更新时间</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="feedcheck" aria-label="收藏 RSS / Atom 校验">★</button>
+</div>
+<div class="tool-row" data-tool="deviceinfo" data-box="dev">
+<a class="tool-open" href="/deviceinfo/">
+<span class="tool-idx"><span data-pixel="deviceinfo"></span></span>
+<span class="tool-info"><span class="tool-name">设备信息探测</span>
+<span class="tool-desc">查看当前设备屏幕、时区、CPU 线程、内存、网络、存储、WebGL 与电池信息</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="deviceinfo" aria-label="收藏 设备信息探测">★</button>
+</div>
+<div class="tool-row" data-tool="jsonld" data-box="dev">
+<a class="tool-open" href="/jsonld/">
+<span class="tool-idx"><span data-pixel="jsonld"></span></span>
+<span class="tool-info"><span class="tool-name">JSON-LD 生成器</span>
+<span class="tool-desc">可视化生成 Schema.org 结构化数据，支持 Article、FAQ、面包屑、产品、组织等 10 种类型</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="jsonld" aria-label="收藏 JSON-LD 生成器">★</button>
+</div>
+<div class="tool-row" data-tool="phpunserialize" data-box="dev">
+<a class="tool-open" href="/phpunserialize/">
+<span class="tool-idx"><span data-pixel="phpunserialize"></span></span>
+<span class="tool-info"><span class="tool-name">PHP 反序列化</span>
+<span class="tool-desc">解析 PHP serialize() 字符串，支持数组、对象、引用与 UTF-8 中文，预览为 JSON 或树形结构</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="phpunserialize" aria-label="收藏 PHP 反序列化">★</button>
+</div>
+<div class="tool-row" data-tool="xmlfmt" data-box="dev">
+<a class="tool-open" href="/xmlfmt/">
+<span class="tool-idx"><span data-pixel="xmlfmt"></span></span>
+<span class="tool-info"><span class="tool-name">XML 格式化 / 校验</span>
+<span class="tool-desc">格式化、压缩并校验 XML，检查标签是否闭合匹配</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="xmlfmt" aria-label="收藏 XML 格式化 / 校验">★</button>
+</div>
+<div class="tool-row" data-tool="loc" data-box="dev">
+<a class="tool-open" href="/loc/">
+<span class="tool-idx"><span data-pixel="loc"></span></span>
+<span class="tool-info"><span class="tool-name">代码行数统计</span>
+<span class="tool-desc">统计空白行、注释行、代码行与字符数，支持粘贴或上传源码文件</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="loc" aria-label="收藏 代码行数统计">★</button>
+</div>
+<div class="tool-row" data-tool="ulid" data-box="dev">
+<a class="tool-open" href="/ulid/">
+<span class="tool-idx"><span data-pixel="ulid"></span></span>
+<span class="tool-info"><span class="tool-name">ULID 生成器</span>
+<span class="tool-desc">生成按时间字典序排序的 26 位 ULID，支持批量生成与解析时间戳</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="ulid" aria-label="收藏 ULID 生成器">★</button>
+</div>
+<div class="tool-row" data-tool="jwtsign" data-box="dev">
+<a class="tool-open" href="/jwtsign/">
+<span class="tool-idx"><span data-pixel="jwtsign"></span></span>
+<span class="tool-info"><span class="tool-name">JWT 签名生成器</span>
+<span class="tool-desc">用 HS / RS / PS / ES / EdDSA 算法签发 JWT，可现场生成演示密钥对并复制公钥</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="jwtsign" aria-label="收藏 JWT 签名生成器">★</button>
+</div>
+<div class="tool-row" data-tool="htmlpreview" data-box="dev">
+<a class="tool-open" href="/htmlpreview/">
+<span class="tool-idx"><span data-pixel="htmlpreview"></span></span>
+<span class="tool-info"><span class="tool-name">HTML 实时预览</span>
+<span class="tool-desc">粘贴 HTML / CSS / JS 代码，在沙箱 iframe 中实时预览并切换宽度</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="htmlpreview" aria-label="收藏 HTML 实时预览">★</button>
+</div>
+<div class="tool-row" data-tool="dockercompose" data-box="dev">
+<a class="tool-open" href="/dockercompose/">
+<span class="tool-idx"><span data-pixel="dockercompose"></span></span>
+<span class="tool-info"><span class="tool-name">Docker Run 转 Compose</span>
+<span class="tool-desc">把 docker run 命令解析成 docker-compose.yml：端口、卷、环境变量、网络、资源限制与健康检查，支持多行续行与引号</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="dockercompose" aria-label="收藏 Docker Run 转 Compose">★</button>
+</div>
+<div class="tool-row" data-tool="curl2code" data-box="dev">
+<a class="tool-open" href="/curl2code/">
+<span class="tool-idx"><span data-pixel="curl2code"></span></span>
+<span class="tool-info"><span class="tool-name">cURL 转代码</span>
+<span class="tool-desc">粘贴一条 cURL 命令，解析方法、请求头、查询参数与请求体，生成 Python requests、JavaScript fetch、Node axios、Go、PHP、Java 11 代码</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="curl2code" aria-label="收藏 cURL 转代码">★</button>
+</div>
+<div class="tool-row" data-tool="openapi" data-box="dev">
+<a class="tool-open" href="/openapi/">
+<span class="tool-idx"><span data-pixel="openapi"></span></span>
+<span class="tool-info"><span class="tool-name">OpenAPI / Swagger 预览</span>
+<span class="tool-desc">粘贴 OpenAPI 3.x 或 Swagger 2.0 的 JSON / YAML，按分组浏览接口、参数、示例并生成 cURL</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="openapi" aria-label="收藏 OpenAPI / Swagger 预览">★</button>
+</div>
+<div class="tool-row" data-tool="sqldialect" data-box="dev">
+<a class="tool-open" href="/sqldialect/">
+<span class="tool-idx"><span data-pixel="sqldialect"></span></span>
+<span class="tool-info"><span class="tool-name">SQL 方言转换</span>
+<span class="tool-desc">在 MySQL / PostgreSQL / SQLite 之间转换常见 SQL 写法，并列出仍需人工确认的方言差异</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="sqldialect" aria-label="收藏 SQL 方言转换">★</button>
+</div></div>
+<button class="box-more-toggle" type="button" aria-expanded="false">
+<span class="box-more-plus">+</span>
+<span class="more-closed">展开其余 31 件</span>
+<span class="more-open" hidden>收起其余 31 件</span>
+<span class="box-more-meta">BOX_03</span></button>
+</article><article class="box-card box-doc" id="box-doc">
+<div class="box-head"><span class="box-icon"><span data-pixel="doc-box"></span></span>
+<div class="box-heading"><div class="box-code">BOX_04 / DOC BOX</div>
+<h3>Doc Box <span class="box-zh">文档盒</span></h3></div>
+<span class="box-count">18</span></div>
+<p class="box-desc">合并、拆分、转图片、加水印、签名与元数据。PDF 在浏览器里拆开重组，文件不离开本机 <a class="box-desc-link" href="/box/doc/">盒子主页 →</a></p>
+<div class="tool-list tool-list-preview"><div class="tool-row" data-tool="pdfmerge" data-box="doc">
+<a class="tool-open" href="/pdfmerge/">
+<span class="tool-idx"><span data-pixel="pdfmerge"></span></span>
+<span class="tool-info"><span class="tool-name">PDF 合并</span>
+<span class="tool-desc">把多个 PDF 按自定义顺序合并成一个文件</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pdfmerge" aria-label="收藏 PDF 合并">★</button>
+</div>
+<div class="tool-row" data-tool="pdfsplit" data-box="doc">
+<a class="tool-open" href="/pdfsplit/">
+<span class="tool-idx"><span data-pixel="pdfsplit"></span></span>
+<span class="tool-info"><span class="tool-name">PDF 拆分 / 提取页面</span>
+<span class="tool-desc">提取指定页码范围，或把每一页拆成独立 PDF</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pdfsplit" aria-label="收藏 PDF 拆分 / 提取页面">★</button>
+</div>
+<div class="tool-row" data-tool="pdfpages" data-box="doc">
+<a class="tool-open" href="/pdfpages/">
+<span class="tool-idx"><span data-pixel="pdfpages"></span></span>
+<span class="tool-info"><span class="tool-name">PDF 页面管理</span>
+<span class="tool-desc">可视化调整页面顺序，支持旋转、删除与批量恢复</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pdfpages" aria-label="收藏 PDF 页面管理">★</button>
+</div>
+<div class="tool-row" data-tool="pdf2img" data-box="doc">
+<a class="tool-open" href="/pdf2img/">
+<span class="tool-idx"><span data-pixel="pdf2img"></span></span>
+<span class="tool-info"><span class="tool-name">PDF 转图片</span>
+<span class="tool-desc">把 PDF 页面渲染为 PNG / JPEG / WebP 图片，支持 ZIP 打包</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pdf2img" aria-label="收藏 PDF 转图片">★</button>
+</div></div>
+<div class="tool-list tool-list-more" hidden><div class="tool-row" data-tool="img2pdf" data-box="doc">
+<a class="tool-open" href="/img2pdf/">
+<span class="tool-idx"><span data-pixel="img2pdf"></span></span>
+<span class="tool-info"><span class="tool-name">图片转 PDF</span>
+<span class="tool-desc">把多张图片合成 PDF，支持纸张尺寸、方向与边距</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="img2pdf" aria-label="收藏 图片转 PDF">★</button>
+</div>
+<div class="tool-row" data-tool="pdfwatermark" data-box="doc">
+<a class="tool-open" href="/pdfwatermark/">
+<span class="tool-idx"><span data-pixel="pdfwatermark"></span></span>
+<span class="tool-info"><span class="tool-name">PDF 加水印</span>
+<span class="tool-desc">给 PDF 每一页添加文字水印，支持中文、透明度与角度</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pdfwatermark" aria-label="收藏 PDF 加水印">★</button>
+</div>
+<div class="tool-row" data-tool="pdfpagenum" data-box="doc">
+<a class="tool-open" href="/pdfpagenum/">
+<span class="tool-idx"><span data-pixel="pdfpagenum"></span></span>
+<span class="tool-info"><span class="tool-name">PDF 加页码</span>
+<span class="tool-desc">给 PDF 添加页码，支持页码格式、位置与起始数字</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pdfpagenum" aria-label="收藏 PDF 加页码">★</button>
+</div>
+<div class="tool-row" data-tool="pdfmeta" data-box="doc">
+<a class="tool-open" href="/pdfmeta/">
+<span class="tool-idx"><span data-pixel="pdfmeta"></span></span>
+<span class="tool-info"><span class="tool-name">PDF 元数据修改</span>
+<span class="tool-desc">查看并修改 PDF 的标题、作者、主题、关键词等信息</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pdfmeta" aria-label="收藏 PDF 元数据修改">★</button>
+</div>
+<div class="tool-row" data-tool="pdfcrop" data-box="doc">
+<a class="tool-open" href="/pdfcrop/">
+<span class="tool-idx"><span data-pixel="pdfcrop"></span></span>
+<span class="tool-info"><span class="tool-name">PDF 页面尺寸与裁剪</span>
+<span class="tool-desc">调整 PDF 页面为 A4 / A3 / Letter，或按边距裁剪页面</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pdfcrop" aria-label="收藏 PDF 页面尺寸与裁剪">★</button>
+</div>
+<div class="tool-row" data-tool="pdfsign" data-box="doc">
+<a class="tool-open" href="/pdfsign/">
+<span class="tool-idx"><span data-pixel="pdfsign"></span></span>
+<span class="tool-info"><span class="tool-name">PDF 签名</span>
+<span class="tool-desc">上传 PDF 后手写或输入签名，并放到指定页面与位置</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pdfsign" aria-label="收藏 PDF 签名">★</button>
+</div>
+<div class="tool-row" data-tool="pdftext" data-box="doc">
+<a class="tool-open" href="/pdftext/">
+<span class="tool-idx"><span data-pixel="pdftext"></span></span>
+<span class="tool-info"><span class="tool-name">PDF 转文本</span>
+<span class="tool-desc">逐页提取 PDF 中的文字内容，合并或分页导出为 TXT</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pdftext" aria-label="收藏 PDF 转文本">★</button>
+</div>
+<div class="tool-row" data-tool="pdfcompress" data-box="doc">
+<a class="tool-open" href="/pdfcompress/">
+<span class="tool-idx"><span data-pixel="pdfcompress"></span></span>
+<span class="tool-info"><span class="tool-name">PDF 压缩</span>
+<span class="tool-desc">把 PDF 每页重新渲染成 JPEG 重建文档，可选质量、倍率与灰度，或仅清理元数据</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pdfcompress" aria-label="收藏 PDF 压缩">★</button>
+</div>
+<div class="tool-row" data-tool="pdfnup" data-box="doc">
+<a class="tool-open" href="/pdfnup/">
+<span class="tool-idx"><span data-pixel="pdfnup"></span></span>
+<span class="tool-info"><span class="tool-name">PDF 拼版 N-up</span>
+<span class="tool-desc">把多页 PDF 按 2 / 4 / 6 / 9 合 1 拼到一页纸上，支持 A4 横竖与间距</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pdfnup" aria-label="收藏 PDF 拼版 N-up">★</button>
+</div>
+<div class="tool-row" data-tool="pdfview" data-box="doc">
+<a class="tool-open" href="/pdfview/">
+<span class="tool-idx"><span data-pixel="pdfview"></span></span>
+<span class="tool-info"><span class="tool-name">PDF 查看器</span>
+<span class="tool-desc">直接在浏览器中打开并阅读 PDF，支持翻页、缩放、旋转与下载</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pdfview" aria-label="收藏 PDF 查看器">★</button>
+</div>
+<div class="tool-row" data-tool="html2pdf" data-box="doc">
+<a class="tool-open" href="/html2pdf/">
+<span class="tool-idx"><span data-pixel="html2pdf"></span></span>
+<span class="tool-info"><span class="tool-name">HTML 转 PDF</span>
+<span class="tool-desc">把 HTML、Markdown 或纯文本排版成可打印页面，一键打印或另存为 PDF，支持 A4 / Letter 与页边距</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="html2pdf" aria-label="收藏 HTML 转 PDF">★</button>
+</div>
+<div class="tool-row" data-tool="pdfredact" data-box="doc">
+<a class="tool-open" href="/pdfredact/">
+<span class="tool-idx"><span data-pixel="pdfredact"></span></span>
+<span class="tool-info"><span class="tool-name">PDF 涂黑脱敏</span>
+<span class="tool-desc">在 PDF 页面上拖拽画黑框遮住敏感信息，逐页涂黑后导出纯图片 PDF，移除文字层、链接、表单与元数据</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pdfredact" aria-label="收藏 PDF 涂黑脱敏">★</button>
+</div>
+<div class="tool-row" data-tool="pdfform" data-box="doc">
+<a class="tool-open" href="/pdfform/">
+<span class="tool-idx"><span data-pixel="pdfform"></span></span>
+<span class="tool-info"><span class="tool-name">PDF 表单填写</span>
+<span class="tool-desc">读取可交互 PDF 表单，填写文本、下拉、单选与复选框后导出填写版或扁平化 PDF</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pdfform" aria-label="收藏 PDF 表单填写">★</button>
+</div>
+<div class="tool-row" data-tool="longimg" data-box="doc">
+<a class="tool-open" href="/longimg/">
+<span class="tool-idx"><span data-pixel="longimg"></span></span>
+<span class="tool-info"><span class="tool-name">Markdown / HTML 转长图</span>
+<span class="tool-desc">把 Markdown 或 HTML 渲染成排版长图，支持宽度、倍率与深浅主题，可批量导出 PNG 或 ZIP</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="longimg" aria-label="收藏 Markdown / HTML 转长图">★</button>
+</div></div>
+<button class="box-more-toggle" type="button" aria-expanded="false">
+<span class="box-more-plus">+</span>
+<span class="more-closed">展开其余 14 件</span>
+<span class="more-open" hidden>收起其余 14 件</span>
+<span class="box-more-meta">BOX_04</span></button>
+</article><article class="box-card box-daily" id="box-daily">
+<div class="box-head"><span class="box-icon"><span data-pixel="daily-box"></span></span>
+<div class="box-heading"><div class="box-code">BOX_05 / DAILY BOX</div>
+<h3>Daily Box <span class="box-zh">日常盒</span></h3></div>
+<span class="box-count">30</span></div>
+<p class="box-desc">计时、笔记、换算、待办、睡眠。日常里那些零碎的小事，顺手就办了 <a class="box-desc-link" href="/box/daily/">盒子主页 →</a></p>
+<div class="tool-list tool-list-preview"><div class="tool-row" data-tool="timer" data-box="daily">
+<a class="tool-open" href="/timer/">
+<span class="tool-idx"><span data-pixel="timer"></span></span>
+<span class="tool-info"><span class="tool-name">专注计时器</span>
+<span class="tool-desc">25 分钟专注、5 分钟休息，给注意力上锁</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="timer" aria-label="收藏 专注计时器">★</button>
+</div>
+<div class="tool-row" data-tool="notes" data-box="daily">
+<a class="tool-open" href="/notes/">
+<span class="tool-idx"><span data-pixel="notes"></span></span>
+<span class="tool-info"><span class="tool-name">随手笔记</span>
+<span class="tool-desc">存在浏览器里的轻笔记，自动保存、随时导出</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="notes" aria-label="收藏 随手笔记">★</button>
+</div>
+<div class="tool-row" data-tool="units" data-box="daily">
+<a class="tool-open" href="/units/">
+<span class="tool-idx"><span data-pixel="units"></span></span>
+<span class="tool-info"><span class="tool-name">单位换算</span>
+<span class="tool-desc">长度、重量、温度、存储与时间即时换算</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="units" aria-label="收藏 单位换算">★</button>
+</div>
+<div class="tool-row" data-tool="time" data-box="daily">
+<a class="tool-open" href="/time/">
+<span class="tool-idx"><span data-pixel="time"></span></span>
+<span class="tool-info"><span class="tool-name">时间戳转换</span>
+<span class="tool-desc">Unix 时间戳与日期时间双向换算</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="time" aria-label="收藏 时间戳转换">★</button>
+</div></div>
+<div class="tool-list tool-list-more" hidden><div class="tool-row" data-tool="countdown" data-box="daily">
+<a class="tool-open" href="/countdown/">
+<span class="tool-idx"><span data-pixel="countdown"></span></span>
+<span class="tool-info"><span class="tool-name">倒计时 / 纪念日</span>
+<span class="tool-desc">为目标日期实时倒数，支持多个常用快捷目标</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="countdown" aria-label="收藏 倒计时 / 纪念日">★</button>
+</div>
+<div class="tool-row" data-tool="stopwatch" data-box="daily">
+<a class="tool-open" href="/stopwatch/">
+<span class="tool-idx"><span data-pixel="stopwatch"></span></span>
+<span class="tool-info"><span class="tool-name">秒表</span>
+<span class="tool-desc">毫秒级计时，支持分段计次与重置</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="stopwatch" aria-label="收藏 秒表">★</button>
+</div>
+<div class="tool-row" data-tool="todo" data-box="daily">
+<a class="tool-open" href="/todo/">
+<span class="tool-idx"><span data-pixel="todo"></span></span>
+<span class="tool-info"><span class="tool-name">待办清单</span>
+<span class="tool-desc">轻量待办事项，支持添加、勾选、筛选与清除</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="todo" aria-label="收藏 待办清单">★</button>
+</div>
+<div class="tool-row" data-tool="worldclock" data-box="daily">
+<a class="tool-open" href="/worldclock/">
+<span class="tool-idx"><span data-pixel="worldclock"></span></span>
+<span class="tool-info"><span class="tool-name">世界时钟</span>
+<span class="tool-desc">同时查看全球 20 个城市的当地时间与昼夜状态</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="worldclock" aria-label="收藏 世界时钟">★</button>
+</div>
+<div class="tool-row" data-tool="coin" data-box="daily">
+<a class="tool-open" href="/coin/">
+<span class="tool-idx"><span data-pixel="coin"></span></span>
+<span class="tool-info"><span class="tool-name">抛硬币</span>
+<span class="tool-desc">单次抛硬币或批量模拟 100 / 1000 次，统计正反面分布</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="coin" aria-label="收藏 抛硬币">★</button>
+</div>
+<div class="tool-row" data-tool="picker" data-box="daily">
+<a class="tool-open" href="/picker/">
+<span class="tool-idx"><span data-pixel="picker"></span></span>
+<span class="tool-info"><span class="tool-name">随机抽签</span>
+<span class="tool-desc">从带权重的多行候选中随机抽取一名或多名，支持不重复抽取与导出 TXT / CSV</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="picker" aria-label="收藏 随机抽签">★</button>
+</div>
+<div class="tool-row" data-tool="sleep" data-box="daily">
+<a class="tool-open" href="/sleep/">
+<span class="tool-idx"><span data-pixel="sleep"></span></span>
+<span class="tool-info"><span class="tool-name">睡眠周期计算</span>
+<span class="tool-desc">按 90 分钟睡眠周期，倒推最佳入睡或起床时间</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="sleep" aria-label="收藏 睡眠周期计算">★</button>
+</div>
+<div class="tool-row" data-tool="pomodoro" data-box="daily">
+<a class="tool-open" href="/pomodoro/">
+<span class="tool-idx"><span data-pixel="pomodoro"></span></span>
+<span class="tool-info"><span class="tool-name">番茄钟</span>
+<span class="tool-desc">可调节专注与休息时长的番茄钟，自动切换阶段并记录完成轮数</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pomodoro" aria-label="收藏 番茄钟">★</button>
+</div>
+<div class="tool-row" data-tool="calendar" data-box="daily">
+<a class="tool-open" href="/calendar/">
+<span class="tool-idx"><span data-pixel="calendar"></span></span>
+<span class="tool-info"><span class="tool-name">月历查看</span>
+<span class="tool-desc">浏览任意月份的日历，查看周数、当年进度并快速跳转到指定日期</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="calendar" aria-label="收藏 月历查看">★</button>
+</div>
+<div class="tool-row" data-tool="breath" data-box="daily">
+<a class="tool-open" href="/breath/">
+<span class="tool-idx"><span data-pixel="breath"></span></span>
+<span class="tool-info"><span class="tool-name">呼吸节拍训练</span>
+<span class="tool-desc">4-7-8、盒式呼吸与放松呼吸三种节拍，用动画引导吸气、屏息与呼气</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="breath" aria-label="收藏 呼吸节拍训练">★</button>
+</div>
+<div class="tool-row" data-tool="habit" data-box="daily">
+<a class="tool-open" href="/habit/">
+<span class="tool-idx"><span data-pixel="habit"></span></span>
+<span class="tool-info"><span class="tool-name">每日打卡</span>
+<span class="tool-desc">添加想坚持的小习惯，用最近 7 天格子记录并自动计算连续打卡天数</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="habit" aria-label="收藏 每日打卡">★</button>
+</div>
+<div class="tool-row" data-tool="recorder" data-box="daily">
+<a class="tool-open" href="/recorder/">
+<span class="tool-idx"><span data-pixel="recorder"></span></span>
+<span class="tool-info"><span class="tool-name">在线录屏</span>
+<span class="tool-desc">录制当前标签页、窗口或整个屏幕，支持暂停与本地下载</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="recorder" aria-label="收藏 在线录屏">★</button>
+</div>
+<div class="tool-row" data-tool="shelflife" data-box="daily">
+<a class="tool-open" href="/shelflife/">
+<span class="tool-idx"><span data-pixel="shelflife"></span></span>
+<span class="tool-info"><span class="tool-name">保质期计算</span>
+<span class="tool-desc">输入生产日期与保质期，算出到期日、剩余天数与进度</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="shelflife" aria-label="收藏 保质期计算">★</button>
+</div>
+<div class="tool-row" data-tool="calories" data-box="daily">
+<a class="tool-open" href="/calories/">
+<span class="tool-idx"><span data-pixel="calories"></span></span>
+<span class="tool-info"><span class="tool-name">食物热量查询</span>
+<span class="tool-desc">查询常见食物每 100g 的热量与三大营养素，支持搜索</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="calories" aria-label="收藏 食物热量查询">★</button>
+</div>
+<div class="tool-row" data-tool="bloodtype" data-box="daily">
+<a class="tool-open" href="/bloodtype/">
+<span class="tool-idx"><span data-pixel="bloodtype"></span></span>
+<span class="tool-info"><span class="tool-name">血型遗传规律</span>
+<span class="tool-desc">根据父母 ABO 与 Rh 血型，推算孩子可能的血型与概率</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="bloodtype" aria-label="收藏 血型遗传规律">★</button>
+</div>
+<div class="tool-row" data-tool="kinship" data-box="daily">
+<a class="tool-open" href="/kinship/">
+<span class="tool-idx"><span data-pixel="kinship"></span></span>
+<span class="tool-info"><span class="tool-name">亲戚关系计算</span>
+<span class="tool-desc">输入“爸爸的姐姐”这类关系链，换算成日常称呼</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="kinship" aria-label="收藏 亲戚关系计算">★</button>
+</div>
+<div class="tool-row" data-tool="names" data-box="daily">
+<a class="tool-open" href="/names/">
+<span class="tool-idx"><span data-pixel="names"></span></span>
+<span class="tool-info"><span class="tool-name">随机名字生成</span>
+<span class="tool-desc">随机生成英文名、网名与古诗词灵感名字，可指定风格</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="names" aria-label="收藏 随机名字生成">★</button>
+</div>
+<div class="tool-row" data-tool="meeting" data-box="daily">
+<a class="tool-open" href="/meeting/">
+<span class="tool-idx"><span data-pixel="meeting"></span></span>
+<span class="tool-info"><span class="tool-name">跨时区会议规划</span>
+<span class="tool-desc">选择多个城市时区与会议长度，一眼找出大家都在工作时间的重合时段</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="meeting" aria-label="收藏 跨时区会议规划">★</button>
+</div>
+<div class="tool-row" data-tool="lunar" data-box="daily">
+<a class="tool-open" href="/lunar/">
+<span class="tool-idx"><span data-pixel="lunar"></span></span>
+<span class="tool-info"><span class="tool-name">农历万年历</span>
+<span class="tool-desc">公历与农历 1900–2099 互查，显示天干地支、生肖、节气、传统节日与宜忌参考</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="lunar" aria-label="收藏 农历万年历">★</button>
+</div>
+<div class="tool-row" data-tool="weeknum" data-box="daily">
+<a class="tool-open" href="/weeknum/">
+<span class="tool-idx"><span data-pixel="weeknum"></span></span>
+<span class="tool-info"><span class="tool-name">周数 / 年进度</span>
+<span class="tool-desc">查询日期是年内第几天、第几周、第几季度，并用进度条展示今年、本月与本周已过比例</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="weeknum" aria-label="收藏 周数 / 年进度">★</button>
+</div>
+<div class="tool-row" data-tool="duration" data-box="daily">
+<a class="tool-open" href="/duration/">
+<span class="tool-idx"><span data-pixel="duration"></span></span>
+<span class="tool-info"><span class="tool-name">时长换算计算器</span>
+<span class="tool-desc">在纳秒到年等 12 种时长单位间换算，支持两段时长加减与比较，并输出可读时长</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="duration" aria-label="收藏 时长换算计算器">★</button>
+</div>
+<div class="tool-row" data-tool="moonphase" data-box="daily">
+<a class="tool-open" href="/moonphase/">
+<span class="tool-idx"><span data-pixel="moonphase"></span></span>
+<span class="tool-info"><span class="tool-name">月相查询</span>
+<span class="tool-desc">按日期计算月相、月龄与照亮比例，用像素风 Canvas 画出当晚月亮</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="moonphase" aria-label="收藏 月相查询">★</button>
+</div>
+<div class="tool-row" data-tool="suncalc" data-box="daily">
+<a class="tool-open" href="/suncalc/">
+<span class="tool-idx"><span data-pixel="suncalc"></span></span>
+<span class="tool-info"><span class="tool-name">日出日落计算</span>
+<span class="tool-desc">计算任意日期与城市的日出、日落、正午、昼长、晨昏蒙影与黄金时刻</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="suncalc" aria-label="收藏 日出日落计算">★</button>
+</div>
+<div class="tool-row" data-tool="tzlist" data-box="daily">
+<a class="tool-open" href="/tzlist/">
+<span class="tool-idx"><span data-pixel="tzlist"></span></span>
+<span class="tool-info"><span class="tool-name">时区列表</span>
+<span class="tool-desc">搜索 IANA 时区，查看当前时间、UTC 偏移、中文别名与夏令时状态</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="tzlist" aria-label="收藏 时区列表">★</button>
+</div>
+<div class="tool-row" data-tool="alarm" data-box="daily">
+<a class="tool-open" href="/alarm/">
+<span class="tool-idx"><span data-pixel="alarm"></span></span>
+<span class="tool-info"><span class="tool-name">在线闹钟</span>
+<span class="tool-desc">设置每日闹钟，到点响铃并弹出全屏提示，支持稍后 5 分钟与本地保存</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="alarm" aria-label="收藏 在线闹钟">★</button>
+</div>
+<div class="tool-row" data-tool="groupgen" data-box="daily">
+<a class="tool-open" href="/groupgen/">
+<span class="tool-idx"><span data-pixel="groupgen"></span></span>
+<span class="tool-info"><span class="tool-name">随机分组器</span>
+<span class="tool-desc">把带权重的名单随机分成若干组，支持指定组数或每组人数、均衡权重，导出 TXT / CSV / JSON</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="groupgen" aria-label="收藏 随机分组器">★</button>
+</div></div>
+<button class="box-more-toggle" type="button" aria-expanded="false">
+<span class="box-more-plus">+</span>
+<span class="more-closed">展开其余 26 件</span>
+<span class="more-open" hidden>收起其余 26 件</span>
+<span class="box-more-meta">BOX_05</span></button>
+</article><article class="box-card box-text" id="box-text">
+<div class="box-head"><span class="box-icon"><span data-pixel="text-box"></span></span>
+<div class="box-heading"><div class="box-code">BOX_06 / TEXT BOX</div>
+<h3>Text Box <span class="box-zh">文本盒</span></h3></div>
+<span class="box-count">25</span></div>
+<p class="box-desc">排序、去重、替换、提取、编码、花体、邮箱清洗、ASCII 艺术字。把杂乱文字整理成可以直接用的样子 <a class="box-desc-link" href="/box/text/">盒子主页 →</a></p>
+<div class="tool-list tool-list-preview"><div class="tool-row" data-tool="sort" data-box="text">
+<a class="tool-open" href="/sort/">
+<span class="tool-idx"><span data-pixel="sort"></span></span>
+<span class="tool-info"><span class="tool-name">行排序</span>
+<span class="tool-desc">按字母、数字、长度或自然顺序重排文本行</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="sort" aria-label="收藏 行排序">★</button>
+</div>
+<div class="tool-row" data-tool="dedupe" data-box="text">
+<a class="tool-open" href="/dedupe/">
+<span class="tool-idx"><span data-pixel="dedupe"></span></span>
+<span class="tool-info"><span class="tool-name">行去重</span>
+<span class="tool-desc">删除重复行，可选忽略大小写、去空白或保留最后一条</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="dedupe" aria-label="收藏 行去重">★</button>
+</div>
+<div class="tool-row" data-tool="replace" data-box="text">
+<a class="tool-open" href="/replace/">
+<span class="tool-idx"><span data-pixel="replace"></span></span>
+<span class="tool-info"><span class="tool-name">查找替换</span>
+<span class="tool-desc">批量查找替换文本，支持正则、捕获组与 flags</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="replace" aria-label="收藏 查找替换">★</button>
+</div>
+<div class="tool-row" data-tool="extract" data-box="text">
+<a class="tool-open" href="/extract/">
+<span class="tool-idx"><span data-pixel="extract"></span></span>
+<span class="tool-info"><span class="tool-name">信息提取</span>
+<span class="tool-desc">从文本中一键提取邮箱、URL、IP、数字、手机号与日期</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="extract" aria-label="收藏 信息提取">★</button>
+</div></div>
+<div class="tool-list tool-list-more" hidden><div class="tool-row" data-tool="reverse" data-box="text">
+<a class="tool-open" href="/reverse/">
+<span class="tool-idx"><span data-pixel="reverse"></span></span>
+<span class="tool-info"><span class="tool-name">文本反转</span>
+<span class="tool-desc">按字符、单词或行反转文本，支持保留标点选项</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="reverse" aria-label="收藏 文本反转">★</button>
+</div>
+<div class="tool-row" data-tool="slugify" data-box="text">
+<a class="tool-open" href="/slugify/">
+<span class="tool-idx"><span data-pixel="slugify"></span></span>
+<span class="tool-info"><span class="tool-name">Slug 生成器</span>
+<span class="tool-desc">把标题转换为干净、可读的 URL Slug</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="slugify" aria-label="收藏 Slug 生成器">★</button>
+</div>
+<div class="tool-row" data-tool="lorem" data-box="text">
+<a class="tool-open" href="/lorem/">
+<span class="tool-idx"><span data-pixel="lorem"></span></span>
+<span class="tool-info"><span class="tool-name">Lorem Ipsum</span>
+<span class="tool-desc">生成指定段落数的标准占位文本，可选输出 HTML</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="lorem" aria-label="收藏 Lorem Ipsum">★</button>
+</div>
+<div class="tool-row" data-tool="unicode" data-box="text">
+<a class="tool-open" href="/unicode/">
+<span class="tool-idx"><span data-pixel="unicode"></span></span>
+<span class="tool-info"><span class="tool-name">Unicode 转义</span>
+<span class="tool-desc">文本与 \uXXXX 转义序列双向转换，支持代理对</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="unicode" aria-label="收藏 Unicode 转义">★</button>
+</div>
+<div class="tool-row" data-tool="binary" data-box="text">
+<a class="tool-open" href="/binary/">
+<span class="tool-idx"><span data-pixel="binary"></span></span>
+<span class="tool-info"><span class="tool-name">文本 ↔ 二进制</span>
+<span class="tool-desc">UTF-8 文本与 8 位二进制双向转换，支持分隔符</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="binary" aria-label="收藏 文本 ↔ 二进制">★</button>
+</div>
+<div class="tool-row" data-tool="hextext" data-box="text">
+<a class="tool-open" href="/hextext/">
+<span class="tool-idx"><span data-pixel="hextext"></span></span>
+<span class="tool-info"><span class="tool-name">文本 ↔ 十六进制</span>
+<span class="tool-desc">UTF-8 文本与十六进制字节双向转换</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="hextext" aria-label="收藏 文本 ↔ 十六进制">★</button>
+</div>
+<div class="tool-row" data-tool="rot13" data-box="text">
+<a class="tool-open" href="/rot13/">
+<span class="tool-idx"><span data-pixel="rot13"></span></span>
+<span class="tool-info"><span class="tool-name">ROT13 / 凯撒密码</span>
+<span class="tool-desc">字母位移加密与解密，支持 ROT13 与自定义位移</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="rot13" aria-label="收藏 ROT13 / 凯撒密码">★</button>
+</div>
+<div class="tool-row" data-tool="zw" data-box="text">
+<a class="tool-open" href="/zw/">
+<span class="tool-idx"><span data-pixel="zw"></span></span>
+<span class="tool-info"><span class="tool-name">零宽字符工具</span>
+<span class="tool-desc">检测、移除或插入不可见零宽字符，清理复制来的隐形文本</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="zw" aria-label="收藏 零宽字符工具">★</button>
+</div>
+<div class="tool-row" data-tool="fullhalf" data-box="text">
+<a class="tool-open" href="/fullhalf/">
+<span class="tool-idx"><span data-pixel="fullhalf"></span></span>
+<span class="tool-info"><span class="tool-name">全角半角转换</span>
+<span class="tool-desc">在全角与半角字符之间批量转换，支持数字、字母、标点与空格</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="fullhalf" aria-label="收藏 全角半角转换">★</button>
+</div>
+<div class="tool-row" data-tool="trimlines" data-box="text">
+<a class="tool-open" href="/trimlines/">
+<span class="tool-idx"><span data-pixel="trimlines"></span></span>
+<span class="tool-info"><span class="tool-name">批量去空格空行</span>
+<span class="tool-desc">批量清除行首行尾空格、合并连续空白并移除空行，整理杂乱文本</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="trimlines" aria-label="收藏 批量去空格空行">★</button>
+</div>
+<div class="tool-row" data-tool="linenum" data-box="text">
+<a class="tool-open" href="/linenum/">
+<span class="tool-idx"><span data-pixel="linenum"></span></span>
+<span class="tool-info"><span class="tool-name">行号添加与清除</span>
+<span class="tool-desc">给多行文本添加规整行号，或一键清除已有行号，可自定义分隔符与补零</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="linenum" aria-label="收藏 行号添加与清除">★</button>
+</div>
+<div class="tool-row" data-tool="stringescape" data-box="text">
+<a class="tool-open" href="/stringescape/">
+<span class="tool-idx"><span data-pixel="stringescape"></span></span>
+<span class="tool-info"><span class="tool-name">字符串转义还原</span>
+<span class="tool-desc">在普通文本与转义字符串之间转换，支持换行、制表符、引号与 Unicode 转义</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="stringescape" aria-label="收藏 字符串转义还原">★</button>
+</div>
+<div class="tool-row" data-tool="tts" data-box="text">
+<a class="tool-open" href="/tts/">
+<span class="tool-idx"><span data-pixel="tts"></span></span>
+<span class="tool-info"><span class="tool-name">文本转语音</span>
+<span class="tool-desc">把文字朗读出来，可选音色、语速、音调与段落试听</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="tts" aria-label="收藏 文本转语音">★</button>
+</div>
+<div class="tool-row" data-tool="zhconvert" data-box="text">
+<a class="tool-open" href="/zhconvert/">
+<span class="tool-idx"><span data-pixel="zhconvert"></span></span>
+<span class="tool-info"><span class="tool-name">简体繁体转换</span>
+<span class="tool-desc">简体中文与繁体中文双向转换，支持常用地区用字习惯</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="zhconvert" aria-label="收藏 简体繁体转换">★</button>
+</div>
+<div class="tool-row" data-tool="pinyin" data-box="text">
+<a class="tool-open" href="/pinyin/">
+<span class="tool-idx"><span data-pixel="pinyin"></span></span>
+<span class="tool-info"><span class="tool-name">文字转拼音</span>
+<span class="tool-desc">把中文转换为带声调或不带声调的拼音，可保留非中文字符</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pinyin" aria-label="收藏 文字转拼音">★</button>
+</div>
+<div class="tool-row" data-tool="mars" data-box="text">
+<a class="tool-open" href="/mars/">
+<span class="tool-idx"><span data-pixel="mars"></span></span>
+<span class="tool-info"><span class="tool-name">火星文翻译</span>
+<span class="tool-desc">普通文本与火星文互转，给聊天和签名加点年代感</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="mars" aria-label="收藏 火星文翻译">★</button>
+</div>
+<div class="tool-row" data-tool="kana" data-box="text">
+<a class="tool-open" href="/kana/">
+<span class="tool-idx"><span data-pixel="kana"></span></span>
+<span class="tool-info"><span class="tool-name">日文假名转换</span>
+<span class="tool-desc">在平假名、片假名与罗马音之间互转，支持促音、长音与多种输入模式</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="kana" aria-label="收藏 日文假名转换">★</button>
+</div>
+<div class="tool-row" data-tool="fancytext" data-box="text">
+<a class="tool-open" href="/fancytext/">
+<span class="tool-idx"><span data-pixel="fancytext"></span></span>
+<span class="tool-info"><span class="tool-name">花体英文转换</span>
+<span class="tool-desc">把普通英文和数字变成 25 种特殊字体：花体、哥特、双线、圆圈、上标、倒置与故障风，点一下即可复制</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="fancytext" aria-label="收藏 花体英文转换">★</button>
+</div>
+<div class="tool-row" data-tool="emailnorm" data-box="text">
+<a class="tool-open" href="/emailnorm/">
+<span class="tool-idx"><span data-pixel="emailnorm"></span></span>
+<span class="tool-info"><span class="tool-name">邮箱地址清洗</span>
+<span class="tool-desc">批量规范化邮箱地址：去空格、转小写、清理 Gmail 点号与 + 标签，自动去重并标出无效地址</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="emailnorm" aria-label="收藏 邮箱地址清洗">★</button>
+</div>
+<div class="tool-row" data-tool="asciiart" data-box="text">
+<a class="tool-open" href="/asciiart/">
+<span class="tool-idx"><span data-pixel="asciiart"></span></span>
+<span class="tool-info"><span class="tool-name">ASCII 艺术字</span>
+<span class="tool-desc">把英文与数字渲染成 ASCII 字符画横幅，内置实心、方块、轮廓、点阵、斜体与 3D 阴影等风格，可加注释前缀并下载 TXT</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="asciiart" aria-label="收藏 ASCII 艺术字">★</button>
+</div>
+<div class="tool-row" data-tool="caption" data-box="text">
+<a class="tool-open" href="/caption/">
+<span class="tool-idx"><span data-pixel="caption"></span></span>
+<span class="tool-info"><span class="tool-name">社媒文案计数器</span>
+<span class="tool-desc">统计文案字符、汉字与话题标签数量，对照 X、小红书、微博、Instagram、LinkedIn 平台参考限制，一键清理排版与整理话题标签</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="caption" aria-label="收藏 社媒文案计数器">★</button>
+</div></div>
+<button class="box-more-toggle" type="button" aria-expanded="false">
+<span class="box-more-plus">+</span>
+<span class="more-closed">展开其余 21 件</span>
+<span class="more-open" hidden>收起其余 21 件</span>
+<span class="box-more-meta">BOX_06</span></button>
+</article><article class="box-card box-convert" id="box-convert">
+<div class="box-head"><span class="box-icon"><span data-pixel="convert-box"></span></span>
+<div class="box-heading"><div class="box-code">BOX_07 / CONVERT BOX</div>
+<h3>Convert Box <span class="box-zh">转换盒</span></h3></div>
+<span class="box-count">30</span></div>
+<p class="box-desc">进制、罗马数字、人民币大写、URL 编码、JSON/CSV、CSV ↔ Excel、CSV 拆分、Query 字符串。格式之间的桥，都在这一盒 <a class="box-desc-link" href="/box/convert/">盒子主页 →</a></p>
+<div class="tool-list tool-list-preview"><div class="tool-row" data-tool="base" data-box="convert">
+<a class="tool-open" href="/base/">
+<span class="tool-idx"><span data-pixel="base"></span></span>
+<span class="tool-info"><span class="tool-name">进制转换</span>
+<span class="tool-desc">二 / 八 / 十 / 十六及 2–36 任意进制实时互转</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="base" aria-label="收藏 进制转换">★</button>
+</div>
+<div class="tool-row" data-tool="roman" data-box="convert">
+<a class="tool-open" href="/roman/">
+<span class="tool-idx"><span data-pixel="roman"></span></span>
+<span class="tool-info"><span class="tool-name">罗马数字转换</span>
+<span class="tool-desc">阿拉伯数字与罗马数字双向转换，附常见年份速查</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="roman" aria-label="收藏 罗马数字转换">★</button>
+</div>
+<div class="tool-row" data-tool="rmb" data-box="convert">
+<a class="tool-open" href="/rmb/">
+<span class="tool-idx"><span data-pixel="rmb"></span></span>
+<span class="tool-info"><span class="tool-name">人民币大写</span>
+<span class="tool-desc">把数字金额转换为规范的中文大写金额</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="rmb" aria-label="收藏 人民币大写">★</button>
+</div>
+<div class="tool-row" data-tool="cnnums" data-box="convert">
+<a class="tool-open" href="/cnnums/">
+<span class="tool-idx"><span data-pixel="cnnums"></span></span>
+<span class="tool-info"><span class="tool-name">中文数字转换</span>
+<span class="tool-desc">阿拉伯数字与中文数字（万 / 亿）双向转换</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="cnnums" aria-label="收藏 中文数字转换">★</button>
+</div></div>
+<div class="tool-list tool-list-more" hidden><div class="tool-row" data-tool="urlcodec" data-box="convert">
+<a class="tool-open" href="/urlcodec/">
+<span class="tool-idx"><span data-pixel="urlcodec"></span></span>
+<span class="tool-info"><span class="tool-name">URL 编解码</span>
+<span class="tool-desc">对 URL 或参数进行 encodeURIComponent / decode 转换</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="urlcodec" aria-label="收藏 URL 编解码">★</button>
+</div>
+<div class="tool-row" data-tool="htmlent" data-box="convert">
+<a class="tool-open" href="/htmlent/">
+<span class="tool-idx"><span data-pixel="htmlent"></span></span>
+<span class="tool-info"><span class="tool-name">HTML 实体编解码</span>
+<span class="tool-desc">转义与还原 HTML 特殊字符与数字实体</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="htmlent" aria-label="收藏 HTML 实体编解码">★</button>
+</div>
+<div class="tool-row" data-tool="jsoncsv" data-box="convert">
+<a class="tool-open" href="/jsoncsv/">
+<span class="tool-idx"><span data-pixel="jsoncsv"></span></span>
+<span class="tool-info"><span class="tool-name">JSON ↔ CSV</span>
+<span class="tool-desc">JSON 对象数组与 CSV 表格双向转换，支持自定义分隔符</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="jsoncsv" aria-label="收藏 JSON ↔ CSV">★</button>
+</div>
+<div class="tool-row" data-tool="queryjson" data-box="convert">
+<a class="tool-open" href="/queryjson/">
+<span class="tool-idx"><span data-pixel="queryjson"></span></span>
+<span class="tool-info"><span class="tool-name">Query ↔ JSON</span>
+<span class="tool-desc">URL 查询字符串与 JSON 对象双向转换</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="queryjson" aria-label="收藏 Query ↔ JSON">★</button>
+</div>
+<div class="tool-row" data-tool="json2go" data-box="convert">
+<a class="tool-open" href="/json2go/">
+<span class="tool-idx"><span data-pixel="json2go"></span></span>
+<span class="tool-info"><span class="tool-name">JSON 转 Go Struct</span>
+<span class="tool-desc">根据 JSON 自动生成带 json tag 的 Go 结构体</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="json2go" aria-label="收藏 JSON 转 Go Struct">★</button>
+</div>
+<div class="tool-row" data-tool="bytes" data-box="convert">
+<a class="tool-open" href="/bytes/">
+<span class="tool-idx"><span data-pixel="bytes"></span></span>
+<span class="tool-info"><span class="tool-name">存储单位换算</span>
+<span class="tool-desc">B / KB / MB / GB / TB 与 bit 之间换算，区分 1000 与 1024</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="bytes" aria-label="收藏 存储单位换算">★</button>
+</div>
+<div class="tool-row" data-tool="fraction" data-box="convert">
+<a class="tool-open" href="/fraction/">
+<span class="tool-idx"><span data-pixel="fraction"></span></span>
+<span class="tool-info"><span class="tool-name">小数 ↔ 分数</span>
+<span class="tool-desc">小数与分数互转，自动约分并支持循环小数近似</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="fraction" aria-label="收藏 小数 ↔ 分数">★</button>
+</div>
+<div class="tool-row" data-tool="textcase" data-box="convert">
+<a class="tool-open" href="/textcase/">
+<span class="tool-idx"><span data-pixel="textcase"></span></span>
+<span class="tool-info"><span class="tool-name">大小写 / 命名转换</span>
+<span class="tool-desc">大写、小写、标题、驼峰、蛇形、短横线等 9 种格式转换</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="textcase" aria-label="收藏 大小写 / 命名转换">★</button>
+</div>
+<div class="tool-row" data-tool="temperature" data-box="convert">
+<a class="tool-open" href="/temperature/">
+<span class="tool-idx"><span data-pixel="temperature"></span></span>
+<span class="tool-info"><span class="tool-name">温度换算</span>
+<span class="tool-desc">在摄氏度、华氏度、开尔文与列氏度之间实时换算，并附常用温度参考</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="temperature" aria-label="收藏 温度换算">★</button>
+</div>
+<div class="tool-row" data-tool="csvmd" data-box="convert">
+<a class="tool-open" href="/csvmd/">
+<span class="tool-idx"><span data-pixel="csvmd"></span></span>
+<span class="tool-info"><span class="tool-name">CSV ↔ Markdown 表格</span>
+<span class="tool-desc">把 CSV / TSV 数据转成 Markdown 表格，也能把 Markdown 表格还原为 CSV</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="csvmd" aria-label="收藏 CSV ↔ Markdown 表格">★</button>
+</div>
+<div class="tool-row" data-tool="nato" data-box="convert">
+<a class="tool-open" href="/nato/">
+<span class="tool-idx"><span data-pixel="nato"></span></span>
+<span class="tool-info"><span class="tool-name">字母拼读转换</span>
+<span class="tool-desc">把字母、数字与常用符号转成 NATO 音标拼读，适合电话与无线电沟通</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="nato" aria-label="收藏 字母拼读转换">★</button>
+</div>
+<div class="tool-row" data-tool="base58" data-box="convert">
+<a class="tool-open" href="/base58/">
+<span class="tool-idx"><span data-pixel="base58"></span></span>
+<span class="tool-info"><span class="tool-name">Base58 编解码</span>
+<span class="tool-desc">使用 Bitcoin 或 Flickr 字母表对文本做 Base58 编码与解码</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="base58" aria-label="收藏 Base58 编解码">★</button>
+</div>
+<div class="tool-row" data-tool="unzip" data-box="convert">
+<a class="tool-open" href="/unzip/">
+<span class="tool-idx"><span data-pixel="unzip"></span></span>
+<span class="tool-info"><span class="tool-name">ZIP 解压</span>
+<span class="tool-desc">在浏览器本地解压 ZIP，浏览内部文件列表、预览文本并单独下载</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="unzip" aria-label="收藏 ZIP 解压">★</button>
+</div>
+<div class="tool-row" data-tool="zipmake" data-box="convert">
+<a class="tool-open" href="/zipmake/">
+<span class="tool-idx"><span data-pixel="zipmake"></span></span>
+<span class="tool-info"><span class="tool-name">ZIP 压缩</span>
+<span class="tool-desc">选择或拖入多个文件，打包成 ZIP 并选择压缩级别</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="zipmake" aria-label="收藏 ZIP 压缩">★</button>
+</div>
+<div class="tool-row" data-tool="untar" data-box="convert">
+<a class="tool-open" href="/untar/">
+<span class="tool-idx"><span data-pixel="untar"></span></span>
+<span class="tool-info"><span class="tool-name">TAR / TAR.GZ 解压</span>
+<span class="tool-desc">解压 .tar、.tar.gz、.tgz 归档，查看文件列表并下载单个文件</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="untar" aria-label="收藏 TAR / TAR.GZ 解压">★</button>
+</div>
+<div class="tool-row" data-tool="tarpack" data-box="convert">
+<a class="tool-open" href="/tarpack/">
+<span class="tool-idx"><span data-pixel="tarpack"></span></span>
+<span class="tool-info"><span class="tool-name">TAR / TAR.GZ 打包</span>
+<span class="tool-desc">把多个文件打成 .tar 或 .tar.gz 归档，保留文件名与时间信息</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="tarpack" aria-label="收藏 TAR / TAR.GZ 打包">★</button>
+</div>
+<div class="tool-row" data-tool="tomljson" data-box="convert">
+<a class="tool-open" href="/tomljson/">
+<span class="tool-idx"><span data-pixel="tomljson"></span></span>
+<span class="tool-info"><span class="tool-name">TOML ↔ JSON</span>
+<span class="tool-desc">在 TOML 配置与 JSON 之间双向转换，支持嵌套表与 [[数组表]]</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="tomljson" aria-label="收藏 TOML ↔ JSON">★</button>
+</div>
+<div class="tool-row" data-tool="jsonl" data-box="convert">
+<a class="tool-open" href="/jsonl/">
+<span class="tool-idx"><span data-pixel="jsonl"></span></span>
+<span class="tool-info"><span class="tool-name">JSON Lines 转换</span>
+<span class="tool-desc">把 JSON Lines（NDJSON）与 JSON 数组、CSV 表格互转，处理日志数据</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="jsonl" aria-label="收藏 JSON Lines 转换">★</button>
+</div>
+<div class="tool-row" data-tool="ini" data-box="convert">
+<a class="tool-open" href="/ini/">
+<span class="tool-idx"><span data-pixel="ini"></span></span>
+<span class="tool-info"><span class="tool-name">INI ↔ JSON</span>
+<span class="tool-desc">解析 INI / conf / properties 配置为 JSON，也能反向导出 INI 文本</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="ini" aria-label="收藏 INI ↔ JSON">★</button>
+</div>
+<div class="tool-row" data-tool="basex" data-box="convert">
+<a class="tool-open" href="/basex/">
+<span class="tool-idx"><span data-pixel="basex"></span></span>
+<span class="tool-info"><span class="tool-name">Base 全家桶</span>
+<span class="tool-desc">Base62 / Base45 / Ascii85 / Base85 / Z85 / Base91 六种编码解码合集</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="basex" aria-label="收藏 Base 全家桶">★</button>
+</div>
+<div class="tool-row" data-tool="properties" data-box="convert">
+<a class="tool-open" href="/properties/">
+<span class="tool-idx"><span data-pixel="properties"></span></span>
+<span class="tool-info"><span class="tool-name">.properties 转换</span>
+<span class="tool-desc">在 Java .properties 与 JSON 之间双向转换，支持注释、续行、\uXXXX 转义与嵌套键</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="properties" aria-label="收藏 .properties 转换">★</button>
+</div>
+<div class="tool-row" data-tool="tablex" data-box="convert">
+<a class="tool-open" href="/tablex/">
+<span class="tool-idx"><span data-pixel="tablex"></span></span>
+<span class="tool-info"><span class="tool-name">表格格式互转</span>
+<span class="tool-desc">CSV、TSV、Markdown 表格、HTML 表格与 JSON 五种格式自由互转，支持分隔符设置</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="tablex" aria-label="收藏 表格格式互转">★</button>
+</div>
+<div class="tool-row" data-tool="gzip" data-box="convert">
+<a class="tool-open" href="/gzip/">
+<span class="tool-idx"><span data-pixel="gzip"></span></span>
+<span class="tool-info"><span class="tool-name">Gzip 压缩 / 解压</span>
+<span class="tool-desc">把文本或文件在本地做 Gzip 压缩与解压，支持 Base64 文本与 .gz 文件下载</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="gzip" aria-label="收藏 Gzip 压缩 / 解压">★</button>
+</div>
+<div class="tool-row" data-tool="bbcode" data-box="convert">
+<a class="tool-open" href="/bbcode/">
+<span class="tool-idx"><span data-pixel="bbcode"></span></span>
+<span class="tool-info"><span class="tool-name">BBCode 转换</span>
+<span class="tool-desc">BBCode、HTML 与 Markdown 互转，支持标签工具栏与沙箱预览</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="bbcode" aria-label="收藏 BBCode 转换">★</button>
+</div>
+<div class="tool-row" data-tool="csvxlsx" data-box="convert">
+<a class="tool-open" href="/csvxlsx/">
+<span class="tool-idx"><span data-pixel="csvxlsx"></span></span>
+<span class="tool-info"><span class="tool-name">CSV ↔ Excel</span>
+<span class="tool-desc">CSV 与 XLSX 双向转换：CSV 自动识别数字与文本并生成标准 Excel 工作簿，XLSX 读取首个工作表导出 CSV</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="csvxlsx" aria-label="收藏 CSV ↔ Excel">★</button>
+</div>
+<div class="tool-row" data-tool="csvsplit" data-box="convert">
+<a class="tool-open" href="/csvsplit/">
+<span class="tool-idx"><span data-pixel="csvsplit"></span></span>
+<span class="tool-info"><span class="tool-name">CSV 拆分</span>
+<span class="tool-desc">按固定行数或指定列的唯一值把 CSV 拆成多个文件，每个分表保留表头，并打包成 ZIP 下载</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="csvsplit" aria-label="收藏 CSV 拆分">★</button>
+</div></div>
+<button class="box-more-toggle" type="button" aria-expanded="false">
+<span class="box-more-plus">+</span>
+<span class="more-closed">展开其余 26 件</span>
+<span class="more-open" hidden>收起其余 26 件</span>
+<span class="box-more-meta">BOX_07</span></button>
+</article><article class="box-card box-calc" id="box-calc">
+<div class="box-head"><span class="box-icon"><span data-pixel="calc-box"></span></span>
+<div class="box-heading"><div class="box-code">BOX_08 / CALC BOX</div>
+<h3>Calc Box <span class="box-zh">计算盒</span></h3></div>
+<span class="box-count">26</span></div>
+<p class="box-desc">百分比、贷款、BMI、日期、复利、完成时间估算。能算清楚的事，先算清楚 <a class="box-desc-link" href="/box/calc/">盒子主页 →</a></p>
+<div class="tool-list tool-list-preview"><div class="tool-row" data-tool="percent" data-box="calc">
+<a class="tool-open" href="/percent/">
+<span class="tool-idx"><span data-pixel="percent"></span></span>
+<span class="tool-info"><span class="tool-name">百分比计算器</span>
+<span class="tool-desc">计算百分比、占比与增减幅度，三种常见问法一次搞定</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="percent" aria-label="收藏 百分比计算器">★</button>
+</div>
+<div class="tool-row" data-tool="loan" data-box="calc">
+<a class="tool-open" href="/loan/">
+<span class="tool-idx"><span data-pixel="loan"></span></span>
+<span class="tool-info"><span class="tool-name">贷款计算器</span>
+<span class="tool-desc">计算等额本息 / 等额本金月供、总利息与还款计划</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="loan" aria-label="收藏 贷款计算器">★</button>
+</div>
+<div class="tool-row" data-tool="bmi" data-box="calc">
+<a class="tool-open" href="/bmi/">
+<span class="tool-idx"><span data-pixel="bmi"></span></span>
+<span class="tool-info"><span class="tool-name">BMI 计算器</span>
+<span class="tool-desc">计算身体质量指数、体型区间与健康体重范围</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="bmi" aria-label="收藏 BMI 计算器">★</button>
+</div>
+<div class="tool-row" data-tool="bmr" data-box="calc">
+<a class="tool-open" href="/bmr/">
+<span class="tool-idx"><span data-pixel="bmr"></span></span>
+<span class="tool-info"><span class="tool-name">基础代谢计算</span>
+<span class="tool-desc">估算基础代谢 BMR、每日消耗 TDEE 与三大营养素建议</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="bmr" aria-label="收藏 基础代谢计算">★</button>
+</div></div>
+<div class="tool-list tool-list-more" hidden><div class="tool-row" data-tool="age" data-box="calc">
+<a class="tool-open" href="/age/">
+<span class="tool-idx"><span data-pixel="age"></span></span>
+<span class="tool-info"><span class="tool-name">年龄计算器</span>
+<span class="tool-desc">精确计算周岁、月数、天数，并倒数下一个生日</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="age" aria-label="收藏 年龄计算器">★</button>
+</div>
+<div class="tool-row" data-tool="datecalc" data-box="calc">
+<a class="tool-open" href="/datecalc/">
+<span class="tool-idx"><span data-pixel="datecalc"></span></span>
+<span class="tool-info"><span class="tool-name">日期计算器</span>
+<span class="tool-desc">计算两个日期相差天数，或从某天加减天数 / 周 / 月</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="datecalc" aria-label="收藏 日期计算器">★</button>
+</div>
+<div class="tool-row" data-tool="discount" data-box="calc">
+<a class="tool-open" href="/discount/">
+<span class="tool-idx"><span data-pixel="discount"></span></span>
+<span class="tool-info"><span class="tool-name">折扣计算器</span>
+<span class="tool-desc">计算折扣价、节省金额，支持叠加第二件折扣</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="discount" aria-label="收藏 折扣计算器">★</button>
+</div>
+<div class="tool-row" data-tool="tip" data-box="calc">
+<a class="tool-open" href="/tip/">
+<span class="tool-idx"><span data-pixel="tip"></span></span>
+<span class="tool-info"><span class="tool-name">小费 / AA 分账</span>
+<span class="tool-desc">按账单金额、小费比例与人数计算人均应付</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="tip" aria-label="收藏 小费 / AA 分账">★</button>
+</div>
+<div class="tool-row" data-tool="vat" data-box="calc">
+<a class="tool-open" href="/vat/">
+<span class="tool-idx"><span data-pixel="vat"></span></span>
+<span class="tool-info"><span class="tool-name">增值税计算</span>
+<span class="tool-desc">含税与不含税价格互转，支持 13% / 9% / 6% / 3% 税率</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="vat" aria-label="收藏 增值税计算">★</button>
+</div>
+<div class="tool-row" data-tool="salary" data-box="calc">
+<a class="tool-open" href="/salary/">
+<span class="tool-idx"><span data-pixel="salary"></span></span>
+<span class="tool-info"><span class="tool-name">工资 / 时薪换算</span>
+<span class="tool-desc">月薪与日薪、时薪、年薪、分钟收入互相换算</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="salary" aria-label="收藏 工资 / 时薪换算">★</button>
+</div>
+<div class="tool-row" data-tool="fuel" data-box="calc">
+<a class="tool-open" href="/fuel/">
+<span class="tool-idx"><span data-pixel="fuel"></span></span>
+<span class="tool-info"><span class="tool-name">油耗 / 油费计算</span>
+<span class="tool-desc">按里程、油耗与油价计算油费、百公里成本与碳排放</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="fuel" aria-label="收藏 油耗 / 油费计算">★</button>
+</div>
+<div class="tool-row" data-tool="compound" data-box="calc">
+<a class="tool-open" href="/compound/">
+<span class="tool-idx"><span data-pixel="compound"></span></span>
+<span class="tool-info"><span class="tool-name">复利 / 定投计算</span>
+<span class="tool-desc">计算一次性本金与每月定投在复利下的终值、收益与逐年明细</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="compound" aria-label="收藏 复利 / 定投计算">★</button>
+</div>
+<div class="tool-row" data-tool="stats" data-box="calc">
+<a class="tool-open" href="/stats/">
+<span class="tool-idx"><span data-pixel="stats"></span></span>
+<span class="tool-info"><span class="tool-name">统计摘要计算</span>
+<span class="tool-desc">输入一组数字，计算平均值、中位数、四分位数、方差、标准差与极值</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="stats" aria-label="收藏 统计摘要计算">★</button>
+</div>
+<div class="tool-row" data-tool="roi" data-box="calc">
+<a class="tool-open" href="/roi/">
+<span class="tool-idx"><span data-pixel="roi"></span></span>
+<span class="tool-info"><span class="tool-name">投资回报与回本</span>
+<span class="tool-desc">计算投资回报率、年化收益率、净收益与回本周期</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="roi" aria-label="收藏 投资回报与回本">★</button>
+</div>
+<div class="tool-row" data-tool="power" data-box="calc">
+<a class="tool-open" href="/power/">
+<span class="tool-idx"><span data-pixel="power"></span></span>
+<span class="tool-info"><span class="tool-name">电费计算</span>
+<span class="tool-desc">按电器功率、每日使用时长与电价估算每日、每月和每年电费</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="power" aria-label="收藏 电费计算">★</button>
+</div>
+<div class="tool-row" data-tool="inflation" data-box="calc">
+<a class="tool-open" href="/inflation/">
+<span class="tool-idx"><span data-pixel="inflation"></span></span>
+<span class="tool-info"><span class="tool-name">通胀与购买力</span>
+<span class="tool-desc">计算未来物价、货币购买力变化与累计通胀，查看逐年变化趋势</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="inflation" aria-label="收藏 通胀与购买力">★</button>
+</div>
+<div class="tool-row" data-tool="calc" data-box="calc">
+<a class="tool-open" href="/calc/">
+<span class="tool-idx"><span data-pixel="calc"></span></span>
+<span class="tool-info"><span class="tool-name">科学计算器</span>
+<span class="tool-desc">支持括号、幂运算、三角函数、对数与历史记录的科学计算器</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="calc" aria-label="收藏 科学计算器">★</button>
+</div>
+<div class="tool-row" data-tool="insurance" data-box="calc">
+<a class="tool-open" href="/insurance/">
+<span class="tool-idx"><span data-pixel="insurance"></span></span>
+<span class="tool-info"><span class="tool-name">五险一金计算</span>
+<span class="tool-desc">按税前工资估算五险一金个人与公司缴纳金额及到手工资</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="insurance" aria-label="收藏 五险一金计算">★</button>
+</div>
+<div class="tool-row" data-tool="bizdays" data-box="calc">
+<a class="tool-open" href="/bizdays/">
+<span class="tool-idx"><span data-pixel="bizdays"></span></span>
+<span class="tool-info"><span class="tool-name">工作日计算器</span>
+<span class="tool-desc">计算两个日期间的工作日天数，或从某天起加减 N 个工作日，支持自定义节假日</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="bizdays" aria-label="收藏 工作日计算器">★</button>
+</div>
+<div class="tool-row" data-tool="fee" data-box="calc">
+<a class="tool-open" href="/fee/">
+<span class="tool-idx"><span data-pixel="fee"></span></span>
+<span class="tool-info"><span class="tool-name">手续费 / 到账计算器</span>
+<span class="tool-desc">按费率与固定费计算实际到账金额或反推应扣金额，内置 PayPal / Stripe 等预设</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="fee" aria-label="收藏 手续费 / 到账计算器">★</button>
+</div>
+<div class="tool-row" data-tool="iban" data-box="calc">
+<a class="tool-open" href="/iban/">
+<span class="tool-idx"><span data-pixel="iban"></span></span>
+<span class="tool-info"><span class="tool-name">IBAN 校验与格式化</span>
+<span class="tool-desc">校验国际银行账号 IBAN 是否正确，并按国家分组格式化，内置约 80 国长度表</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="iban" aria-label="收藏 IBAN 校验与格式化">★</button>
+</div>
+<div class="tool-row" data-tool="currency" data-box="calc">
+<a class="tool-open" href="/currency/">
+<span class="tool-idx"><span data-pixel="currency"></span></span>
+<span class="tool-info"><span class="tool-name">汇率换算</span>
+<span class="tool-desc">按实时汇率换算全球主要货币，支持离线缓存与手动调整汇率</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="currency" aria-label="收藏 汇率换算">★</button>
+</div>
+<div class="tool-row" data-tool="eta" data-box="calc">
+<a class="tool-open" href="/eta/">
+<span class="tool-idx"><span data-pixel="eta"></span></span>
+<span class="tool-info"><span class="tool-name">完成时间估算</span>
+<span class="tool-desc">输入总量、已完成量、速度与开始时间，估算剩余耗时、预计完成时刻和进度，适合下载、打印与批量任务</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="eta" aria-label="收藏 完成时间估算">★</button>
+</div>
+<div class="tool-row" data-tool="tax" data-box="calc">
+<a class="tool-open" href="/tax/">
+<span class="tool-idx"><span data-pixel="tax"></span></span>
+<span class="tool-info"><span class="tool-name">个税计算器</span>
+<span class="tool-desc">按累计预扣法计算工资薪金每月个税与到手收入，展示全年逐月明细，并对比年终奖单独计税与并入综合所得</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="tax" aria-label="收藏 个税计算器">★</button>
+</div>
+<div class="tool-row" data-tool="prepay" data-box="calc">
+<a class="tool-open" href="/prepay/">
+<span class="tool-idx"><span data-pixel="prepay"></span></span>
+<span class="tool-info"><span class="tool-name">房贷提前还款对比</span>
+<span class="tool-desc">对比等额本息 / 等额本金提前还款的两种方案：缩短期限或减少月供，算清节省利息</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="prepay" aria-label="收藏 房贷提前还款对比">★</button>
+</div>
+<div class="tool-row" data-tool="autocost" data-box="calc">
+<a class="tool-open" href="/autocost/">
+<span class="tool-idx"><span data-pixel="autocost"></span></span>
+<span class="tool-info"><span class="tool-name">油电用车成本对比</span>
+<span class="tool-desc">按购车价、油价、电价与年里程对比燃油、混动、纯电的总拥有成本与回本线</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="autocost" aria-label="收藏 油电用车成本对比">★</button>
+</div></div>
+<button class="box-more-toggle" type="button" aria-expanded="false">
+<span class="box-more-plus">+</span>
+<span class="more-closed">展开其余 22 件</span>
+<span class="more-open" hidden>收起其余 22 件</span>
+<span class="box-more-meta">BOX_08</span></button>
+</article><article class="box-card box-web" id="box-web">
+<div class="box-head"><span class="box-icon"><span data-pixel="web-box"></span></span>
+<div class="box-heading"><div class="box-code">BOX_09 / WEB BOX</div>
+<h3>Web Box <span class="box-zh">站长盒</span></h3></div>
+<span class="box-count">19</span></div>
+<p class="box-desc">robots.txt、Meta、UTM、Sitemap、OG 预览、占位图、压缩与 HTTP 速查。做站点时顺手能用的零件 <a class="box-desc-link" href="/box/web/">盒子主页 →</a></p>
+<div class="tool-list tool-list-preview"><div class="tool-row" data-tool="robots" data-box="web">
+<a class="tool-open" href="/robots/">
+<span class="tool-idx"><span data-pixel="robots"></span></span>
+<span class="tool-info"><span class="tool-name">robots.txt 生成</span>
+<span class="tool-desc">可视化配置爬虫规则、Sitemap 与抓取延迟，生成 robots.txt</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="robots" aria-label="收藏 robots.txt 生成">★</button>
+</div>
+<div class="tool-row" data-tool="meta" data-box="web">
+<a class="tool-open" href="/meta/">
+<span class="tool-idx"><span data-pixel="meta"></span></span>
+<span class="tool-info"><span class="tool-name">Meta / SEO 标签生成</span>
+<span class="tool-desc">生成 title、description、robots、canonical、OG 与 Twitter 标签</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="meta" aria-label="收藏 Meta / SEO 标签生成">★</button>
+</div>
+<div class="tool-row" data-tool="utm" data-box="web">
+<a class="tool-open" href="/utm/">
+<span class="tool-idx"><span data-pixel="utm"></span></span>
+<span class="tool-info"><span class="tool-name">UTM 链接生成</span>
+<span class="tool-desc">为推广链接添加 source / medium / campaign 等 UTM 参数</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="utm" aria-label="收藏 UTM 链接生成">★</button>
+</div>
+<div class="tool-row" data-tool="sitemapgen" data-box="web">
+<a class="tool-open" href="/sitemapgen/">
+<span class="tool-idx"><span data-pixel="sitemapgen"></span></span>
+<span class="tool-info"><span class="tool-name">Sitemap 生成</span>
+<span class="tool-desc">把网址列表转成标准 sitemap.xml，支持优先级与更新频率</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="sitemapgen" aria-label="收藏 Sitemap 生成">★</button>
+</div></div>
+<div class="tool-list tool-list-more" hidden><div class="tool-row" data-tool="opengraph" data-box="web">
+<a class="tool-open" href="/opengraph/">
+<span class="tool-idx"><span data-pixel="opengraph"></span></span>
+<span class="tool-info"><span class="tool-name">OG 卡片预览</span>
+<span class="tool-desc">填写标题、描述、图片与站点名，实时预览社交分享卡片</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="opengraph" aria-label="收藏 OG 卡片预览">★</button>
+</div>
+<div class="tool-row" data-tool="placeholder" data-box="web">
+<a class="tool-open" href="/placeholder/">
+<span class="tool-idx"><span data-pixel="placeholder"></span></span>
+<span class="tool-info"><span class="tool-name">SVG 占位图生成</span>
+<span class="tool-desc">自定义宽高、颜色、文字与圆角，生成轻量 SVG 占位图</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="placeholder" aria-label="收藏 SVG 占位图生成">★</button>
+</div>
+<div class="tool-row" data-tool="htaccess" data-box="web">
+<a class="tool-open" href="/htaccess/">
+<span class="tool-idx"><span data-pixel="htaccess"></span></span>
+<span class="tool-info"><span class="tool-name">Apache 重定向规则</span>
+<span class="tool-desc">生成 301 / 302 重定向、强制 HTTPS 与统一 www 的 .htaccess 规则</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="htaccess" aria-label="收藏 Apache 重定向规则">★</button>
+</div>
+<div class="tool-row" data-tool="htmlmin" data-box="web">
+<a class="tool-open" href="/htmlmin/">
+<span class="tool-idx"><span data-pixel="htmlmin"></span></span>
+<span class="tool-info"><span class="tool-name">HTML 压缩</span>
+<span class="tool-desc">移除注释与多余空白，压缩 HTML 并对比体积</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="htmlmin" aria-label="收藏 HTML 压缩">★</button>
+</div>
+<div class="tool-row" data-tool="cssmin" data-box="web">
+<a class="tool-open" href="/cssmin/">
+<span class="tool-idx"><span data-pixel="cssmin"></span></span>
+<span class="tool-info"><span class="tool-name">CSS 压缩</span>
+<span class="tool-desc">压缩 CSS 注释与空白，显示压缩前后体积与比例</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="cssmin" aria-label="收藏 CSS 压缩">★</button>
+</div>
+<div class="tool-row" data-tool="httpstatus" data-box="web">
+<a class="tool-open" href="/httpstatus/">
+<span class="tool-idx"><span data-pixel="httpstatus"></span></span>
+<span class="tool-info"><span class="tool-name">HTTP 状态码速查</span>
+<span class="tool-desc">按类别搜索 1xx–5xx 常见状态码含义与使用场景</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="httpstatus" aria-label="收藏 HTTP 状态码速查">★</button>
+</div>
+<div class="tool-row" data-tool="mime" data-box="web">
+<a class="tool-open" href="/mime/">
+<span class="tool-idx"><span data-pixel="mime"></span></span>
+<span class="tool-info"><span class="tool-name">MIME 类型速查</span>
+<span class="tool-desc">按扩展名或名称搜索常见文件的 Content-Type</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="mime" aria-label="收藏 MIME 类型速查">★</button>
+</div>
+<div class="tool-row" data-tool="chmod" data-box="web">
+<a class="tool-open" href="/chmod/">
+<span class="tool-idx"><span data-pixel="chmod"></span></span>
+<span class="tool-info"><span class="tool-name">Linux 权限计算器</span>
+<span class="tool-desc">勾选读写执行权限，换算八进制与 chmod 命令</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="chmod" aria-label="收藏 Linux 权限计算器">★</button>
+</div>
+<div class="tool-row" data-tool="spf" data-box="web">
+<a class="tool-open" href="/spf/">
+<span class="tool-idx"><span data-pixel="spf"></span></span>
+<span class="tool-info"><span class="tool-name">SPF / DMARC 生成</span>
+<span class="tool-desc">按域名与发信服务生成 SPF TXT 记录与 DMARC 策略记录</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="spf" aria-label="收藏 SPF / DMARC 生成">★</button>
+</div>
+<div class="tool-row" data-tool="redirects" data-box="web">
+<a class="tool-open" href="/redirects/">
+<span class="tool-idx"><span data-pixel="redirects"></span></span>
+<span class="tool-info"><span class="tool-name">重定向规则生成</span>
+<span class="tool-desc">输入旧路径与目标地址，生成 .htaccess、_redirects、Nginx 与 Vercel 规则</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="redirects" aria-label="收藏 重定向规则生成">★</button>
+</div>
+<div class="tool-row" data-tool="securitytxt" data-box="web">
+<a class="tool-open" href="/securitytxt/">
+<span class="tool-idx"><span data-pixel="securitytxt"></span></span>
+<span class="tool-info"><span class="tool-name">security.txt 生成</span>
+<span class="tool-desc">生成符合 RFC 9116 的 security.txt 安全联系信息文件</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="securitytxt" aria-label="收藏 security.txt 生成">★</button>
+</div>
+<div class="tool-row" data-tool="embed" data-box="web">
+<a class="tool-open" href="/embed/">
+<span class="tool-idx"><span data-pixel="embed"></span></span>
+<span class="tool-info"><span class="tool-name">嵌入代码生成</span>
+<span class="tool-desc">为 iframe、视频、地图或自定义内容生成响应式嵌入代码</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="embed" aria-label="收藏 嵌入代码生成">★</button>
+</div>
+<div class="tool-row" data-tool="csp" data-box="web">
+<a class="tool-open" href="/csp/">
+<span class="tool-idx"><span data-pixel="csp"></span></span>
+<span class="tool-info"><span class="tool-name">CSP 策略生成器与解析</span>
+<span class="tool-desc">可视化拼装 Content-Security-Policy，解析已有策略并标出 unsafe-inline、通配符等风险指令</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="csp" aria-label="收藏 CSP 策略生成器与解析">★</button>
+</div>
+<div class="tool-row" data-tool="redirtest" data-box="web">
+<a class="tool-open" href="/redirtest/">
+<span class="tool-idx"><span data-pixel="redirtest"></span></span>
+<span class="tool-info"><span class="tool-name">重定向规则测试器</span>
+<span class="tool-desc">粘贴 _redirects 或 Nginx rewrite / return 规则，输入样例路径逐条测试命中的目标地址</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="redirtest" aria-label="收藏 重定向规则测试器">★</button>
+</div>
+<div class="tool-row" data-tool="manifestcheck" data-box="web">
+<a class="tool-open" href="/manifestcheck/">
+<span class="tool-idx"><span data-pixel="manifestcheck"></span></span>
+<span class="tool-info"><span class="tool-name">PWA Manifest 检查器</span>
+<span class="tool-desc">校验 manifest.json 的必填字段、图标尺寸、主题色、显示模式与 start_url，并预览安装卡片</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="manifestcheck" aria-label="收藏 PWA Manifest 检查器">★</button>
+</div></div>
+<button class="box-more-toggle" type="button" aria-expanded="false">
+<span class="box-more-plus">+</span>
+<span class="more-closed">展开其余 15 件</span>
+<span class="more-open" hidden>收起其余 15 件</span>
+<span class="box-more-meta">BOX_09</span></button>
+</article><article class="box-card box-safe" id="box-safe">
+<div class="box-head"><span class="box-icon"><span data-pixel="safe-box"></span></span>
+<div class="box-heading"><div class="box-code">BOX_10 / SAFE BOX</div>
+<h3>Safe Box <span class="box-zh">安全盒</span></h3></div>
+<span class="box-count">26</span></div>
+<p class="box-desc">密码、UUID、HMAC、AES、TOTP、bcrypt、BIP39、文件哈希。敏感操作尽量留在本机完成 <a class="box-desc-link" href="/box/safe/">盒子主页 →</a></p>
+<div class="tool-list tool-list-preview"><div class="tool-row" data-tool="password" data-box="safe">
+<a class="tool-open" href="/password/">
+<span class="tool-idx"><span data-pixel="password"></span></span>
+<span class="tool-info"><span class="tool-name">密码生成器</span>
+<span class="tool-desc">使用安全随机源生成高强度密码，可调长度与字符集</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="password" aria-label="收藏 密码生成器">★</button>
+</div>
+<div class="tool-row" data-tool="passstrength" data-box="safe">
+<a class="tool-open" href="/passstrength/">
+<span class="tool-idx"><span data-pixel="passstrength"></span></span>
+<span class="tool-info"><span class="tool-name">密码强度检测</span>
+<span class="tool-desc">评估密码熵值、预估破解时间并给出改进建议</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="passstrength" aria-label="收藏 密码强度检测">★</button>
+</div>
+<div class="tool-row" data-tool="uuid" data-box="safe">
+<a class="tool-open" href="/uuid/">
+<span class="tool-idx"><span data-pixel="uuid"></span></span>
+<span class="tool-info"><span class="tool-name">UUID 生成器</span>
+<span class="tool-desc">批量生成 UUID v4，支持大小写、去横线与花括号格式</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="uuid" aria-label="收藏 UUID 生成器">★</button>
+</div>
+<div class="tool-row" data-tool="random" data-box="safe">
+<a class="tool-open" href="/random/">
+<span class="tool-idx"><span data-pixel="random"></span></span>
+<span class="tool-info"><span class="tool-name">随机数与随机串</span>
+<span class="tool-desc">生成安全随机整数、随机字符串或十六进制密钥</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="random" aria-label="收藏 随机数与随机串">★</button>
+</div></div>
+<div class="tool-list tool-list-more" hidden><div class="tool-row" data-tool="serial" data-box="safe">
+<a class="tool-open" href="/serial/">
+<span class="tool-idx"><span data-pixel="serial"></span></span>
+<span class="tool-info"><span class="tool-name">序列号生成器</span>
+<span class="tool-desc">按分组与字符集批量生成兑换码、邀请码或许可证密钥</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="serial" aria-label="收藏 序列号生成器">★</button>
+</div>
+<div class="tool-row" data-tool="hmac" data-box="safe">
+<a class="tool-open" href="/hmac/">
+<span class="tool-idx"><span data-pixel="hmac"></span></span>
+<span class="tool-info"><span class="tool-name">HMAC 计算</span>
+<span class="tool-desc">使用密钥计算 HMAC-SHA1 / 256 / 384 / 512 签名</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="hmac" aria-label="收藏 HMAC 计算">★</button>
+</div>
+<div class="tool-row" data-tool="aes" data-box="safe">
+<a class="tool-open" href="/aes/">
+<span class="tool-idx"><span data-pixel="aes"></span></span>
+<span class="tool-info"><span class="tool-name">AES 加解密</span>
+<span class="tool-desc">基于口令的 AES-GCM 文本加密与解密，密文自带盐与 IV</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="aes" aria-label="收藏 AES 加解密">★</button>
+</div>
+<div class="tool-row" data-tool="totp" data-box="safe">
+<a class="tool-open" href="/totp/">
+<span class="tool-idx"><span data-pixel="totp"></span></span>
+<span class="tool-info"><span class="tool-name">TOTP 动态口令</span>
+<span class="tool-desc">输入 Base32 密钥生成 6 / 8 位动态验证码与倒计时</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="totp" aria-label="收藏 TOTP 动态口令">★</button>
+</div>
+<div class="tool-row" data-tool="base32" data-box="safe">
+<a class="tool-open" href="/base32/">
+<span class="tool-idx"><span data-pixel="base32"></span></span>
+<span class="tool-info"><span class="tool-name">Base32 编解码</span>
+<span class="tool-desc">RFC 4648 Base32 文本编解码，可选保留填充符</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="base32" aria-label="收藏 Base32 编解码">★</button>
+</div>
+<div class="tool-row" data-tool="md5" data-box="safe">
+<a class="tool-open" href="/md5/">
+<span class="tool-idx"><span data-pixel="md5"></span></span>
+<span class="tool-info"><span class="tool-name">MD5 计算</span>
+<span class="tool-desc">本地计算文本的 MD5 摘要，支持大小写输出</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="md5" aria-label="收藏 MD5 计算">★</button>
+</div>
+<div class="tool-row" data-tool="cipher" data-box="safe">
+<a class="tool-open" href="/cipher/">
+<span class="tool-idx"><span data-pixel="cipher"></span></span>
+<span class="tool-info"><span class="tool-name">古典密码</span>
+<span class="tool-desc">凯撒、ROT13、Atbash 与维吉尼亚密码的加密和解密</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="cipher" aria-label="收藏 古典密码">★</button>
+</div>
+<div class="tool-row" data-tool="filehash" data-box="safe">
+<a class="tool-open" href="/filehash/">
+<span class="tool-idx"><span data-pixel="filehash"></span></span>
+<span class="tool-info"><span class="tool-name">文件哈希校验</span>
+<span class="tool-desc">选择本地文件计算 SHA-1 / 256 / 512 摘要并对比校验值，同时做文件头体检：识别真实类型、判断扩展名是否一致并提供十六进制预览</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="filehash" aria-label="收藏 文件哈希校验">★</button>
+</div>
+<div class="tool-row" data-tool="crc32" data-box="safe">
+<a class="tool-open" href="/crc32/">
+<span class="tool-idx"><span data-pixel="crc32"></span></span>
+<span class="tool-info"><span class="tool-name">CRC32 校验工具</span>
+<span class="tool-desc">计算文本的 CRC32、Adler32 与 Fletcher-16 校验值</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="crc32" aria-label="收藏 CRC32 校验工具">★</button>
+</div>
+<div class="tool-row" data-tool="xor" data-box="safe">
+<a class="tool-open" href="/xor/">
+<span class="tool-idx"><span data-pixel="xor"></span></span>
+<span class="tool-info"><span class="tool-name">XOR 加解密</span>
+<span class="tool-desc">使用自定义密钥对文本做 XOR 运算，输出十六进制、Base64 或文本</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="xor" aria-label="收藏 XOR 加解密">★</button>
+</div>
+<div class="tool-row" data-tool="luhn" data-box="safe">
+<a class="tool-open" href="/luhn/">
+<span class="tool-idx"><span data-pixel="luhn"></span></span>
+<span class="tool-info"><span class="tool-name">Luhn 卡号校验</span>
+<span class="tool-desc">用 Luhn 算法校验银行卡号，识别常见卡组织并计算校验位</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="luhn" aria-label="收藏 Luhn 卡号校验">★</button>
+</div>
+<div class="tool-row" data-tool="pem" data-box="safe">
+<a class="tool-open" href="/pem/">
+<span class="tool-idx"><span data-pixel="pem"></span></span>
+<span class="tool-info"><span class="tool-name">PEM 证书解析</span>
+<span class="tool-desc">解析 X.509 PEM 证书的版本、序列号、颁发者、主体、有效期、SAN 与扩展，可导出到期日历 .ics</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pem" aria-label="收藏 PEM 证书解析">★</button>
+</div>
+<div class="tool-row" data-tool="hashall" data-box="safe">
+<a class="tool-open" href="/hashall/">
+<span class="tool-idx"><span data-pixel="hashall"></span></span>
+<span class="tool-info"><span class="tool-name">多哈希计算器</span>
+<span class="tool-desc">一次算出文本或文件的 MD5、SHA-1、SHA-256、SHA-384、SHA-512、SHA3-256、SHA3-512、CRC32、Adler-32</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="hashall" aria-label="收藏 多哈希计算器">★</button>
+</div>
+<div class="tool-row" data-tool="basicauth" data-box="safe">
+<a class="tool-open" href="/basicauth/">
+<span class="tool-idx"><span data-pixel="basicauth"></span></span>
+<span class="tool-info"><span class="tool-name">Basic Auth 生成器</span>
+<span class="tool-desc">生成或解析 HTTP Basic Authorization Header，支持 UTF-8 中文用户名密码</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="basicauth" aria-label="收藏 Basic Auth 生成器">★</button>
+</div>
+<div class="tool-row" data-tool="htpasswd" data-box="safe">
+<a class="tool-open" href="/htpasswd/">
+<span class="tool-idx"><span data-pixel="htpasswd"></span></span>
+<span class="tool-info"><span class="tool-name">htpasswd 生成器</span>
+<span class="tool-desc">生成 Apache htpasswd 条目，支持 $apr1$（MD5-crypt）与 {SHA} 算法</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="htpasswd" aria-label="收藏 htpasswd 生成器">★</button>
+</div>
+<div class="tool-row" data-tool="rsakey" data-box="safe">
+<a class="tool-open" href="/rsakey/">
+<span class="tool-idx"><span data-pixel="rsakey"></span></span>
+<span class="tool-info"><span class="tool-name">RSA 密钥对生成</span>
+<span class="tool-desc">使用 Web Crypto 在本地生成 2048 / 3072 / 4096 位 RSA 密钥对，导出 PKCS#8 / SPKI PEM</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="rsakey" aria-label="收藏 RSA 密钥对生成">★</button>
+</div>
+<div class="tool-row" data-tool="hashx" data-box="safe">
+<a class="tool-open" href="/hashx/">
+<span class="tool-idx"><span data-pixel="hashx"></span></span>
+<span class="tool-info"><span class="tool-name">扩展哈希计算器</span>
+<span class="tool-desc">一次计算 SHA-224/384/512、SHA3、Keccak-256、RIPEMD-160、BLAKE2b、xxHash 与 CRC32</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="hashx" aria-label="收藏 扩展哈希计算器">★</button>
+</div>
+<div class="tool-row" data-tool="bcrypt" data-box="safe">
+<a class="tool-open" href="/bcrypt/">
+<span class="tool-idx"><span data-pixel="bcrypt"></span></span>
+<span class="tool-info"><span class="tool-name">Bcrypt 哈希与校验</span>
+<span class="tool-desc">生成 bcrypt 密码哈希（可调 cost）并校验明文与哈希是否匹配，适合验证账号系统与密码存储</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="bcrypt" aria-label="收藏 Bcrypt 哈希与校验">★</button>
+</div>
+<div class="tool-row" data-tool="bip39" data-box="safe">
+<a class="tool-open" href="/bip39/">
+<span class="tool-idx"><span data-pixel="bip39"></span></span>
+<span class="tool-info"><span class="tool-name">BIP39 助记词</span>
+<span class="tool-desc">生成 12 / 15 / 18 / 21 / 24 词 BIP39 助记词，支持英文与简体中文词库、熵互转、助记词校验与种子派生</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="bip39" aria-label="收藏 BIP39 助记词">★</button>
+</div>
+<div class="tool-row" data-tool="idcard" data-box="safe">
+<a class="tool-open" href="/idcard/">
+<span class="tool-idx"><span data-pixel="idcard"></span></span>
+<span class="tool-info"><span class="tool-name">身份证号码校验</span>
+<span class="tool-desc">校验 18 位中国大陆居民身份证号码：地区代码、出生日期、性别与校验位，支持旧版 15 位升 18 位</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="idcard" aria-label="收藏 身份证号码校验">★</button>
+</div>
+<div class="tool-row" data-tool="sri" data-box="safe">
+<a class="tool-open" href="/sri/">
+<span class="tool-idx"><span data-pixel="sri"></span></span>
+<span class="tool-info"><span class="tool-name">SRI 哈希生成器</span>
+<span class="tool-desc">为外部 JS / CSS 生成 SHA-256 / SHA-384 / SHA-512 的 Subresource Integrity 哈希与完整标签</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="sri" aria-label="收藏 SRI 哈希生成器">★</button>
+</div>
+<div class="tool-row" data-tool="edkey" data-box="safe">
+<a class="tool-open" href="/edkey/">
+<span class="tool-idx"><span data-pixel="edkey"></span></span>
+<span class="tool-info"><span class="tool-name">Ed25519 / X25519 密钥对</span>
+<span class="tool-desc">在浏览器本地生成 Ed25519 或 X25519 密钥对，导出 OpenSSH 公钥、PEM 与 JWK 格式</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="edkey" aria-label="收藏 Ed25519 / X25519 密钥对">★</button>
+</div></div>
+<button class="box-more-toggle" type="button" aria-expanded="false">
+<span class="box-more-plus">+</span>
+<span class="more-closed">展开其余 22 件</span>
+<span class="more-open" hidden>收起其余 22 件</span>
+<span class="box-more-meta">BOX_10</span></button>
+</article><article class="box-card box-design" id="box-design">
+<div class="box-head"><span class="box-icon"><span data-pixel="design-box"></span></span>
+<div class="box-heading"><div class="box-code">BOX_11 / DESIGN BOX</div>
+<h3>Design Box <span class="box-zh">设计盒</span></h3></div>
+<span class="box-count">39</span></div>
+<p class="box-desc">颜色、配色、对比度、图表、图片压缩、头像裁剪、拼贴、滤镜、边框、水印与对比、Favicon、阴影与字体搭配。界面与数据展示的小工具 <a class="box-desc-link" href="/box/design/">盒子主页 →</a></p>
+<div class="tool-list tool-list-preview"><div class="tool-row" data-tool="color" data-box="design">
+<a class="tool-open" href="/color/">
+<span class="tool-idx"><span data-pixel="color"></span></span>
+<span class="tool-info"><span class="tool-name">颜色转换器</span>
+<span class="tool-desc">HEX、RGB、HSL、HSV 互转，附带取色器与色块预览</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="color" aria-label="收藏 颜色转换器">★</button>
+</div>
+<div class="tool-row" data-tool="palette" data-box="design">
+<a class="tool-open" href="/palette/">
+<span class="tool-idx"><span data-pixel="palette"></span></span>
+<span class="tool-info"><span class="tool-name">配色方案生成</span>
+<span class="tool-desc">从一个主色生成互补、类似、三角色与明暗色阶</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="palette" aria-label="收藏 配色方案生成">★</button>
+</div>
+<div class="tool-row" data-tool="contrast" data-box="design">
+<a class="tool-open" href="/contrast/">
+<span class="tool-idx"><span data-pixel="contrast"></span></span>
+<span class="tool-info"><span class="tool-name">对比度检测</span>
+<span class="tool-desc">计算前景色与背景色的对比度，检查 WCAG AA / AAA 达标情况</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="contrast" aria-label="收藏 对比度检测">★</button>
+</div>
+<div class="tool-row" data-tool="pxrem" data-box="design">
+<a class="tool-open" href="/pxrem/">
+<span class="tool-idx"><span data-pixel="pxrem"></span></span>
+<span class="tool-info"><span class="tool-name">PX / REM 换算</span>
+<span class="tool-desc">在 px 与 rem 之间互相换算，并列出常用字号对照表</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pxrem" aria-label="收藏 PX / REM 换算">★</button>
+</div></div>
+<div class="tool-list tool-list-more" hidden><div class="tool-row" data-tool="aspect" data-box="design">
+<a class="tool-open" href="/aspect/">
+<span class="tool-idx"><span data-pixel="aspect"></span></span>
+<span class="tool-info"><span class="tool-name">宽高比计算</span>
+<span class="tool-desc">化简宽高比，按比例推算尺寸并速查常见分辨率</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="aspect" aria-label="收藏 宽高比计算">★</button>
+</div>
+<div class="tool-row" data-tool="image2base64" data-box="design">
+<a class="tool-open" href="/image2base64/">
+<span class="tool-idx"><span data-pixel="image2base64"></span></span>
+<span class="tool-info"><span class="tool-name">图片转 Base64</span>
+<span class="tool-desc">把图片转成 Data URL，并生成 img 标签或 CSS 背景代码</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="image2base64" aria-label="收藏 图片转 Base64">★</button>
+</div>
+<div class="tool-row" data-tool="imgresize" data-box="design">
+<a class="tool-open" href="/imgresize/">
+<span class="tool-idx"><span data-pixel="imgresize"></span></span>
+<span class="tool-info"><span class="tool-name">图片压缩缩放</span>
+<span class="tool-desc">在浏览器里缩放、压缩并转换图片格式，前后体积对比</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="imgresize" aria-label="收藏 图片压缩缩放">★</button>
+</div>
+<div class="tool-row" data-tool="favicon" data-box="design">
+<a class="tool-open" href="/favicon/">
+<span class="tool-idx"><span data-pixel="favicon"></span></span>
+<span class="tool-info"><span class="tool-name">Favicon 生成</span>
+<span class="tool-desc">从一张图片生成 16–512px 多种尺寸的 PNG 图标</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="favicon" aria-label="收藏 Favicon 生成">★</button>
+</div>
+<div class="tool-row" data-tool="shadow" data-box="design">
+<a class="tool-open" href="/shadow/">
+<span class="tool-idx"><span data-pixel="shadow"></span></span>
+<span class="tool-info"><span class="tool-name">CSS 阴影生成</span>
+<span class="tool-desc">可视化调节偏移、模糊、扩散与颜色，生成 box-shadow 代码</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="shadow" aria-label="收藏 CSS 阴影生成">★</button>
+</div>
+<div class="tool-row" data-tool="fontpair" data-box="design">
+<a class="tool-open" href="/fontpair/">
+<span class="tool-idx"><span data-pixel="fontpair"></span></span>
+<span class="tool-info"><span class="tool-name">字体搭配速查</span>
+<span class="tool-desc">精选中文 / 英文标题与正文字体组合，预览并复制 CSS</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="fontpair" aria-label="收藏 字体搭配速查">★</button>
+</div>
+<div class="tool-row" data-tool="radius" data-box="design">
+<a class="tool-open" href="/radius/">
+<span class="tool-idx"><span data-pixel="radius"></span></span>
+<span class="tool-info"><span class="tool-name">CSS 圆角生成器</span>
+<span class="tool-desc">可视化调节四个角的圆角大小，实时预览并复制 border-radius 代码</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="radius" aria-label="收藏 CSS 圆角生成器">★</button>
+</div>
+<div class="tool-row" data-tool="cssfilter" data-box="design">
+<a class="tool-open" href="/cssfilter/">
+<span class="tool-idx"><span data-pixel="cssfilter"></span></span>
+<span class="tool-info"><span class="tool-name">CSS 滤镜生成器</span>
+<span class="tool-desc">滑动调节亮度、对比度、饱和度、模糊与色相等滤镜，实时预览并生成 CSS</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="cssfilter" aria-label="收藏 CSS 滤镜生成器">★</button>
+</div>
+<div class="tool-row" data-tool="pattern" data-box="design">
+<a class="tool-open" href="/pattern/">
+<span class="tool-idx"><span data-pixel="pattern"></span></span>
+<span class="tool-info"><span class="tool-name">CSS 背景纹理</span>
+<span class="tool-desc">生成点阵、网格、条纹、棋盘格等纯 CSS 背景纹理与对应代码</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pattern" aria-label="收藏 CSS 背景纹理">★</button>
+</div>
+<div class="tool-row" data-tool="clamp" data-box="design">
+<a class="tool-open" href="/clamp/">
+<span class="tool-idx"><span data-pixel="clamp"></span></span>
+<span class="tool-info"><span class="tool-name">响应式字号计算</span>
+<span class="tool-desc">根据最小/最大字号与视口范围，生成线性缩放的 CSS clamp() 代码</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="clamp" aria-label="收藏 响应式字号计算">★</button>
+</div>
+<div class="tool-row" data-tool="imgconvert" data-box="design">
+<a class="tool-open" href="/imgconvert/">
+<span class="tool-idx"><span data-pixel="imgconvert"></span></span>
+<span class="tool-info"><span class="tool-name">图片格式转换</span>
+<span class="tool-desc">在 JPG、PNG、WebP 之间转换，支持保留尺寸与质量调节</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="imgconvert" aria-label="收藏 图片格式转换">★</button>
+</div>
+<div class="tool-row" data-tool="imgcrop" data-box="design">
+<a class="tool-open" href="/imgcrop/">
+<span class="tool-idx"><span data-pixel="imgcrop"></span></span>
+<span class="tool-info"><span class="tool-name">图片裁剪旋转</span>
+<span class="tool-desc">拖拽选区裁剪图片，支持旋转、翻转与比例预设</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="imgcrop" aria-label="收藏 图片裁剪旋转">★</button>
+</div>
+<div class="tool-row" data-tool="grid9" data-box="design">
+<a class="tool-open" href="/grid9/">
+<span class="tool-idx"><span data-pixel="grid9"></span></span>
+<span class="tool-info"><span class="tool-name">九宫格切图</span>
+<span class="tool-desc">把图片切成 3×3 九宫格或自定义网格，支持 ZIP 下载</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="grid9" aria-label="收藏 九宫格切图">★</button>
+</div>
+<div class="tool-row" data-tool="img2ascii" data-box="design">
+<a class="tool-open" href="/img2ascii/">
+<span class="tool-idx"><span data-pixel="img2ascii"></span></span>
+<span class="tool-info"><span class="tool-name">图片转字符画</span>
+<span class="tool-desc">把图片转换为 ASCII 或方块字符画，可复制或下载文本</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="img2ascii" aria-label="收藏 图片转字符画">★</button>
+</div>
+<div class="tool-row" data-tool="pixelate" data-box="design">
+<a class="tool-open" href="/pixelate/">
+<span class="tool-idx"><span data-pixel="pixelate"></span></span>
+<span class="tool-info"><span class="tool-name">图片像素化</span>
+<span class="tool-desc">把图片变成复古像素风，块大小与色阶可调，导出 PNG</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pixelate" aria-label="收藏 图片像素化">★</button>
+</div>
+<div class="tool-row" data-tool="qrstyle" data-box="design">
+<a class="tool-open" href="/qrstyle/">
+<span class="tool-idx"><span data-pixel="qrstyle"></span></span>
+<span class="tool-info"><span class="tool-name">二维码美化</span>
+<span class="tool-desc">自定义二维码颜色、圆点风格与中心文字，导出高清 PNG</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="qrstyle" aria-label="收藏 二维码美化">★</button>
+</div>
+<div class="tool-row" data-tool="qrscan" data-box="design">
+<a class="tool-open" href="/qrscan/">
+<span class="tool-idx"><span data-pixel="qrscan"></span></span>
+<span class="tool-info"><span class="tool-name">二维码扫描</span>
+<span class="tool-desc">上传或拖入二维码图片，在本地识别内容并判断类型</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="qrscan" aria-label="收藏 二维码扫描">★</button>
+</div>
+<div class="tool-row" data-tool="qrcard" data-box="design">
+<a class="tool-open" href="/qrcard/">
+<span class="tool-idx"><span data-pixel="qrcard"></span></span>
+<span class="tool-info"><span class="tool-name">二维码名片</span>
+<span class="tool-desc">填写姓名、电话、邮箱与公司，生成可扫码保存的联系人名片</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="qrcard" aria-label="收藏 二维码名片">★</button>
+</div>
+<div class="tool-row" data-tool="gifsplit" data-box="design">
+<a class="tool-open" href="/gifsplit/">
+<span class="tool-idx"><span data-pixel="gifsplit"></span></span>
+<span class="tool-info"><span class="tool-name">GIF 分解</span>
+<span class="tool-desc">把 GIF 拆成逐帧 PNG，支持预览并打包下载全部帧</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="gifsplit" aria-label="收藏 GIF 分解">★</button>
+</div>
+<div class="tool-row" data-tool="gifmake" data-box="design">
+<a class="tool-open" href="/gifmake/">
+<span class="tool-idx"><span data-pixel="gifmake"></span></span>
+<span class="tool-info"><span class="tool-name">GIF 合成</span>
+<span class="tool-desc">把多张图片合成为 GIF 动图，支持帧间隔、循环与尺寸设置</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="gifmake" aria-label="收藏 GIF 合成">★</button>
+</div>
+<div class="tool-row" data-tool="meme" data-box="design">
+<a class="tool-open" href="/meme/">
+<span class="tool-idx"><span data-pixel="meme"></span></span>
+<span class="tool-info"><span class="tool-name">表情包制作</span>
+<span class="tool-desc">上传图片添加上下文字，支持字号、描边与颜色调节</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="meme" aria-label="收藏 表情包制作">★</button>
+</div>
+<div class="tool-row" data-tool="svg2png" data-box="design">
+<a class="tool-open" href="/svg2png/">
+<span class="tool-idx"><span data-pixel="svg2png"></span></span>
+<span class="tool-info"><span class="tool-name">SVG 转 PNG</span>
+<span class="tool-desc">粘贴或上传 SVG 源码，按倍率或指定宽高栅格化为 PNG，可选透明或纯色背景</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="svg2png" aria-label="收藏 SVG 转 PNG">★</button>
+</div>
+<div class="tool-row" data-tool="barcode" data-box="design">
+<a class="tool-open" href="/barcode/">
+<span class="tool-idx"><span data-pixel="barcode"></span></span>
+<span class="tool-info"><span class="tool-name">条形码生成</span>
+<span class="tool-desc">生成 EAN-13、EAN-8 与 UPC-A 商品条形码，自动补校验位并导出 PNG</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="barcode" aria-label="收藏 条形码生成">★</button>
+</div>
+<div class="tool-row" data-tool="chromakey" data-box="design">
+<a class="tool-open" href="/chromakey/">
+<span class="tool-idx"><span data-pixel="chromakey"></span></span>
+<span class="tool-info"><span class="tool-name">纯色背景抠图</span>
+<span class="tool-desc">点击吸取或指定背景色，按容差与边缘过渡抠成透明 PNG，或替换成新背景色</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="chromakey" aria-label="收藏 纯色背景抠图">★</button>
+</div>
+<div class="tool-row" data-tool="imgblur" data-box="design">
+<a class="tool-open" href="/imgblur/">
+<span class="tool-idx"><span data-pixel="imgblur"></span></span>
+<span class="tool-info"><span class="tool-name">图片局部打码</span>
+<span class="tool-desc">上传图片并拖动框选区域，做像素马赛克或高斯模糊，支持连续打码、撤销与导出</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="imgblur" aria-label="收藏 图片局部打码">★</button>
+</div>
+<div class="tool-row" data-tool="exif" data-box="design">
+<a class="tool-open" href="/exif/">
+<span class="tool-idx"><span data-pixel="exif"></span></span>
+<span class="tool-info"><span class="tool-name">EXIF 元数据查看</span>
+<span class="tool-desc">读取 JPEG 的相机、镜头、曝光、拍摄时间与 GPS 信息，并可重编码清除元数据下载</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="exif" aria-label="收藏 EXIF 元数据查看">★</button>
+</div>
+<div class="tool-row" data-tool="imgpalette" data-box="design">
+<a class="tool-open" href="/imgpalette/">
+<span class="tool-idx"><span data-pixel="imgpalette"></span></span>
+<span class="tool-info"><span class="tool-name">图片主色板提取</span>
+<span class="tool-desc">上传图片自动提取主色调色板，显示 HEX / RGB 与占比，可复制 CSS 或导出 JSON</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="imgpalette" aria-label="收藏 图片主色板提取">★</button>
+</div>
+<div class="tool-row" data-tool="chart" data-box="design">
+<a class="tool-open" href="/chart/">
+<span class="tool-idx"><span data-pixel="chart"></span></span>
+<span class="tool-info"><span class="tool-name">图表生成器</span>
+<span class="tool-desc">粘贴 CSV / 表格数据，生成柱状图、条形图、折线图、面积图、饼图、环形图、散点图、雷达图与漏斗图，可导出 SVG / PNG</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="chart" aria-label="收藏 图表生成器">★</button>
+</div>
+<div class="tool-row" data-tool="imgwatermark" data-box="design">
+<a class="tool-open" href="/imgwatermark/">
+<span class="tool-idx"><span data-pixel="imgwatermark"></span></span>
+<span class="tool-info"><span class="tool-name">图片加水印</span>
+<span class="tool-desc">给图片添加文字水印：字号、颜色、透明度、旋转、九宫格定位或平铺密度，支持导出 PNG / JPG</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="imgwatermark" aria-label="收藏 图片加水印">★</button>
+</div>
+<div class="tool-row" data-tool="imgcompare" data-box="design">
+<a class="tool-open" href="/imgcompare/">
+<span class="tool-idx"><span data-pixel="imgcompare"></span></span>
+<span class="tool-info"><span class="tool-name">图片对比</span>
+<span class="tool-desc">用滑块、并排或叠加方式对比两张图片，查看尺寸与体积，一键交换并导出对比图</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="imgcompare" aria-label="收藏 图片对比">★</button>
+</div>
+<div class="tool-row" data-tool="avatar" data-box="design">
+<a class="tool-open" href="/avatar/">
+<span class="tool-idx"><span data-pixel="avatar"></span></span>
+<span class="tool-info"><span class="tool-name">圆形头像制作</span>
+<span class="tool-desc">上传照片裁剪成圆形、圆角或方形头像，拖动缩放取景，可加描边与底色，导出 256 / 512 / 1024 PNG</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="avatar" aria-label="收藏 圆形头像制作">★</button>
+</div>
+<div class="tool-row" data-tool="imgcollage" data-box="design">
+<a class="tool-open" href="/imgcollage/">
+<span class="tool-idx"><span data-pixel="imgcollage"></span></span>
+<span class="tool-info"><span class="tool-name">图片拼贴</span>
+<span class="tool-desc">把多张图片拼成网格、横向等高或纵向等宽拼贴画，设置列数、间距、圆角与背景色，导出 PNG / JPG</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="imgcollage" aria-label="收藏 图片拼贴">★</button>
+</div>
+<div class="tool-row" data-tool="imgfilter" data-box="design">
+<a class="tool-open" href="/imgfilter/">
+<span class="tool-idx"><span data-pixel="imgfilter"></span></span>
+<span class="tool-info"><span class="tool-name">图片滤镜工作台</span>
+<span class="tool-desc">用 8 组预设与亮度、对比度、饱和度、色相、模糊、锐化滑杆给照片加滤镜，实时预览并导出 PNG / JPG</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="imgfilter" aria-label="收藏 图片滤镜工作台">★</button>
+</div>
+<div class="tool-row" data-tool="imgborder" data-box="design">
+<a class="tool-open" href="/imgborder/">
+<span class="tool-idx"><span data-pixel="imgborder"></span></span>
+<span class="tool-info"><span class="tool-name">图片加边框</span>
+<span class="tool-desc">给照片添加纯色边框、圆角边框、拍立得白边（可写说明文字）或双线相框，调整边宽与颜色，导出 PNG / JPG</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="imgborder" aria-label="收藏 图片加边框">★</button>
+</div>
+<div class="tool-row" data-tool="socialcover" data-box="design">
+<a class="tool-open" href="/socialcover/">
+<span class="tool-idx"><span data-pixel="socialcover"></span></span>
+<span class="tool-info"><span class="tool-name">社媒封面生成</span>
+<span class="tool-desc">按 OG、微信公众号、小红书、微博、Story、YouTube 等尺寸制作封面图，支持上传背景图、标题副标题、字体、配色与 PNG / JPEG 导出</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="socialcover" aria-label="收藏 社媒封面生成">★</button>
+</div></div>
+<button class="box-more-toggle" type="button" aria-expanded="false">
+<span class="box-more-plus">+</span>
+<span class="more-closed">展开其余 35 件</span>
+<span class="more-open" hidden>收起其余 35 件</span>
+<span class="box-more-meta">BOX_11</span></button>
+</article><article class="box-card box-ref" id="box-ref">
+<div class="box-head"><span class="box-icon"><span data-pixel="ref-box"></span></span>
+<div class="box-heading"><div class="box-code">BOX_12 / REF BOX</div>
+<h3>Ref Box <span class="box-zh">速查盒</span></h3></div>
+<span class="box-count">15</span></div>
+<p class="box-desc">ASCII、键码、Git、正则、DNS、HTML、CSS、国家代码。不用死记，需要时搜一下 <a class="box-desc-link" href="/box/ref/">盒子主页 →</a></p>
+<div class="tool-list tool-list-preview"><div class="tool-row" data-tool="ascii" data-box="ref">
+<a class="tool-open" href="/ascii/">
+<span class="tool-idx"><span data-pixel="ascii"></span></span>
+<span class="tool-info"><span class="tool-name">ASCII 码表</span>
+<span class="tool-desc">完整 0–127 ASCII 字符表，支持搜索、进制换算与点击复制</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="ascii" aria-label="收藏 ASCII 码表">★</button>
+</div>
+<div class="tool-row" data-tool="keycodes" data-box="ref">
+<a class="tool-open" href="/keycodes/">
+<span class="tool-idx"><span data-pixel="keycodes"></span></span>
+<span class="tool-info"><span class="tool-name">键盘键码速查</span>
+<span class="tool-desc">按下任意键查看 event.key / code / keyCode，并附常用键位表</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="keycodes" aria-label="收藏 键盘键码速查">★</button>
+</div>
+<div class="tool-row" data-tool="git" data-box="ref">
+<a class="tool-open" href="/git/">
+<span class="tool-idx"><span data-pixel="git"></span></span>
+<span class="tool-info"><span class="tool-name">Git 命令速查</span>
+<span class="tool-desc">按场景整理常用 Git 命令，支持搜索与单条复制</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="git" aria-label="收藏 Git 命令速查">★</button>
+</div>
+<div class="tool-row" data-tool="regexref" data-box="ref">
+<a class="tool-open" href="/regexref/">
+<span class="tool-idx"><span data-pixel="regexref"></span></span>
+<span class="tool-info"><span class="tool-name">正则表达式速查</span>
+<span class="tool-desc">常用正则元字符、量词与实战模式速查，语法可复制</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="regexref" aria-label="收藏 正则表达式速查">★</button>
+</div></div>
+<div class="tool-list tool-list-more" hidden><div class="tool-row" data-tool="dnsref" data-box="ref">
+<a class="tool-open" href="/dnsref/">
+<span class="tool-idx"><span data-pixel="dnsref"></span></span>
+<span class="tool-info"><span class="tool-name">DNS 记录类型</span>
+<span class="tool-desc">A、AAAA、CNAME、MX、TXT 等常见 DNS 记录类型说明</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="dnsref" aria-label="收藏 DNS 记录类型">★</button>
+</div>
+<div class="tool-row" data-tool="htmltags" data-box="ref">
+<a class="tool-open" href="/htmltags/">
+<span class="tool-idx"><span data-pixel="htmltags"></span></span>
+<span class="tool-info"><span class="tool-name">HTML 标签速查</span>
+<span class="tool-desc">按功能搜索常用 HTML 标签、语义说明与代码示例</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="htmltags" aria-label="收藏 HTML 标签速查">★</button>
+</div>
+<div class="tool-row" data-tool="cssprops" data-box="ref">
+<a class="tool-open" href="/cssprops/">
+<span class="tool-idx"><span data-pixel="cssprops"></span></span>
+<span class="tool-info"><span class="tool-name">CSS 属性速查</span>
+<span class="tool-desc">常用 CSS 属性、取值与示例速查</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="cssprops" aria-label="收藏 CSS 属性速查">★</button>
+</div>
+<div class="tool-row" data-tool="country" data-box="ref">
+<a class="tool-open" href="/country/">
+<span class="tool-idx"><span data-pixel="country"></span></span>
+<span class="tool-info"><span class="tool-name">国家地区代码速查</span>
+<span class="tool-desc">搜索国家 / 地区的 ISO2、ISO3、电话区号与货币代码</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="country" aria-label="收藏 国家地区代码速查">★</button>
+</div>
+<div class="tool-row" data-tool="httphead" data-box="ref">
+<a class="tool-open" href="/httphead/">
+<span class="tool-idx"><span data-pixel="httphead"></span></span>
+<span class="tool-info"><span class="tool-name">HTTP 头字段速查</span>
+<span class="tool-desc">常用 HTTP 请求头、响应头与安全头的含义、示例与分类速查</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="httphead" aria-label="收藏 HTTP 头字段速查">★</button>
+</div>
+<div class="tool-row" data-tool="csscolor" data-box="ref">
+<a class="tool-open" href="/csscolor/">
+<span class="tool-idx"><span data-pixel="csscolor"></span></span>
+<span class="tool-info"><span class="tool-name">CSS 命名颜色速查</span>
+<span class="tool-desc">完整 CSS 颜色名、十六进制与 RGB 值速查，带色块预览与点击复制</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="csscolor" aria-label="收藏 CSS 命名颜色速查">★</button>
+</div>
+<div class="tool-row" data-tool="tld" data-box="ref">
+<a class="tool-open" href="/tld/">
+<span class="tool-idx"><span data-pixel="tld"></span></span>
+<span class="tool-info"><span class="tool-name">常见顶级域名速查</span>
+<span class="tool-desc">常见通用、国家与新兴顶级域名（TLD）的含义与使用场景速查</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="tld" aria-label="收藏 常见顶级域名速查">★</button>
+</div>
+<div class="tool-row" data-tool="unixcmd" data-box="ref">
+<a class="tool-open" href="/unixcmd/">
+<span class="tool-idx"><span data-pixel="unixcmd"></span></span>
+<span class="tool-info"><span class="tool-name">Linux 命令速查</span>
+<span class="tool-desc">按文件、权限、网络、磁盘、进程等分类整理常用 Linux 命令</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="unixcmd" aria-label="收藏 Linux 命令速查">★</button>
+</div>
+<div class="tool-row" data-tool="periodic" data-box="ref">
+<a class="tool-open" href="/periodic/">
+<span class="tool-idx"><span data-pixel="periodic"></span></span>
+<span class="tool-info"><span class="tool-name">元素周期表</span>
+<span class="tool-desc">可交互的 118 种化学元素周期表，支持搜索与元素详情</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="periodic" aria-label="收藏 元素周期表">★</button>
+</div>
+<div class="tool-row" data-tool="zitie" data-box="ref">
+<a class="tool-open" href="/zitie/">
+<span class="tool-idx"><span data-pixel="zitie"></span></span>
+<span class="tool-info"><span class="tool-name">字帖生成</span>
+<span class="tool-desc">输入汉字生成田字格 / 米字格练字帖，可下载 PNG 或打印</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="zitie" aria-label="收藏 字帖生成">★</button>
+</div>
+<div class="tool-row" data-tool="cidrref" data-box="ref">
+<a class="tool-open" href="/cidrref/">
+<span class="tool-idx"><span data-pixel="cidrref"></span></span>
+<span class="tool-info"><span class="tool-name">CIDR 速查表</span>
+<span class="tool-desc">IPv4 /0–/32 与 IPv6 常用前缀的掩码、可用主机数、网段大小速查表</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="cidrref" aria-label="收藏 CIDR 速查表">★</button>
+</div></div>
+<button class="box-more-toggle" type="button" aria-expanded="false">
+<span class="box-more-plus">+</span>
+<span class="more-closed">展开其余 11 件</span>
+<span class="more-open" hidden>收起其余 11 件</span>
+<span class="box-more-meta">BOX_12</span></button>
+</article><article class="box-card box-fun" id="box-fun">
+<div class="box-head"><span class="box-icon"><span data-pixel="fun-box"></span></span>
+<div class="box-heading"><div class="box-code">BOX_13 / FUN BOX</div>
+<h3>Fun Box <span class="box-zh">趣味盒</span></h3></div>
+<span class="box-count">27</span></div>
+<p class="box-desc">答案之书、决定转盘、虚拟钢琴、赛博木鱼、像素画板、生命游戏，还有一堆无用但快乐的小玩具。摸鱼时打开，顺手也能玩出点灵感 <a class="box-desc-link" href="/box/fun/">盒子主页 →</a></p>
+<div class="tool-list tool-list-preview"><div class="tool-row" data-tool="answers" data-box="fun">
+<a class="tool-open" href="/answers/">
+<span class="tool-idx"><span data-pixel="answers"></span></span>
+<span class="tool-info"><span class="tool-name">答案之书</span>
+<span class="tool-desc">精装书本造型：默念问题翻开封面，在扉页写下此刻的问题，再翻一页得到带编号的中英双语短答</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="answers" aria-label="收藏 答案之书">★</button>
+</div>
+<div class="tool-row" data-tool="wheel" data-box="fun">
+<a class="tool-open" href="/wheel/">
+<span class="tool-idx"><span data-pixel="wheel"></span></span>
+<span class="tool-info"><span class="tool-name">决定转盘</span>
+<span class="tool-desc">把纠结的选项交给转盘：支持自定义候选、保存常用清单、减速动画与合成咔哒音效</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="wheel" aria-label="收藏 决定转盘">★</button>
+</div>
+<div class="tool-row" data-tool="dice" data-box="fun">
+<a class="tool-open" href="/dice/">
+<span class="tool-idx"><span data-pixel="dice"></span></span>
+<span class="tool-info"><span class="tool-name">骰子模拟器</span>
+<span class="tool-desc">3D 骰子支持 D4–D100 多面骰与多颗骰子，带合成掷骰音效，自动汇总点数与历史</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="dice" aria-label="收藏 骰子模拟器">★</button>
+</div>
+<div class="tool-row" data-tool="bobing" data-box="fun">
+<a class="tool-open" href="/bobing/">
+<span class="tool-idx"><span data-pixel="bobing"></span></span>
+<span class="tool-info"><span class="tool-name">博饼模拟器</span>
+<span class="tool-desc">闽南中秋博饼：六颗 3D 骰子落入瓷碗轮流开博，带合成掷骰音效与中奖提示音，63 份会饼自动计分，支持多人互动与一键博完</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="bobing" aria-label="收藏 博饼模拟器">★</button>
+</div></div>
+<div class="tool-list tool-list-more" hidden><div class="tool-row" data-tool="muyu" data-box="fun">
+<a class="tool-open" href="/muyu/">
+<span class="tool-idx"><span data-pixel="muyu"></span></span>
+<span class="tool-info"><span class="tool-name">赛博木鱼</span>
+<span class="tool-desc">敲一下功德 +1，带连击计数、漂浮像素动画与可静音合成木鱼声</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="muyu" aria-label="收藏 赛博木鱼">★</button>
+</div>
+<div class="tool-row" data-tool="almanac" data-box="fun">
+<a class="tool-open" href="/almanac/">
+<span class="tool-idx"><span data-pixel="almanac"></span></span>
+<span class="tool-info"><span class="tool-name">程序员黄历</span>
+<span class="tool-desc">按当天日期生成宜忌、幸运色、幸运端口与今日签文，同一天刷新结果一致</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="almanac" aria-label="收藏 程序员黄历">★</button>
+</div>
+<div class="tool-row" data-tool="pixelpad" data-box="fun">
+<a class="tool-open" href="/pixelpad/">
+<span class="tool-idx"><span data-pixel="pixelpad"></span></span>
+<span class="tool-info"><span class="tool-name">像素画板</span>
+<span class="tool-desc">在 8×8、16×16、32×32 点阵上画像素画，支持撤销、示例与导出 PNG / SVG</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="pixelpad" aria-label="收藏 像素画板">★</button>
+</div>
+<div class="tool-row" data-tool="life" data-box="fun">
+<a class="tool-open" href="/life/">
+<span class="tool-idx"><span data-pixel="life"></span></span>
+<span class="tool-info"><span class="tool-name">生命游戏</span>
+<span class="tool-desc">康威细胞自动机：选一个经典图案，看像素方块自己繁衍、迁徙与湮灭</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="life" aria-label="收藏 生命游戏">★</button>
+</div>
+<div class="tool-row" data-tool="reaction" data-box="fun">
+<a class="tool-open" href="/reaction/">
+<span class="tool-idx"><span data-pixel="reaction"></span></span>
+<span class="tool-info"><span class="tool-name">反应速度测试</span>
+<span class="tool-desc">等屏幕从红变绿的一瞬间点击，测出毫秒级反应速度与最佳记录</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="reaction" aria-label="收藏 反应速度测试">★</button>
+</div>
+<div class="tool-row" data-tool="typing" data-box="fun">
+<a class="tool-open" href="/typing/">
+<span class="tool-idx"><span data-pixel="typing"></span></span>
+<span class="tool-info"><span class="tool-name">打字速度测试</span>
+<span class="tool-desc">随机英文单词、代码片段或中文句子，实时计算 WPM、准确率与键盘手感</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="typing" aria-label="收藏 打字速度测试">★</button>
+</div>
+<div class="tool-row" data-tool="lifebar" data-box="fun">
+<a class="tool-open" href="/lifebar/">
+<span class="tool-idx"><span data-pixel="lifebar"></span></span>
+<span class="tool-info"><span class="tool-name">人生进度条</span>
+<span class="tool-desc">输入出生年月，用像素方格画出一生进度、今年已过与距离退休的时间</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="lifebar" aria-label="收藏 人生进度条">★</button>
+</div>
+<div class="tool-row" data-tool="telegraph" data-box="fun">
+<a class="tool-open" href="/telegraph/">
+<span class="tool-idx"><span data-pixel="telegraph"></span></span>
+<span class="tool-info"><span class="tool-name">摩尔斯发报机</span>
+<span class="tool-desc">把文字转成摩尔斯电码，用蜂鸣器与闪光灯模拟嘀-哒发报，也能手动按电键</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="telegraph" aria-label="收藏 摩尔斯发报机">★</button>
+</div>
+<div class="tool-row" data-tool="nonsense" data-box="fun">
+<a class="tool-open" href="/nonsense/">
+<span class="tool-idx"><span data-pixel="nonsense"></span></span>
+<span class="tool-info"><span class="tool-name">废话生成器</span>
+<span class="tool-desc">用互联网黑话、职场周报、学术装腔与废话文学模板，一键生成像模像样的段落</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="nonsense" aria-label="收藏 废话生成器">★</button>
+</div>
+<div class="tool-row" data-tool="clickbait" data-box="fun">
+<a class="tool-open" href="/clickbait/">
+<span class="tool-idx"><span data-pixel="clickbait"></span></span>
+<span class="tool-info"><span class="tool-name">标题党改写器</span>
+<span class="tool-desc">输入主题，自动改写出震惊体、公众号、小红书、学术装腔与朋友圈标题</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="clickbait" aria-label="收藏 标题党改写器">★</button>
+</div>
+<div class="tool-row" data-tool="blindbox" data-box="fun">
+<a class="tool-open" href="/blindbox/">
+<span class="tool-idx"><span data-pixel="blindbox"></span></span>
+<span class="tool-info"><span class="tool-name">随机盲盒</span>
+<span class="tool-desc">打开一只像素盲盒，从 120 个本地任务里抽到今日份的小挑战、脑洞、放松许可或社交任务，开盒带合成音效</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="blindbox" aria-label="收藏 随机盲盒">★</button>
+</div>
+<div class="tool-row" data-tool="rps" data-box="fun">
+<a class="tool-open" href="/rps/">
+<span class="tool-idx"><span data-pixel="rps"></span></span>
+<span class="tool-info"><span class="tool-name">像素猜拳</span>
+<span class="tool-desc">重绘的拟真手势猜拳：石头、剪刀、布，支持人机对战和双人本地轮流出拳，记录连胜、胜率与历史对局</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="rps" aria-label="收藏 像素猜拳">★</button>
+</div>
+<div class="tool-row" data-tool="memory" data-box="fun">
+<a class="tool-open" href="/memory/">
+<span class="tool-idx"><span data-pixel="memory"></span></span>
+<span class="tool-info"><span class="tool-name">像素翻牌配对</span>
+<span class="tool-desc">翻开 4×4（8 对）或 6×6（18 对）像素卡牌，记住位置，用最少步数配对全部图案</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="memory" aria-label="收藏 像素翻牌配对">★</button>
+</div>
+<div class="tool-row" data-tool="snake" data-box="fun">
+<a class="tool-open" href="/snake/">
+<span class="tool-idx"><span data-pixel="snake"></span></span>
+<span class="tool-info"><span class="tool-name">像素贪吃蛇</span>
+<span class="tool-desc">方向键、WASD 或屏幕方向键操控像素蛇，吃到果实变长，别撞墙</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="snake" aria-label="收藏 像素贪吃蛇">★</button>
+</div>
+<div class="tool-row" data-tool="game2048" data-box="fun">
+<a class="tool-open" href="/game2048/">
+<span class="tool-idx"><span data-pixel="game2048"></span></span>
+<span class="tool-info"><span class="tool-name">2048 像素版</span>
+<span class="tool-desc">滑动合并相同数字，从 2 一路合成 2048，支持键盘、屏幕方向键与滑动</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="game2048" aria-label="收藏 2048 像素版">★</button>
+</div>
+<div class="tool-row" data-tool="kaomoji" data-box="fun">
+<a class="tool-open" href="/kaomoji/">
+<span class="tool-idx"><span data-pixel="kaomoji"></span></span>
+<span class="tool-info"><span class="tool-name">颜文字表情库</span>
+<span class="tool-desc">按情绪分类的 80 条颜文字，支持搜索、分类筛选、一键复制与随机抽取</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="kaomoji" aria-label="收藏 颜文字表情库">★</button>
+</div>
+<div class="tool-row" data-tool="praise" data-box="fun">
+<a class="tool-open" href="/praise/">
+<span class="tool-idx"><span data-pixel="praise"></span></span>
+<span class="tool-info"><span class="tool-name">夸夸生成器</span>
+<span class="tool-desc">输入名字和想夸的点，生成不重样的真诚轻夸或彩虹屁</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="praise" aria-label="收藏 夸夸生成器">★</button>
+</div>
+<div class="tool-row" data-tool="whack" data-box="fun">
+<a class="tool-open" href="/whack/">
+<span class="tool-idx"><span data-pixel="whack"></span></span>
+<span class="tool-info"><span class="tool-name">像素打地鼠</span>
+<span class="tool-desc">限时打地鼠：看准冒出头的像素地鼠，点中得分并累积连击</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="whack" aria-label="收藏 像素打地鼠">★</button>
+</div>
+<div class="tool-row" data-tool="led" data-box="fun">
+<a class="tool-open" href="/led/">
+<span class="tool-idx"><span data-pixel="led"></span></span>
+<span class="tool-info"><span class="tool-name">手持弹幕 LED</span>
+<span class="tool-desc">输入文字生成全屏滚动 LED 弹幕，支持颜色、速度与字号</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="led" aria-label="收藏 手持弹幕 LED">★</button>
+</div>
+<div class="tool-row" data-tool="emoji" data-box="fun">
+<a class="tool-open" href="/emoji/">
+<span class="tool-idx"><span data-pixel="emoji"></span></span>
+<span class="tool-info"><span class="tool-name">Emoji 表情选择器</span>
+<span class="tool-desc">按分类与中文关键词搜索 Emoji，点击复制并拼成组合，记录最近使用</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="emoji" aria-label="收藏 Emoji 表情选择器">★</button>
+</div>
+<div class="tool-row" data-tool="piano" data-box="fun">
+<a class="tool-open" href="/piano/">
+<span class="tool-idx"><span data-pixel="piano"></span></span>
+<span class="tool-info"><span class="tool-name">虚拟钢琴</span>
+<span class="tool-desc">两八度可弹奏的 Web Audio 合成钢琴：支持电脑键盘与触屏、4 种音色、延音、八度切换和三首示范曲</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="piano" aria-label="收藏 虚拟钢琴">★</button>
+</div>
+<div class="tool-row" data-tool="tierlist" data-box="fun">
+<a class="tool-open" href="/tierlist/">
+<span class="tool-idx"><span data-pixel="tierlist"></span></span>
+<span class="tool-info"><span class="tool-name">分级榜制作</span>
+<span class="tool-desc">用 S / A / B / C / D 分级行给文字或图片条目排名，支持自定义分级、拖拽或点选移动、导出 PNG 榜单与工程 JSON</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="tierlist" aria-label="收藏 分级榜制作">★</button>
+</div>
+<div class="tool-row" data-tool="colorcard" data-box="fun">
+<a class="tool-open" href="/colorcard/">
+<span class="tool-idx"><span data-pixel="colorcard"></span></span>
+<span class="tool-info"><span class="tool-name">像素色卡与找不同</span>
+<span class="tool-desc">生成复古像素风五色色卡并导出 PNG，或玩 5×5 色块找不同小游戏刷新最高分</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="colorcard" aria-label="收藏 像素色卡与找不同">★</button>
+</div></div>
+<button class="box-more-toggle" type="button" aria-expanded="false">
+<span class="box-more-plus">+</span>
+<span class="more-closed">展开其余 23 件</span>
+<span class="more-open" hidden>收起其余 23 件</span>
+<span class="box-more-meta">BOX_13</span></button>
+</article><article class="box-card box-media" id="box-media">
+<div class="box-head"><span class="box-icon"><span data-pixel="media-box"></span></span>
+<div class="box-heading"><div class="box-code">BOX_14 / MEDIA BOX</div>
+<h3>Media Box <span class="box-zh">影音盒</span></h3></div>
+<span class="box-count">8</span></div>
+<p class="box-desc">音频剪辑合并、格式互转、字幕转换、视频静音 / 旋转 / 变速，以及截帧与 GIF。影音处理都放在本机完成，文件不上传 <a class="box-desc-link" href="/box/media/">盒子主页 →</a></p>
+<div class="tool-list tool-list-preview"><div class="tool-row" data-tool="aud2wav" data-box="media">
+<a class="tool-open" href="/aud2wav/">
+<span class="tool-idx"><span data-pixel="aud2wav"></span></span>
+<span class="tool-info"><span class="tool-name">音频转 WAV</span>
+<span class="tool-desc">把 MP3 / M4A / OGG 等音频解码并重新导出为 16-bit PCM WAV，支持裁剪区间、采样率与单声道</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="aud2wav" aria-label="收藏 音频转 WAV">★</button>
+</div>
+<div class="tool-row" data-tool="mediainfo" data-box="media">
+<a class="tool-open" href="/mediainfo/">
+<span class="tool-idx"><span data-pixel="mediainfo"></span></span>
+<span class="tool-info"><span class="tool-name">音视频信息查看</span>
+<span class="tool-desc">读取音视频文件的时长、分辨率、宽高比、帧率与码率，音频可绘制波形图并查看解码采样率与声道数，可导出 JSON</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="mediainfo" aria-label="收藏 音视频信息查看">★</button>
+</div>
+<div class="tool-row" data-tool="vidframe" data-box="media">
+<a class="tool-open" href="/vidframe/">
+<span class="tool-idx"><span data-pixel="vidframe"></span></span>
+<span class="tool-info"><span class="tool-name">视频截帧</span>
+<span class="tool-desc">在时间轴上挑选画面，把视频指定时刻的帧导出为 PNG 或 JPEG 图片</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="vidframe" aria-label="收藏 视频截帧">★</button>
+</div>
+<div class="tool-row" data-tool="vid2gif" data-box="media">
+<a class="tool-open" href="/vid2gif/">
+<span class="tool-idx"><span data-pixel="vid2gif"></span></span>
+<span class="tool-info"><span class="tool-name">视频转 GIF</span>
+<span class="tool-desc">截取视频的一小段（最多 10 秒），设置帧率、宽度与循环，在本地编码为 GIF 动图</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="vid2gif" aria-label="收藏 视频转 GIF">★</button>
+</div></div>
+<div class="tool-list tool-list-more" hidden><div class="tool-row" data-tool="audioedit" data-box="media">
+<a class="tool-open" href="/audioedit/">
+<span class="tool-idx"><span data-pixel="audioedit"></span></span>
+<span class="tool-info"><span class="tool-name">音频剪辑与合并</span>
+<span class="tool-desc">裁剪音频片段、合并多段音频、调整音量与整体淡入淡出，可导出 WAV 或 MP3</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="audioedit" aria-label="收藏 音频剪辑与合并">★</button>
+</div>
+<div class="tool-row" data-tool="audioconv" data-box="media">
+<a class="tool-open" href="/audioconv/">
+<span class="tool-idx"><span data-pixel="audioconv"></span></span>
+<span class="tool-info"><span class="tool-name">音频格式转换</span>
+<span class="tool-desc">在 WAV / MP3 / OGG / AAC 等常见音频格式之间互转，可调码率与采样率，浏览器本地编码</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="audioconv" aria-label="收藏 音频格式转换">★</button>
+</div>
+<div class="tool-row" data-tool="subconv" data-box="media">
+<a class="tool-open" href="/subconv/">
+<span class="tool-idx"><span data-pixel="subconv"></span></span>
+<span class="tool-info"><span class="tool-name">字幕格式转换</span>
+<span class="tool-desc">SRT / WebVTT / ASS / SSA 字幕互相转换，保留时间轴与样式，可预览与下载</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="subconv" aria-label="收藏 字幕格式转换">★</button>
+</div>
+<div class="tool-row" data-tool="vidtransform" data-box="media">
+<a class="tool-open" href="/vidtransform/">
+<span class="tool-idx"><span data-pixel="vidtransform"></span></span>
+<span class="tool-info"><span class="tool-name">视频静音旋转变速</span>
+<span class="tool-desc">快速给视频静音、旋转画面或调整播放速度，浏览器本地重录并导出 WebM</span></span>
+<span class="tool-arrow">→</span></a>
+<button class="tool-star" data-star="vidtransform" aria-label="收藏 视频静音旋转变速">★</button>
+</div></div>
+<button class="box-more-toggle" type="button" aria-expanded="false">
+<span class="box-more-plus">+</span>
+<span class="more-closed">展开其余 4 件</span>
+<span class="more-open" hidden>收起其余 4 件</span>
+<span class="box-more-meta">BOX_14</span></button>
+</article></div>
+</div></section>
+
+<section class="section" id="why"><div class="container">
+<div class="section-kicker"><span class="kicker-num">02</span><span class="kicker-en">WHY THIS BOX</span></div>
+<h2 class="section-title">Small box.<br><span class="title-muted">Sharp tools.</span></h2>
+<p class="section-lead">原则很简单：只装高频、顺手、够用的小工具——打开、用完、关上，不打扰。</p>
+<div class="why-grid">
+<div class="why-card"><div class="why-top"><span class="why-num">01</span><span class="why-glyph">▣</span></div>
+<h3>打开就能用</h3><p>免登录、免安装、免教程。搜索或点开一只盒子，输入内容，结果立刻出现。</p>
+<span class="why-tag">ZERO FRICTION</span></div>
+<div class="why-card dark"><div class="why-top"><span class="why-num">02</span><span class="why-glyph">⬢</span></div>
+<h3>本地优先</h3><p>文本、转换、计算、安全、设计等绝大多数工具都在浏览器里完成；内容不上传服务器。需要联网的查询，也会明确告诉你数据去了哪里。</p>
+<span class="why-tag">BROWSER FIRST</span></div>
+<div class="why-card"><div class="why-top"><span class="why-num">03</span><span class="why-glyph">◐</span></div>
+<h3>克制，所以好用</h3><p>没有弹窗、没有花哨动效。像素只是点缀，工具本身永远排在第一位。</p>
+<span class="why-tag">LESS, BUT BETTER</span></div>
+</div></div></section>
+
+<section class="section" id="faq"><div class="container-narrow">
+<div class="section-kicker"><span class="kicker-num">03</span><span class="kicker-en">QUESTIONS &amp; ANSWERS</span></div>
+<h2 class="section-title">A few things,<br><span class="title-muted">answered.</span></h2>
+<p class="section-lead">关于这只盒子，你可能想先知道的几件小事。</p>
+<div class="faq-list"><details class="faq-item"><summary>BOX.WZ.ORG 是什么？</summary><div class="faq-a">一只装着 <strong>332 件小工具</strong>的在线百宝箱，分成 Net Box、AI Box、Dev Box、Daily Box 等 <strong>14 只小盒子</strong>。所有工具免登录、即开即用，覆盖网络诊断、开发调试、PDF 文档、文本处理、格式转换、计算、设计、安全、影音处理与趣味解压。</div></details>
+<details class="faq-item"><summary>使用需要注册或付费吗？</summary><div class="faq-a">不需要。没有注册墙、没有次数限制；<strong>星标收藏与最近使用只保存在你自己的浏览器里</strong>（localStorage），清除站点数据即可清空。</div></details>
+<details class="faq-item"><summary>我输入的内容会被上传到服务器吗？</summary><div class="faq-a">绝大多数工具在浏览器里<strong>本地完成</strong>，文本、密码、密钥与文件不会上传。只有 IP 查询、DNS 检测、网络测速等在线查询会由浏览器直接请求公开接口。</div></details>
+<details class="faq-item"><summary>手机上可以使用吗？</summary><div class="faq-a">可以。全站响应式布局，390px 宽的手机屏幕也能正常使用；表格、代码与长文本类工具建议横屏或使用桌面端。</div></details>
+<details class="faq-item"><summary>怎么最快找到想要的工具？</summary><div class="faq-a">在搜索框输入工具名、<strong>拼音全拼、首字母或别名</strong>即可，例如 <code>erweima</code>、<code>qr</code>、<code>jiami</code>、<code>时间戳</code>；也可以按 <code>/</code>、<code>Ctrl K</code> 打开全局命令面板。</div></details>
+<details class="faq-item"><summary>为什么叫 BOX.WZ.ORG？</summary><div class="faq-a">WZ 可以理解为 Web Zone、Wizard 或「玩转」，box 是工具盒。合起来就是把常用小工具分门别类装进盒子，打开一只、用完即走。</div></details></div>
+<div class="cta">
+<h2>Need a quick fix?<br>Open the box.</h2>
+<p>把这只盒子放进书签栏。下次遇到小麻烦，不用再翻十个网站。</p>
+<div class="row"><a class="btn btn-primary" href="#boxes">挑一只盒子 →</a>
+<a class="btn btn-ghost" href="/tools/">浏览全部 332 件工具</a></div>
+</div>
+</div></section>
+
+</main>
+<footer class="site-footer"><div class="container">
+<div class="footer-grid">
+<div class="footer-brand">
+<a class="brand" href="/"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></span>
+<span class="brand-text"><span class="brand-name"><span class="brand-box">BOX</span>.WZ.ORG</span>
+<span class="brand-sub">WZ TOOLBOX</span></span></a>
+<p>一只装着小工具的盒子。轻量、克制、打开即用。</p>
+<p>绝大多数工具在浏览器本地处理；联网查询由浏览器直连公开接口。</p>
+</div>
+<div class="footer-col"><h4>EXPLORE</h4>
+<a href="/#boxes">按盒子浏览</a><a href="/tools/">全部工具索引（332）</a>
+<a href="/#why">为什么是盒子</a><a href="/about/">关于我们</a>
+<a href="/contact/">联系我们 / 反馈</a><a href="/support/">赞赏 · Buy Me a Coffee</a></div>
+<div class="footer-col"><h4>THE BOXES</h4><a href="/box/net/">Net Box · 网络盒</a>
+<a href="/box/ai/">AI Box · 智能盒</a>
+<a href="/box/dev/">Dev Box · 开发盒</a>
+<a href="/box/doc/">Doc Box · 文档盒</a>
+<a href="/box/daily/">Daily Box · 日常盒</a>
+<a href="/box/text/">Text Box · 文本盒</a>
+<a href="/box/convert/">Convert Box · 转换盒</a>
+<a href="/box/calc/">Calc Box · 计算盒</a>
+<a href="/box/web/">Web Box · 站长盒</a>
+<a href="/box/safe/">Safe Box · 安全盒</a>
+<a href="/box/design/">Design Box · 设计盒</a>
+<a href="/box/ref/">Ref Box · 速查盒</a>
+<a href="/box/fun/">Fun Box · 趣味盒</a>
+<a href="/box/media/">Media Box · 影音盒</a></div>
+<div class="footer-col"><h4>THE BOX</h4>
+<div class="footer-meta">v1.3.0 / 2026<br>332 件工具 · 14 只盒子<br>免登录 · 本地优先</div>
+<a href="/backup/">本地数据备份 / 迁移</a>
+<a href="mailto:hello@box.wz.org">联系 · hello@box.wz.org</a></div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 BOX.WZ.ORG · WZ 百宝箱（复刻学习版）</span>
+<span class="links"><a href="/about/">关于我们</a><a href="/privacy/">隐私政策</a>
+<a href="/terms/">服务条款</a><a href="/contact/">联系我们</a><a href="/support/">赞赏</a></span>
+<span class="footer-slogan">OPEN. PICK. DONE.</span>
+<a class="btn btn-ghost btn-sm" href="#top">回到顶部 ↑</a>
+</div></div></footer>
+<div class="cmdk" id="cmdk" hidden>
+<div class="cmdk-backdrop" data-cmdk-close></div>
+<div class="cmdk-dialog" role="dialog" aria-modal="true" aria-label="搜索工具">
+<div class="cmdk-search"><span aria-hidden="true">⌕</span>
+<input id="cmdkInput" type="text" placeholder="搜索工具…支持拼音 / 首字母 / 别名" autocomplete="off">
+<kbd>ESC</kbd></div>
+<div class="cmdk-list" id="cmdkList"></div>
+<div class="cmdk-foot"><span>↑↓ 选择 · Enter 打开 · Esc 关闭</span><span id="cmdkCount"></span></div>
+</div></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="/assets/js/catalog.js?v=1.3.0" defer></script>
+<script src="/assets/js/toolkit.js?v=1.3.0" defer></script>
+
+<script src="/assets/js/app.js?v=1.3.0" defer></script>
+</body>
+</html>

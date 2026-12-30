@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://box.wz.org/sitemap.xml
