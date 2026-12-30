@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>身份证号码校验 · Safe Box 在线工具 — cfi.ccwu.cc</title>
+  <meta name="description" content="身份证号码校验：校验 18 位中国大陆居民身份证号码：地区代码、出生日期、性别与校验位，支持旧版 15 位升 18 位。纯本地校验 · 输入不保存、不上传，仅作格式校验。属于 cfi.ccwu.cc Safe Box · 安全盒，浏览器本地处理，免登录即开即用。">
+  <meta name="keywords" content="免费在线身份证号码校验,身份证号码校验,China ID Validator,身份证 身份证号 校验 验证 18位 15位 大陆 居民 身份证校验 性别 出生日期 idcard,cfi.ccwu.cc,WZ 百宝箱,在线工具">
+  <meta name="author" content="cfi.ccwu.cc">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#F4F5F3">
+  <meta name="color-scheme" content="light dark">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="canonical" href="https://cfi.ccwu.cc/idcard">
+  <link rel="prev" href="https://cfi.ccwu.cc/bip39">
+  <link rel="next" href="https://cfi.ccwu.cc/sri">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="cfi.ccwu.cc">
+  <meta property="og:title" content="身份证号码校验 · Safe Box 在线工具 — cfi.ccwu.cc">
+  <meta property="og:description" content="身份证号码校验：校验 18 位中国大陆居民身份证号码：地区代码、出生日期、性别与校验位，支持旧版 15 位升 18 位。纯本地校验 · 输入不保存、不上传，仅作格式校验。属于 cfi.ccwu.cc Safe Box · 安全盒，浏览器本地处理，免登录即开即用。">
+  <meta property="og:url" content="https://cfi.ccwu.cc/idcard">
+  <meta property="og:image" content="https://cfi.ccwu.cc/og.png">
+  <meta property="og:image:secure_url" content="https://cfi.ccwu.cc/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="cfi.ccwu.cc — WZ 百宝箱，332 件小工具装进 14 只盒子">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="身份证号码校验 · Safe Box 在线工具 — cfi.ccwu.cc">
+  <meta name="twitter:description" content="身份证号码校验：校验 18 位中国大陆居民身份证号码：地区代码、出生日期、性别与校验位，支持旧版 15 位升 18 位。纯本地校验 · 输入不保存、不上传，仅作格式校验。属于 cfi.ccwu.cc Safe Box · 安全盒，浏览器本地处理，免登录即开即用。">
+  <meta name="twitter:image" content="https://cfi.ccwu.cc/og.png">
+  <meta name="twitter:image:alt" content="cfi.ccwu.cc — WZ 百宝箱，332 件小工具装进 14 只盒子">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/silkscreen-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/silkscreen-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/assets/js/theme-init.js?v=4.0.5"></script>
+  <link rel="stylesheet" href="/assets/css/styles.css?v=4.0.5">
+
+  <link rel="stylesheet" href="/assets/css/theme-dark.css?v=4.0.5">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://cfi.ccwu.cc/#website",
+      "url": "https://cfi.ccwu.cc/",
+      "name": "cfi.ccwu.cc — WZ 百宝箱",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@id": "https://cfi.ccwu.cc/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://cfi.ccwu.cc/#organization",
+      "name": "cfi.ccwu.cc",
+      "url": "https://cfi.ccwu.cc/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cfi.ccwu.cc/apple-touch-icon.png",
+        "width": 180,
+        "height": 180
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://cfi.ccwu.cc/idcard#webpage",
+      "url": "https://cfi.ccwu.cc/idcard",
+      "name": "身份证号码校验 · Safe Box 在线工具 — cfi.ccwu.cc",
+      "description": "身份证号码校验：校验 18 位中国大陆居民身份证号码：地区代码、出生日期、性别与校验位，支持旧版 15 位升 18 位。纯本地校验 · 输入不保存、不上传，仅作格式校验。属于 cfi.ccwu.cc Safe Box · 安全盒，浏览器本地处理，免登录即开即用。",
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-26",
+      "isPartOf": {
+        "@id": "https://cfi.ccwu.cc/#website"
+      },
+      "about": {
+        "@id": "https://cfi.ccwu.cc/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://cfi.ccwu.cc/idcard#app"
+      },
+      "breadcrumb": {
+        "@id": "https://cfi.ccwu.cc/idcard#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://cfi.ccwu.cc/og.png",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://cfi.ccwu.cc/idcard#app",
+      "name": "身份证号码校验 — cfi.ccwu.cc",
+      "url": "https://cfi.ccwu.cc/idcard",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "softwareVersion": "4.0.5",
+      "dateModified": "2026-12-26",
+      "isAccessibleForFree": true,
+      "inLanguage": "zh-CN",
+      "description": "校验 18 位中国大陆居民身份证号码：地区代码、出生日期、性别与校验位，支持旧版 15 位升 18 位。纯本地校验 · 输入不保存、不上传，仅作格式校验。免登录、即开即用。",
+      "image": "https://cfi.ccwu.cc/og.png",
+      "isPartOf": {
+        "@id": "https://cfi.ccwu.cc/#website"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://cfi.ccwu.cc/idcard#webpage"
+      },
+      "author": {
+        "@id": "https://cfi.ccwu.cc/#organization"
+      },
+      "publisher": {
+        "@id": "https://cfi.ccwu.cc/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CNY"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://cfi.ccwu.cc/idcard#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://cfi.ccwu.cc/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Safe Box · 安全盒",
+          "item": "https://cfi.ccwu.cc/box/safe"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "身份证号码校验",
+          "item": "https://cfi.ccwu.cc/idcard"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://cfi.ccwu.cc/idcard#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "使用「身份证号码校验」需要登录、注册或付费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。cfi.ccwu.cc 全站免登录、无注册墙、无使用次数限制，身份证号码校验打开即用；它属于 Safe Box（安全盒），是站内 332 件小工具中的一件。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我输入的数据会被上传或保存吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会离开浏览器。纯本地校验 · 输入不保存、不上传，仅作格式校验。所有计算都在你的设备上完成，cfi.ccwu.cc 不会收到你输入的内容。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "「身份证号码校验」需要联网才能使用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。身份证号码校验属于本地优先工具，页面加载完成后即可在浏览器中离线完成处理，输入内容不会上传。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以在手机上使用「身份证号码校验」吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。页面采用响应式布局，在手机、平板与桌面浏览器中都能正常使用；涉及大段文本或表格的工具，建议横屏或使用桌面端获得更宽的视野。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Safe Box 里还有哪些相关工具？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "同一只盒子里还有 密码生成器、密码强度检测、UUID 生成器、随机数与随机串 等，共 26 件工具。可以打开 Safe Box · 安全盒盒子主页 查看全部工具，或前往 全部工具索引 浏览站内全部 332 件工具。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#toolRoot">跳到身份证号码校验</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="cfi.ccwu.cc 首页">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true">
+                      <rect class="px-acid" x="8" y="0" width="1" height="1"/>
+                      <rect class="px-paper" x="4" y="2" width="8" height="1"/>
+                      <rect class="px-paper" x="3" y="3" width="1" height="1"/>
+                      <rect class="px-acid" x="4" y="3" width="8" height="1"/>
+                      <rect class="px-paper" x="12" y="3" width="1" height="1"/>
+                      <rect class="px-acid" x="2" y="4" width="1" height="1"/>
+                      <rect class="px-acid" x="13" y="4" width="1" height="1"/>
+                      <rect class="px-acid" x="5" y="5" width="1" height="1"/>
+                      <rect class="px-acid" x="10" y="5" width="1" height="1"/>
+                      <rect class="px-paper" x="2" y="6" width="12" height="1"/>
+                      <rect class="px-acid" x="3" y="7" width="10" height="1"/>
+                      <rect class="px-acid" x="3" y="8" width="1" height="1"/>
+                      <rect class="px-paper" x="4" y="8" width="3" height="1"/>
+                      <rect class="px-acid" x="7" y="8" width="2" height="1"/>
+                      <rect class="px-paper" x="9" y="8" width="3" height="1"/>
+                      <rect class="px-acid" x="12" y="8" width="1" height="1"/>
+                      <rect class="px-acid" x="3" y="9" width="1" height="1"/>
+                      <rect class="px-paper" x="4" y="9" width="3" height="1"/>
+                      <rect class="px-acid" x="7" y="9" width="2" height="1"/>
+                      <rect class="px-paper" x="9" y="9" width="3" height="1"/>
+                      <rect class="px-acid" x="12" y="9" width="1" height="1"/>
+                      <rect class="px-acid" x="3" y="10" width="1" height="1"/>
+                      <rect class="px-paper" x="4" y="10" width="3" height="1"/>
+                      <rect class="px-acid" x="7" y="10" width="2" height="1"/>
+                      <rect class="px-paper" x="9" y="10" width="3" height="1"/>
+                      <rect class="px-acid" x="12" y="10" width="1" height="1"/>
+                      <rect class="px-acid" x="3" y="11" width="1" height="1"/>
+                      <rect class="px-paper" x="4" y="11" width="3" height="1"/>
+                      <rect class="px-acid" x="7" y="11" width="2" height="1"/>
+                      <rect class="px-paper" x="9" y="11" width="3" height="1"/>
+                      <rect class="px-acid" x="12" y="11" width="1" height="1"/>
+                      <rect class="px-acid" x="3" y="12" width="1" height="1"/>
+                      <rect class="px-paper" x="4" y="12" width="3" height="1"/>
+                      <rect class="px-acid" x="7" y="12" width="2" height="1"/>
+                      <rect class="px-paper" x="9" y="12" width="3" height="1"/>
+                      <rect class="px-acid" x="12" y="12" width="1" height="1"/>
+                      <rect class="px-acid" x="3" y="13" width="10" height="1"/>
+                      <rect class="px-acid" x="4" y="14" width="2" height="1"/>
+                      <rect class="px-acid" x="10" y="14" width="2" height="1"/>
+                    </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name"><span class="brand-box">cfi</span><span class="brand-domain">.ccwu.cc</span></span>
+          <span class="brand-sub"><span class="brand-sub-px" aria-hidden="true"></span>WZ TOOLBOX</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a href="/#boxes">工具盒子</a>
+        <a href="/tools">全部工具</a>
+        <a href="/#why">为什么是盒子</a>
+        <a href="/about">关于盒子</a>
+        <a href="/contact">联系我们</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="header-status"><span class="status-dot" aria-hidden="true"></span>332 TOOLS ONLINE</span>
+        <a class="btn btn-primary btn-sm header-cta" href="/#boxes">
+          打开百宝箱
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v11M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="tool-page" id="toolPage" data-tool="idcard" data-box="safe">
+    <!-- ===== Tool hero ===== -->
+    <section class="tool-hero" aria-labelledby="toolTitle">
+      <div class="container">
+        <nav class="crumbs" aria-label="面包屑">
+          <a href="/">首页</a>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+          <a href="/box/safe">Safe Box · 安全盒</a>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+          <span aria-current="page">身份证号码校验</span>
+        </nav>
+
+        <div class="tool-hero-grid">
+          <div class="tool-hero-main">
+            <div class="tool-kicker"><span class="kicker-num">241</span><span>BOX_10 / SAFE BOX / CHINA ID VALIDATOR</span></div>
+            <div class="tool-title-row">
+              <span class="tool-hero-icon" aria-hidden="true"><svg class="pixel-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect x="4" y="1" width="8" height="1" fill="#111111"/><rect x="4" y="2" width="1" height="1" fill="#111111"/><rect x="11" y="2" width="1" height="1" fill="#111111"/><rect x="4" y="3" width="1" height="1" fill="#111111"/><rect x="11" y="3" width="1" height="1" fill="#111111"/><rect x="4" y="4" width="1" height="1" fill="#111111"/><rect x="11" y="4" width="1" height="1" fill="#111111"/><rect x="2" y="5" width="12" height="1" fill="#111111"/><rect x="2" y="6" width="1" height="1" fill="#111111"/><rect x="13" y="6" width="1" height="1" fill="#111111"/><rect x="2" y="7" width="1" height="1" fill="#111111"/><rect x="7" y="7" width="2" height="1" fill="#D4FF33"/><rect x="13" y="7" width="1" height="1" fill="#111111"/><rect x="2" y="8" width="1" height="1" fill="#111111"/><rect x="7" y="8" width="2" height="1" fill="#D4FF33"/><rect x="13" y="8" width="1" height="1" fill="#111111"/><rect x="2" y="9" width="1" height="1" fill="#111111"/><rect x="7" y="9" width="2" height="1" fill="#D4FF33"/><rect x="13" y="9" width="1" height="1" fill="#111111"/><rect x="2" y="10" width="1" height="1" fill="#111111"/><rect x="7" y="10" width="2" height="1" fill="#D4FF33"/><rect x="13" y="10" width="1" height="1" fill="#111111"/><rect x="2" y="11" width="1" height="1" fill="#111111"/><rect x="13" y="11" width="1" height="1" fill="#111111"/><rect x="2" y="12" width="1" height="1" fill="#111111"/><rect x="13" y="12" width="1" height="1" fill="#111111"/><rect x="2" y="13" width="12" height="1" fill="#111111"/></svg></span>
+              <h1 class="tool-h1" id="toolTitle">身份证号码校验</h1>
+            </div>
+            <p class="tool-lead">校验 18 位中国大陆居民身份证号码：地区代码、出生日期、性别与校验位，支持旧版 15 位升 18 位。</p>
+            <div class="tool-meta">
+              <span class="tool-url" title="页面地址">cfi.ccwu.cc/idcard</span>
+              <span class="meta-pill meta-pill-acid">免登录</span>
+              <span class="meta-pill">即开即用</span>
+              <span class="meta-pill">SAFE BOX · 24/26</span>
+            </div>
+          </div>
+
+          <div class="tool-hero-art" aria-hidden="true">
+            <div class="tool-art-card">
+              <div class="tool-art-bar">
+                <span class="tool-art-bar-left"><span class="bar-dot"></span>FIG.02 / TOOL PAGE</span>
+                <span>NO. 24 / 26</span>
+              </div>
+              <div class="tool-art-body">
+                <span class="tool-art-index">24</span>
+                <span class="tool-art-tile"><svg class="pixel-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect x="4" y="1" width="8" height="1" fill="#111111"/><rect x="4" y="2" width="1" height="1" fill="#111111"/><rect x="11" y="2" width="1" height="1" fill="#111111"/><rect x="4" y="3" width="1" height="1" fill="#111111"/><rect x="11" y="3" width="1" height="1" fill="#111111"/><rect x="4" y="4" width="1" height="1" fill="#111111"/><rect x="11" y="4" width="1" height="1" fill="#111111"/><rect x="2" y="5" width="12" height="1" fill="#111111"/><rect x="2" y="6" width="1" height="1" fill="#111111"/><rect x="13" y="6" width="1" height="1" fill="#111111"/><rect x="2" y="7" width="1" height="1" fill="#111111"/><rect x="7" y="7" width="2" height="1" fill="#D4FF33"/><rect x="13" y="7" width="1" height="1" fill="#111111"/><rect x="2" y="8" width="1" height="1" fill="#111111"/><rect x="7" y="8" width="2" height="1" fill="#D4FF33"/><rect x="13" y="8" width="1" height="1" fill="#111111"/><rect x="2" y="9" width="1" height="1" fill="#111111"/><rect x="7" y="9" width="2" height="1" fill="#D4FF33"/><rect x="13" y="9" width="1" height="1" fill="#111111"/><rect x="2" y="10" width="1" height="1" fill="#111111"/><rect x="7" y="10" width="2" height="1" fill="#D4FF33"/><rect x="13" y="10" width="1" height="1" fill="#111111"/><rect x="2" y="11" width="1" height="1" fill="#111111"/><rect x="13" y="11" width="1" height="1" fill="#111111"/><rect x="2" y="12" width="1" height="1" fill="#111111"/><rect x="13" y="12" width="1" height="1" fill="#111111"/><rect x="2" y="13" width="12" height="1" fill="#111111"/></svg></span>
+                <span class="tool-art-spark tool-art-spark-1"></span>
+                <span class="tool-art-spark tool-art-spark-2"></span>
+                <span class="tool-art-spark tool-art-spark-3"></span>
+              </div>
+              <div class="tool-art-foot"><span>BOX_10 / SAFE BOX</span><span>OPEN. USE. DONE.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Workspace ===== -->
+    <section class="tool-workspace" aria-label="身份证号码校验">
+      <div class="container-narrow">
+        <div class="tool-page-card">
+          <div class="tool-card-bar">
+            <span class="tool-card-label"><span class="status-dot" aria-hidden="true"></span>TOOL READY</span>
+            <span class="tool-card-note">纯本地校验 · 输入不保存、不上传，仅作格式校验</span>
+          </div>
+          <div class="tool-body" id="toolRoot">
+            <div class="empty-state tool-loading">
+              <span class="loading-line"><span class="loading-px"><i></i><i></i><i></i></span>正在打开身份证号码校验…</span>
+            </div>
+          </div>
+        </div>
+
+        <noscript>
+          <div class="noscript-note">
+            <strong>需要开启 JavaScript</strong>
+            <p>cfi.ccwu.cc 的工具运行在你的浏览器里，请启用 JavaScript 后刷新页面。</p>
+          </div>
+        </noscript>
+
+        <section class="tool-guide" id="guide" aria-labelledby="guideTitle">
+          <div class="guide-grid">
+            <div class="panel guide-panel">
+              <div class="section-kicker"><span class="kicker-num">?</span><span>HOW TO USE</span></div>
+              <h2 class="guide-title" id="guideTitle">三步用顺手</h2>
+              <ol class="guide-steps">
+            <li><span class="guide-step-no">01</span><span>输入 18 位中国大陆居民身份证号码，或旧版 15 位号码（会自动升级）。</span></li>
+            <li><span class="guide-step-no">02</span><span>查看校验结果、出生日期、性别、年龄与省级行政区划代码。</span></li>
+            <li><span class="guide-step-no">03</span><span>号码无效时会列出具体原因；结果仅作格式校验，不核验号码是否真实存在。</span></li>
+              </ol>
+              <p class="guide-note"><strong>本工具说明：</strong>纯本地校验 · 输入不保存、不上传，仅作格式校验。</p>
+            </div>
+            <div class="panel guide-panel">
+              <div class="section-kicker"><span class="kicker-num">i</span><span>ABOUT THIS TOOL</span></div>
+              <h2 class="guide-title">关于「身份证号码校验」</h2>
+              <p class="guide-lead">校验 18 位中国大陆居民身份证号码：地区代码、出生日期、性别与校验位，支持旧版 15 位升 18 位。<strong>身份证号码校验</strong>（China ID Validator）属于 cfi.ccwu.cc 的 Safe Box · 安全盒，处理方式为「本地处理」。</p>
+              <p class="micro-label">使用提示</p>
+              <ul class="plain-list guide-tips">
+            <li>所有加密与哈希都在浏览器本地完成，不会上传服务器</li>
+            <li>密码与密钥请通过可信渠道保存，本工具不记录任何内容</li>
+                <li>当前页面地址为 <code>cfi.ccwu.cc/idcard</code>，可以收藏、复制链接或直接分享给同事。</li>
+                <li>想逛完整只盒子？打开 <a href="/box/safe">Safe Box · 安全盒 盒子主页</a>。</li>
+                <li>纯本地校验 · 输入不保存、不上传，仅作格式校验。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="panel faq-panel">
+            <div class="section-kicker"><span class="kicker-num">FAQ</span><span>COMMON QUESTIONS</span></div>
+            <h2 class="guide-title">常见问题</h2>
+            <div class="faq-list">
+          <details class="faq-item">
+            <summary>使用「身份证号码校验」需要登录、注册或付费吗？</summary>
+            <div class="faq-a">不需要。cfi.ccwu.cc 全站免登录、无注册墙、无使用次数限制，身份证号码校验打开即用；它属于 Safe Box（安全盒），是站内 332 件小工具中的一件。</div>
+          </details>
+          <details class="faq-item">
+            <summary>我输入的数据会被上传或保存吗？</summary>
+            <div class="faq-a">不会离开浏览器。纯本地校验 · 输入不保存、不上传，仅作格式校验。所有计算都在你的设备上完成，cfi.ccwu.cc 不会收到你输入的内容。</div>
+          </details>
+          <details class="faq-item">
+            <summary>「身份证号码校验」需要联网才能使用吗？</summary>
+            <div class="faq-a">不需要。身份证号码校验属于本地优先工具，页面加载完成后即可在浏览器中离线完成处理，输入内容不会上传。</div>
+          </details>
+          <details class="faq-item">
+            <summary>可以在手机上使用「身份证号码校验」吗？</summary>
+            <div class="faq-a">可以。页面采用响应式布局，在手机、平板与桌面浏览器中都能正常使用；涉及大段文本或表格的工具，建议横屏或使用桌面端获得更宽的视野。</div>
+          </details>
+          <details class="faq-item">
+            <summary>Safe Box 里还有哪些相关工具？</summary>
+            <div class="faq-a">同一只盒子里还有 <a href="/password">密码生成器</a>、<a href="/passstrength">密码强度检测</a>、<a href="/uuid">UUID 生成器</a>、<a href="/random">随机数与随机串</a> 等，共 26 件工具。可以打开 <a href="/box/safe">Safe Box · 安全盒盒子主页</a> 查看全部工具，或前往 <a href="/tools">全部工具索引</a> 浏览站内全部 332 件工具。</div>
+          </details>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ===== Related tools ===== -->
+    <section class="tool-related" aria-labelledby="relatedTitle">
+      <div class="container-narrow">
+        <div class="related-head">
+          <div>
+            <div class="section-kicker"><span class="kicker-num">↳</span><span>MORE IN SAFE BOX</span></div>
+            <h2 class="related-title" id="relatedTitle">同一只盒子里的其他工具</h2>
+          </div>
+          <div class="related-actions">
+            <a class="btn btn-ghost btn-sm" href="/box/safe">进入 Safe Box 盒子主页（26 件）</a>
+            <a class="btn btn-ghost btn-sm" href="/tools">全部 332 件工具索引</a>
+          </div>
+        </div>
+        <div class="related-grid">
+          <a class="related-card" href="/password">
+            <span class="related-idx" aria-hidden="true">01</span>
+            <span class="related-copy"><strong>密码生成器</strong><small>使用安全随机源生成高强度密码，可调长度与字符集</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+          <a class="related-card" href="/hashx">
+            <span class="related-idx" aria-hidden="true">21</span>
+            <span class="related-copy"><strong>扩展哈希计算器</strong><small>一次计算 SHA-224/384/512、SHA3、Keccak-256、RIPEMD-160、BLAKE2b、xxHash 与 CRC32</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+          <a class="related-card" href="/bcrypt">
+            <span class="related-idx" aria-hidden="true">22</span>
+            <span class="related-copy"><strong>Bcrypt 哈希与校验</strong><small>生成 bcrypt 密码哈希（可调 cost）并校验明文与哈希是否匹配，适合验证账号系统与密码存储</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+          <a class="related-card" href="/bip39">
+            <span class="related-idx" aria-hidden="true">23</span>
+            <span class="related-copy"><strong>BIP39 助记词</strong><small>生成 12 / 15 / 18 / 21 / 24 词 BIP39 助记词，支持英文与简体中文词库、熵互转、助记词校验与种子派生</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+          <a class="related-card" href="/sri">
+            <span class="related-idx" aria-hidden="true">25</span>
+            <span class="related-copy"><strong>SRI 哈希生成器</strong><small>为外部 JS / CSS 生成 SHA-256 / SHA-384 / SHA-512 的 Subresource Integrity 哈希与完整标签</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+          <a class="related-card" href="/edkey">
+            <span class="related-idx" aria-hidden="true">26</span>
+            <span class="related-copy"><strong>Ed25519 / X25519 密钥对</strong><small>在浏览器本地生成 Ed25519 或 X25519 密钥对，导出 OpenSSH 公钥、PEM 与 JWK 格式</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+        </div>
+        <nav class="tool-pager" aria-label="同一只盒子内翻页">
+          <a class="pager-link pager-prev" href="/bip39" rel="prev">
+            <span class="pager-kicker"><span aria-hidden="true">←</span> PREV / 上一件</span>
+            <strong>BIP39 助记词</strong>
+          </a>
+          <a class="pager-link pager-next" href="/sri" rel="next">
+            <span class="pager-kicker">NEXT / 下一件 <span aria-hidden="true">→</span></span>
+            <strong>SRI 哈希生成器</strong>
+          </a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/" aria-label="cfi.ccwu.cc 首页">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true">
+                      <rect class="px-acid" x="8" y="0" width="1" height="1"/>
+                      <rect class="px-paper" x="4" y="2" width="8" height="1"/>
+                      <rect class="px-paper" x="3" y="3" width="1" height="1"/>
+                      <rect class="px-acid" x="4" y="3" width="8" height="1"/>
+                      <rect class="px-paper" x="12" y="3" width="1" height="1"/>
+                      <rect class="px-acid" x="2" y="4" width="1" height="1"/>
+                      <rect class="px-acid" x="13" y="4" width="1" height="1"/>
+                      <rect class="px-acid" x="5" y="5" width="1" height="1"/>
+                      <rect class="px-acid" x="10" y="5" width="1" height="1"/>
+                      <rect class="px-paper" x="2" y="6" width="12" height="1"/>
+                      <rect class="px-acid" x="3" y="7" width="10" height="1"/>
+                      <rect class="px-acid" x="3" y="8" width="1" height="1"/>
+                      <rect class="px-paper" x="4" y="8" width="3" height="1"/>
+                      <rect class="px-acid" x="7" y="8" width="2" height="1"/>
+                      <rect class="px-paper" x="9" y="8" width="3" height="1"/>
+                      <rect class="px-acid" x="12" y="8" width="1" height="1"/>
+                      <rect class="px-acid" x="3" y="9" width="1" height="1"/>
+                      <rect class="px-paper" x="4" y="9" width="3" height="1"/>
+                      <rect class="px-acid" x="7" y="9" width="2" height="1"/>
+                      <rect class="px-paper" x="9" y="9" width="3" height="1"/>
+                      <rect class="px-acid" x="12" y="9" width="1" height="1"/>
+                      <rect class="px-acid" x="3" y="10" width="1" height="1"/>
+                      <rect class="px-paper" x="4" y="10" width="3" height="1"/>
+                      <rect class="px-acid" x="7" y="10" width="2" height="1"/>
+                      <rect class="px-paper" x="9" y="10" width="3" height="1"/>
+                      <rect class="px-acid" x="12" y="10" width="1" height="1"/>
+                      <rect class="px-acid" x="3" y="11" width="1" height="1"/>
+                      <rect class="px-paper" x="4" y="11" width="3" height="1"/>
+                      <rect class="px-acid" x="7" y="11" width="2" height="1"/>
+                      <rect class="px-paper" x="9" y="11" width="3" height="1"/>
+                      <rect class="px-acid" x="12" y="11" width="1" height="1"/>
+                      <rect class="px-acid" x="3" y="12" width="1" height="1"/>
+                      <rect class="px-paper" x="4" y="12" width="3" height="1"/>
+                      <rect class="px-acid" x="7" y="12" width="2" height="1"/>
+                      <rect class="px-paper" x="9" y="12" width="3" height="1"/>
+                      <rect class="px-acid" x="12" y="12" width="1" height="1"/>
+                      <rect class="px-acid" x="3" y="13" width="10" height="1"/>
+                      <rect class="px-acid" x="4" y="14" width="2" height="1"/>
+                      <rect class="px-acid" x="10" y="14" width="2" height="1"/>
+                    </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name"><span class="brand-box">cfi</span><span class="brand-domain">.ccwu.cc</span></span>
+          <span class="brand-sub"><span class="brand-sub-px" aria-hidden="true"></span>WZ TOOLBOX</span>
+        </span>
+      </a>
+          <p>一只装着小工具的盒子。轻量、克制、打开即用。<br>部分查询由浏览器直连公开接口；域名 WHOIS / 参考价经本站代理转发，不写入数据库。</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>EXPLORE</h4>
+          <a href="/#boxes">按盒子浏览</a>
+          <a href="/tools">全部工具索引（332）</a>
+          <a href="/#why">为什么是盒子</a>
+          <a href="/about">关于我们</a>
+          <a href="/contact">联系我们 / 反馈</a>
+          <a href="/support">赞赏<span class="heart-acid" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M11.645 20.91l-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" fill="currentColor"/></svg></span> · Buy Me a Coffee</a>
+        </div>
+
+        <div class="footer-col footer-col-boxes">
+          <h4>THE BOXES</h4>
+          <a href="/box/net" data-box-link="net">Net Box · 网络盒</a>
+          <a href="/box/ai" data-box-link="ai">AI Box · 智能盒</a>
+          <a href="/box/dev" data-box-link="dev">Dev Box · 开发盒</a>
+          <a href="/box/doc" data-box-link="doc">Doc Box · 文档盒</a>
+          <a href="/box/daily" data-box-link="daily">Daily Box · 日常盒</a>
+          <a href="/box/text" data-box-link="text">Text Box · 文本盒</a>
+          <a href="/box/convert" data-box-link="convert">Convert Box · 转换盒</a>
+          <a href="/box/calc" data-box-link="calc">Calc Box · 计算盒</a>
+          <a href="/box/web" data-box-link="web">Web Box · 站长盒</a>
+          <a href="/box/safe" data-box-link="safe">Safe Box · 安全盒</a>
+          <a href="/box/design" data-box-link="design">Design Box · 设计盒</a>
+          <a href="/box/ref" data-box-link="ref">Ref Box · 速查盒</a>
+          <a href="/box/fun" data-box-link="fun">Fun Box · 趣味盒</a>
+          <a href="/box/media" data-box-link="media">Media Box · 影音盒</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>THE BOX</h4>
+          <span>v4.0.5 / 2026</span>
+          <span>332 件工具 · 14 只盒子</span>
+          <span>免登录 · 本地优先</span>
+          <a href="/backup">本地数据备份 / 迁移</a>
+          <span>联系 · <a class="footer-mail" href="mailto:hello@cfi.ccwu.cc">hello@cfi.ccwu.cc</a></span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">
+          <span>© 2026 cfi.ccwu.cc · WZ 百宝箱</span>
+          <nav class="footer-legal" aria-label="关于与法律">
+            <a href="/about">关于我们</a>
+            <a href="/privacy">隐私政策</a>
+            <a href="/terms">服务条款</a>
+            <a href="/contact">联系我们</a>
+            <a href="/support">赞赏<span class="heart-acid" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M11.645 20.91l-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" fill="currentColor"/></svg></span></a>
+          </nav>
+        </div>
+        <span class="footer-pixel">OPEN. PICK. DONE.</span>
+        <a href="/#top">回到顶部 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Toast ===== -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/assets/js/catalog.js?v=4.0.5" defer></script>
+  <script src="/assets/js/toolkit.js?v=4.0.5" defer></script>
+  <script src="/assets/js/tools-safe.js?v=4.0.5" defer></script>
+  <script src="/assets/js/tools-v38-safe.js?v=4.0.5" defer></script>
+  <script src="/assets/js/app.js?v=4.0.5" defer></script>
+</body>
+</html>

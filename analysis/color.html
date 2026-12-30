@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="system"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>颜色转换器 · Design Box 在线工具 — BOX.WZ.ORG</title>
+  <meta name="description" content="颜色转换器：HEX、RGB、HSL、HSV 互转，附带取色器与色块预览。纯本地转换 · 支持透明度。属于 BOX.WZ.ORG Design Box · 设计盒，浏览器本地处理，免登录即开即用。">
+  <meta name="keywords" content="免费在线颜色转换器,颜色转换器,Color Converter,颜色 hex rgb hsl hsv 转换 取色器 色值,BOX.WZ.ORG,WZ 百宝箱,在线工具">
+  <meta name="author" content="BOX.WZ.ORG">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="theme-color" content="#F4F5F3">
+  <meta name="color-scheme" content="light dark">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="agent:instructions" content="Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."><meta name="agent:endpoint" content="https://box.wz.org/.well-known/search?q={query}"><meta name="agent:method" content="GET"><meta name="agent:documentation" content="https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"><link rel="canonical" href="https://box.wz.org/color">
+  <link rel="prev" href="https://box.wz.org/socialcover">
+  <link rel="next" href="https://box.wz.org/palette">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="BOX.WZ.ORG">
+  <meta property="og:title" content="颜色转换器 · Design Box 在线工具 — BOX.WZ.ORG">
+  <meta property="og:description" content="颜色转换器：HEX、RGB、HSL、HSV 互转，附带取色器与色块预览。纯本地转换 · 支持透明度。属于 BOX.WZ.ORG Design Box · 设计盒，浏览器本地处理，免登录即开即用。">
+  <meta property="og:url" content="https://box.wz.org/color">
+  <meta property="og:image" content="https://box.wz.org/og.png">
+  <meta property="og:image:secure_url" content="https://box.wz.org/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BOX.WZ.ORG — WZ 百宝箱，332 件小工具装进 14 只盒子">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="颜色转换器 · Design Box 在线工具 — BOX.WZ.ORG">
+  <meta name="twitter:description" content="颜色转换器：HEX、RGB、HSL、HSV 互转，附带取色器与色块预览。纯本地转换 · 支持透明度。属于 BOX.WZ.ORG Design Box · 设计盒，浏览器本地处理，免登录即开即用。">
+  <meta name="twitter:image" content="https://box.wz.org/og.png">
+  <meta name="twitter:image:alt" content="BOX.WZ.ORG — WZ 百宝箱，332 件小工具装进 14 只盒子">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="preload" href="/assets/fonts/silkscreen-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="preload" href="/assets/fonts/silkscreen-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <script src="/assets/js/theme-init.js?v=4.0.5"></script>
+  <link rel="stylesheet" href="/assets/css/styles.css?v=4.0.5">
+
+  <link rel="stylesheet" href="/assets/css/theme-dark.css?v=4.0.5">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://box.wz.org/#website",
+      "url": "https://box.wz.org/",
+      "name": "BOX.WZ.ORG — WZ 百宝箱",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@id": "https://box.wz.org/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://box.wz.org/#organization",
+      "name": "BOX.WZ.ORG",
+      "url": "https://box.wz.org/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://box.wz.org/apple-touch-icon.png",
+        "width": 180,
+        "height": 180
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://box.wz.org/color#webpage",
+      "url": "https://box.wz.org/color",
+      "name": "颜色转换器 · Design Box 在线工具 — BOX.WZ.ORG",
+      "description": "颜色转换器：HEX、RGB、HSL、HSV 互转，附带取色器与色块预览。纯本地转换 · 支持透明度。属于 BOX.WZ.ORG Design Box · 设计盒，浏览器本地处理，免登录即开即用。",
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-26",
+      "isPartOf": {
+        "@id": "https://box.wz.org/#website"
+      },
+      "about": {
+        "@id": "https://box.wz.org/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://box.wz.org/color#app"
+      },
+      "breadcrumb": {
+        "@id": "https://box.wz.org/color#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://box.wz.org/og.png",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://box.wz.org/color#app",
+      "name": "颜色转换器 — BOX.WZ.ORG",
+      "url": "https://box.wz.org/color",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "softwareVersion": "4.0.5",
+      "dateModified": "2026-12-26",
+      "isAccessibleForFree": true,
+      "inLanguage": "zh-CN",
+      "description": "HEX、RGB、HSL、HSV 互转，附带取色器与色块预览。纯本地转换 · 支持透明度。免登录、即开即用。",
+      "image": "https://box.wz.org/og.png",
+      "isPartOf": {
+        "@id": "https://box.wz.org/#website"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://box.wz.org/color#webpage"
+      },
+      "author": {
+        "@id": "https://box.wz.org/#organization"
+      },
+      "publisher": {
+        "@id": "https://box.wz.org/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CNY"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://box.wz.org/color#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://box.wz.org/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Design Box · 设计盒",
+          "item": "https://box.wz.org/box/design"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "颜色转换器",
+          "item": "https://box.wz.org/color"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://box.wz.org/color#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "使用「颜色转换器」需要登录、注册或付费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。BOX.WZ.ORG 全站免登录、无注册墙、无使用次数限制，颜色转换器打开即用；它属于 Design Box（设计盒），是站内 332 件小工具中的一件。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我输入的数据会被上传或保存吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会离开浏览器。纯本地转换 · 支持透明度。所有计算都在你的设备上完成，BOX.WZ.ORG 不会收到你输入的内容。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "「颜色转换器」需要联网才能使用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。颜色转换器属于本地优先工具，页面加载完成后即可在浏览器中离线完成处理，输入内容不会上传。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以在手机上使用「颜色转换器」吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。页面采用响应式布局，在手机、平板与桌面浏览器中都能正常使用；涉及大段文本或表格的工具，建议横屏或使用桌面端获得更宽的视野。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Design Box 里还有哪些相关工具？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "同一只盒子里还有 配色方案生成、对比度检测、PX / REM 换算、宽高比计算 等，共 39 件工具。可以打开 Design Box · 设计盒盒子主页 查看全部工具，或前往 全部工具索引 浏览站内全部 332 件工具。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body id="top" data-share-url="https://box.wz.org/color">
+  <a class="skip-link" href="#toolRoot">跳到颜色转换器</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="BOX.WZ.ORG 首页">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true">
+                      <rect class="px-acid" x="8" y="0" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="2" width="8" height="1"></rect>
+                      <rect class="px-paper" x="3" y="3" width="1" height="1"></rect>
+                      <rect class="px-acid" x="4" y="3" width="8" height="1"></rect>
+                      <rect class="px-paper" x="12" y="3" width="1" height="1"></rect>
+                      <rect class="px-acid" x="2" y="4" width="1" height="1"></rect>
+                      <rect class="px-acid" x="13" y="4" width="1" height="1"></rect>
+                      <rect class="px-acid" x="5" y="5" width="1" height="1"></rect>
+                      <rect class="px-acid" x="10" y="5" width="1" height="1"></rect>
+                      <rect class="px-paper" x="2" y="6" width="12" height="1"></rect>
+                      <rect class="px-acid" x="3" y="7" width="10" height="1"></rect>
+                      <rect class="px-acid" x="3" y="8" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="8" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="8" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="8" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="8" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="9" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="9" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="9" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="9" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="9" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="10" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="10" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="10" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="10" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="10" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="11" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="11" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="11" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="11" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="11" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="12" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="12" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="12" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="12" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="12" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="13" width="10" height="1"></rect>
+                      <rect class="px-acid" x="4" y="14" width="2" height="1"></rect>
+                      <rect class="px-acid" x="10" y="14" width="2" height="1"></rect>
+                    </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name"><span class="brand-box">BOX</span><span class="brand-domain">.wz.org</span></span>
+          <span class="brand-sub"><span class="brand-sub-px" aria-hidden="true"></span>WZ TOOLBOX</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a href="/#boxes">工具盒子</a>
+        <a href="/tools">全部工具</a>
+        <a href="/#why">为什么是盒子</a>
+        <a href="/about">关于盒子</a>
+        <a href="/contact">联系我们</a>
+      </nav>
+
+      <div class="header-actions"><button type="button" id="cmdTrigger" class="cmd-trigger" aria-label="打开全局搜索（Ctrl 或 Command + K）" title="全局搜索工具 · / 或 Ctrl/⌘ + K"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"></circle><path d="m10.2 10.2 3 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg><span class="cmd-trigger-text">搜索工具</span><kbd class="cmd-trigger-kbd">Ctrl K</kbd></button>
+        <button type="button" id="themeToggle" class="theme-toggle" aria-label="外观主题：跟随系统（点击切换为浅色）" title="外观主题：跟随系统 · 点击切换（跟随系统 / 浅色 / 深色）"><span class="theme-toggle-ico" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="8.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"></rect><path d="M5.5 13.5h5M8 11v2.5M4.5 5.2h7v3.2h-7z" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"></path></svg></span><span class="theme-toggle-label">AUTO</span></button><span class="header-status"><span class="status-dot" aria-hidden="true"></span>332 TOOLS ONLINE</span>
+        <a class="btn btn-primary btn-sm header-cta" href="/#boxes">
+          打开百宝箱
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v11M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="tool-page" id="toolPage" data-tool="color" data-box="design">
+    <!-- ===== Tool hero ===== -->
+    <section class="tool-hero" aria-labelledby="toolTitle">
+      <div class="container">
+        <nav class="crumbs" aria-label="面包屑">
+          <a href="/">首页</a>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+          <a href="/box/design">Design Box · 设计盒</a>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+          <span aria-current="page">颜色转换器</span>
+        </nav>
+
+        <div class="tool-hero-grid">
+          <div class="tool-hero-main">
+            <div class="tool-kicker"><span class="kicker-num">244</span><span>BOX_11 / DESIGN BOX / COLOR CONVERTER</span></div>
+            <div class="tool-title-row">
+              <span class="tool-hero-icon" aria-hidden="true"><svg class="pixel-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect x="5" y="1" width="6" height="1" fill="#111111"></rect><rect x="3" y="2" width="2" height="1" fill="#111111"></rect><rect x="11" y="2" width="2" height="1" fill="#111111"></rect><rect x="2" y="3" width="1" height="1" fill="#111111"></rect><rect x="13" y="3" width="1" height="1" fill="#111111"></rect><rect x="1" y="4" width="1" height="1" fill="#111111"></rect><rect x="5" y="4" width="2" height="1" fill="#111111"></rect><rect x="14" y="4" width="1" height="1" fill="#111111"></rect><rect x="1" y="5" width="1" height="1" fill="#111111"></rect><rect x="4" y="5" width="4" height="1" fill="#111111"></rect><rect x="14" y="5" width="1" height="1" fill="#111111"></rect><rect x="1" y="6" width="1" height="1" fill="#111111"></rect><rect x="5" y="6" width="2" height="1" fill="#111111"></rect><rect x="10" y="6" width="2" height="1" fill="#D4FF33"></rect><rect x="15" y="6" width="1" height="1" fill="#111111"></rect><rect x="1" y="7" width="1" height="1" fill="#111111"></rect><rect x="10" y="7" width="2" height="1" fill="#D4FF33"></rect><rect x="15" y="7" width="1" height="1" fill="#111111"></rect><rect x="1" y="8" width="1" height="1" fill="#111111"></rect><rect x="5" y="8" width="2" height="1" fill="#111111"></rect><rect x="10" y="8" width="2" height="1" fill="#D4FF33"></rect><rect x="15" y="8" width="1" height="1" fill="#111111"></rect><rect x="1" y="9" width="1" height="1" fill="#111111"></rect><rect x="4" y="9" width="4" height="1" fill="#111111"></rect><rect x="14" y="9" width="1" height="1" fill="#111111"></rect><rect x="2" y="10" width="1" height="1" fill="#111111"></rect><rect x="5" y="10" width="2" height="1" fill="#111111"></rect><rect x="13" y="10" width="1" height="1" fill="#111111"></rect><rect x="3" y="11" width="2" height="1" fill="#111111"></rect><rect x="11" y="11" width="2" height="1" fill="#111111"></rect><rect x="5" y="12" width="6" height="1" fill="#111111"></rect></svg></span>
+              <h1 class="tool-h1" id="toolTitle">颜色转换器</h1>
+            </div>
+            <p class="tool-lead">HEX、RGB、HSL、HSV 互转，附带取色器与色块预览。</p>
+            <div class="tool-meta">
+              <span class="tool-url" title="页面地址">BOX.WZ.ORG/color</span>
+              <span class="meta-pill meta-pill-acid">免登录</span>
+              <span class="meta-pill">即开即用</span>
+              <span class="meta-pill">DESIGN BOX · 01/39</span>
+            <button type="button" id="toolPinToggle" class="tool-pin-toggle" aria-pressed="false" aria-label="收藏 颜色转换器" title="收藏到首页「我的常用」"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.9 12.55 6.98l5.65.82-4.09 3.98.97 5.62L10 14.71 4.92 17.4l.97-5.62L1.8 7.8l5.65-.82z"></path></svg><span>收藏</span></button><button type="button" id="toolShareBtn" class="tool-share-btn" aria-label="复制「颜色转换器」的页面链接" title="复制工具链接"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="12" cy="3.4" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="4" cy="8" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="12" cy="12.6" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><path d="m5.8 7 4.4-2.5M5.9 9l4.4 2.5" fill="none" stroke="currentColor" stroke-width="1.5"></path></svg><span>分享</span></button></div>
+          </div>
+
+          <div class="tool-hero-art" aria-hidden="true">
+            <div class="tool-art-card">
+              <div class="tool-art-bar">
+                <span class="tool-art-bar-left"><span class="bar-dot"></span>FIG.02 / TOOL PAGE</span>
+                <span>NO. 01 / 39</span>
+              </div>
+              <div class="tool-art-body">
+                <span class="tool-art-index">01</span>
+                <span class="tool-art-tile"><svg class="pixel-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect x="5" y="1" width="6" height="1" fill="#111111"></rect><rect x="3" y="2" width="2" height="1" fill="#111111"></rect><rect x="11" y="2" width="2" height="1" fill="#111111"></rect><rect x="2" y="3" width="1" height="1" fill="#111111"></rect><rect x="13" y="3" width="1" height="1" fill="#111111"></rect><rect x="1" y="4" width="1" height="1" fill="#111111"></rect><rect x="5" y="4" width="2" height="1" fill="#111111"></rect><rect x="14" y="4" width="1" height="1" fill="#111111"></rect><rect x="1" y="5" width="1" height="1" fill="#111111"></rect><rect x="4" y="5" width="4" height="1" fill="#111111"></rect><rect x="14" y="5" width="1" height="1" fill="#111111"></rect><rect x="1" y="6" width="1" height="1" fill="#111111"></rect><rect x="5" y="6" width="2" height="1" fill="#111111"></rect><rect x="10" y="6" width="2" height="1" fill="#D4FF33"></rect><rect x="15" y="6" width="1" height="1" fill="#111111"></rect><rect x="1" y="7" width="1" height="1" fill="#111111"></rect><rect x="10" y="7" width="2" height="1" fill="#D4FF33"></rect><rect x="15" y="7" width="1" height="1" fill="#111111"></rect><rect x="1" y="8" width="1" height="1" fill="#111111"></rect><rect x="5" y="8" width="2" height="1" fill="#111111"></rect><rect x="10" y="8" width="2" height="1" fill="#D4FF33"></rect><rect x="15" y="8" width="1" height="1" fill="#111111"></rect><rect x="1" y="9" width="1" height="1" fill="#111111"></rect><rect x="4" y="9" width="4" height="1" fill="#111111"></rect><rect x="14" y="9" width="1" height="1" fill="#111111"></rect><rect x="2" y="10" width="1" height="1" fill="#111111"></rect><rect x="5" y="10" width="2" height="1" fill="#111111"></rect><rect x="13" y="10" width="1" height="1" fill="#111111"></rect><rect x="3" y="11" width="2" height="1" fill="#111111"></rect><rect x="11" y="11" width="2" height="1" fill="#111111"></rect><rect x="5" y="12" width="6" height="1" fill="#111111"></rect></svg></span>
+                <span class="tool-art-spark tool-art-spark-1"></span>
+                <span class="tool-art-spark tool-art-spark-2"></span>
+                <span class="tool-art-spark tool-art-spark-3"></span>
+              </div>
+              <div class="tool-art-foot"><span>BOX_11 / DESIGN BOX</span><span>OPEN. USE. DONE.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Workspace ===== -->
+    <section class="tool-workspace" aria-label="颜色转换器">
+      <div class="container-narrow">
+        <div class="tool-page-card">
+          <div class="tool-card-bar">
+            <span class="tool-card-label"><span class="status-dot" aria-hidden="true"></span>TOOL READY</span>
+            <span class="tool-card-note">纯本地转换 · 支持透明度</span>
+          </div>
+          <div class="tool-body" id="toolRoot">
+      <div class="panel">
+        <div class="form-row">
+          <div class="field grow"><label class="field-label" for="clIn">输入颜色 <span>支持 HEX、RGB(A)、HSL(A)</span></label><input class="input input-mono input-lg" id="clIn" type="text" value="#D4FF33" spellcheck="false" autocomplete="off"></div>
+          <div class="field field-narrow"><label class="field-label" for="clPicker">取色器</label><input class="color-picker" id="clPicker" type="color" value="#d4ff33" aria-label="选择颜色"></div>
+        </div>
+        <div class="chip-row"><span class="micro-label">示例</span><button class="chip" type="button" data-cl="#D4FF33">#D4FF33</button><button class="chip" type="button" data-cl="#111111">#111111</button><button class="chip" type="button" data-cl="#F4F5F3">#F4F5F3</button><button class="chip" type="button" data-cl="rgb(212 255 51)">rgb(212 255 51)</button><button class="chip" type="button" data-cl="hsl(72 100% 60%)">hsl(72 100% 60%)</button><button class="chip" type="button" data-cl="#6366f1">#6366F1</button></div>
+        <div class="alert alert-error" id="clError" hidden></div>
+        <div class="color-hero">
+          <div class="color-swatch is-light" id="clSwatch" style="background: #D4FF33;"></div>
+          <div class="color-hero-info"><strong id="clName">#D4FF33</strong><span id="clSub">rgb(212, 255, 51) · hsl(73, 100%, 60%)</span><div class="chip-row" id="clQuick"><button class="btn btn-xs btn-primary" type="button" data-copy="#D4FF33" data-copy-msg="HEX 已复制">复制 HEX</button><button class="btn btn-xs btn-ghost" type="button" data-copy="rgb(212, 255, 51)" data-copy-msg="RGB 已复制">复制 RGB</button><button class="btn btn-xs btn-ghost" type="button" data-copy="hsl(73, 100%, 60%)" data-copy-msg="HSL 已复制">复制 HSL</button></div></div>
+        </div>
+        <div class="stat-tiles" id="clStats"><div class="stat-tile is-main"><small>HEX</small><strong>#D4FF33</strong><span>6 位标准写法</span></div><div class="stat-tile"><small>RGB</small><strong>rgb(212, 255, 51)</strong><span>R 212 · G 255 · B 51</span></div><div class="stat-tile"><small>HSL</small><strong>hsl(73, 100%, 60%)</strong><span>H 73° · S 100% · L 60%</span></div><div class="stat-tile"><small>CMYK</small><strong>17 / 0 / 80 / 0</strong><span>印刷近似值</span></div></div>
+        <div class="result-box"><div class="result-head"><span class="result-title">全格式转换</span><span class="hint">点击复制</span></div><div id="clTable"><div class="table-wrap"><table class="data-table "><thead><tr><th>格式</th><th>值</th><th>说明</th><th></th></tr></thead><tbody><tr><td><strong>HEX</strong></td><td class="mono">#D4FF33</td><td>十六进制（网页标准）</td><td><button class="btn btn-xs btn-ghost" type="button" data-copy="#D4FF33" data-copy-msg="HEX 已复制">复制</button></td></tr><tr><td><strong>HEX 带透明度</strong></td><td class="mono">#D4FF33</td><td>8 位：#RRGGBBAA</td><td><button class="btn btn-xs btn-ghost" type="button" data-copy="#D4FF33" data-copy-msg="HEX 带透明度 已复制">复制</button></td></tr><tr><td><strong>RGB</strong></td><td class="mono">rgb(212, 255, 51)</td><td>0–255 十进制</td><td><button class="btn btn-xs btn-ghost" type="button" data-copy="rgb(212, 255, 51)" data-copy-msg="RGB 已复制">复制</button></td></tr><tr><td><strong>RGBA</strong></td><td class="mono">rgba(212, 255, 51, 1)</td><td>含 alpha 通道</td><td><button class="btn btn-xs btn-ghost" type="button" data-copy="rgba(212, 255, 51, 1)" data-copy-msg="RGBA 已复制">复制</button></td></tr><tr><td><strong>HSL</strong></td><td class="mono">hsl(73, 100%, 60%)</td><td>色相 / 饱和度 / 亮度</td><td><button class="btn btn-xs btn-ghost" type="button" data-copy="hsl(73, 100%, 60%)" data-copy-msg="HSL 已复制">复制</button></td></tr><tr><td><strong>HSV / HSB</strong></td><td class="mono">hsv(73, 80%, 100%)</td><td>常用于设计软件</td><td><button class="btn btn-xs btn-ghost" type="button" data-copy="hsv(73, 80%, 100%)" data-copy-msg="HSV / HSB 已复制">复制</button></td></tr><tr><td><strong>CMYK</strong></td><td class="mono">17%, 0%, 80%, 0%</td><td>印刷四色（近似）</td><td><button class="btn btn-xs btn-ghost" type="button" data-copy="17%, 0%, 80%, 0%" data-copy-msg="CMYK 已复制">复制</button></td></tr><tr><td><strong>CSS 变量</strong></td><td class="mono">--box-color: #D4FF33;</td><td>可直接粘贴到样式表</td><td><button class="btn btn-xs btn-ghost" type="button" data-copy="--box-color: #D4FF33;" data-copy-msg="CSS 变量 已复制">复制</button></td></tr></tbody></table></div></div></div>
+        <div class="result-box"><div class="result-head"><span class="result-title">明暗阶梯（混合黑色 / 白色）</span><span class="hint">点击色块复制 HEX</span></div><div class="tint-row" id="clTints"><button class="tint-chip" type="button" style="background:#f6ffd6" data-copy="#f6ffd6" data-copy-msg="#f6ffd6 已复制" title="白 80% #f6ffd6"><span>白 80%</span><code>#f6ffd6</code></button><button class="tint-chip" type="button" style="background:#eeffad" data-copy="#eeffad" data-copy-msg="#eeffad 已复制" title="白 60% #eeffad"><span>白 60%</span><code>#eeffad</code></button><button class="tint-chip" type="button" style="background:#e5ff85" data-copy="#e5ff85" data-copy-msg="#e5ff85 已复制" title="白 40% #e5ff85"><span>白 40%</span><code>#e5ff85</code></button><button class="tint-chip" type="button" style="background:#ddff5c" data-copy="#ddff5c" data-copy-msg="#ddff5c 已复制" title="白 20% #ddff5c"><span>白 20%</span><code>#ddff5c</code></button><button class="tint-chip" type="button" style="background:#D4FF33" data-copy="#D4FF33" data-copy-msg="#D4FF33 已复制" title="原色 #D4FF33"><span>原色</span><code>#D4FF33</code></button><button class="tint-chip is-dark" type="button" style="background:#b1d52b" data-copy="#b1d52b" data-copy-msg="#b1d52b 已复制" title="黑 17% #b1d52b"><span>黑 17%</span><code>#b1d52b</code></button><button class="tint-chip is-dark" type="button" style="background:#8daa22" data-copy="#8daa22" data-copy-msg="#8daa22 已复制" title="黑 33% #8daa22"><span>黑 33%</span><code>#8daa22</code></button><button class="tint-chip is-dark" type="button" style="background:#6a801a" data-copy="#6a801a" data-copy-msg="#6a801a 已复制" title="黑 50% #6a801a"><span>黑 50%</span><code>#6a801a</code></button><button class="tint-chip is-dark" type="button" style="background:#475511" data-copy="#475511" data-copy-msg="#475511 已复制" title="黑 67% #475511"><span>黑 67%</span><code>#475511</code></button><button class="tint-chip is-dark" type="button" style="background:#232a08" data-copy="#232a08" data-copy-msg="#232a08 已复制" title="黑 83% #232a08"><span>黑 83%</span><code>#232a08</code></button></div></div>
+        <div class="grid-2">
+          <div class="result-box"><div class="result-head"><span class="result-title">与黑 / 白对比度</span></div><div class="kv-grid kv-grid-2" id="clContrast"><div class="kv-grid kv-grid-2"><div class="kv-card"><span>白色文字 #FFFFFF</span><strong>1.16 : 1 · AA 不通过</strong></div><div class="kv-card"><span>黑色文字 #111111</span><strong>16.32 : 1 · AA 通过</strong></div><div class="kv-card"><span>相对亮度</span><strong>0.8576</strong></div><div class="kv-card"><span>推荐前景色</span><strong>#111111</strong></div><div class="kv-card"><span>颜色类型倾向</span><strong>高饱和</strong></div><div class="kv-card"><span>色相区间</span><strong>绿</strong></div></div></div></div>
+          <div class="result-box"><div class="result-head"><span class="result-title">CSS 变量片段</span><button class="btn btn-xs btn-ghost" type="button" id="clCopyCss">复制</button></div><pre class="result-pre" id="clCss">:root {
+  --color: #D4FF33;
+  --color-rgb: 212 255 51;
+  --color-hsl: 73 100% 60%;
+  --color-ink: #FFFFFF;
+}
+
+.box-tag {
+  color: var(--color-ink);
+  background: rgb(var(--color-rgb) / 1);
+}</pre></div>
+        </div>
+      </div></div>
+        </div>
+
+        <noscript>
+          <div class="noscript-note">
+            <strong>需要开启 JavaScript</strong>
+            <p>BOX.WZ.ORG 的工具运行在你的浏览器里，请启用 JavaScript 后刷新页面。</p>
+          </div>
+        </noscript>
+
+        <section class="tool-guide" id="guide" aria-labelledby="guideTitle">
+          <div class="guide-grid">
+            <div class="panel guide-panel">
+              <div class="section-kicker"><span class="kicker-num">?</span><span>HOW TO USE</span></div>
+              <h2 class="guide-title" id="guideTitle">三步用顺手</h2>
+              <ol class="guide-steps">
+            <li><span class="guide-step-no">01</span><span>选择颜色、上传图片或填写尺寸</span></li>
+            <li><span class="guide-step-no">02</span><span>调整参数并实时查看预览</span></li>
+            <li><span class="guide-step-no">03</span><span>复制 CSS / HEX，或下载处理后的图片</span></li>
+              </ol>
+              <p class="guide-note"><strong>本工具说明：</strong>纯本地转换 · 支持透明度。</p>
+            </div>
+            <div class="panel guide-panel">
+              <div class="section-kicker"><span class="kicker-num">i</span><span>ABOUT THIS TOOL</span></div>
+              <h2 class="guide-title">关于「颜色转换器」</h2>
+              <p class="guide-lead">HEX、RGB、HSL、HSV 互转，附带取色器与色块预览。<strong>颜色转换器</strong>（Color Converter）属于 BOX.WZ.ORG 的 Design Box · 设计盒，处理方式为「本地处理」。</p>
+              <p class="micro-label">使用提示</p>
+              <ul class="plain-list guide-tips">
+            <li>图片处理使用浏览器 Canvas，本地完成、不上传</li>
+            <li>颜色与对比度结果遵循 WCAG 2.1 通用标准</li>
+                <li>当前页面地址为 <code>BOX.WZ.ORG/color</code>，可以收藏、复制链接或直接分享给同事。</li>
+                <li>想逛完整只盒子？打开 <a href="/box/design">Design Box · 设计盒 盒子主页</a>。</li>
+                <li>纯本地转换 · 支持透明度。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="panel faq-panel">
+            <div class="section-kicker"><span class="kicker-num">FAQ</span><span>COMMON QUESTIONS</span></div>
+            <h2 class="guide-title">常见问题</h2>
+            <div class="faq-list">
+          <details class="faq-item">
+            <summary>使用「颜色转换器」需要登录、注册或付费吗？</summary>
+            <div class="faq-a">不需要。BOX.WZ.ORG 全站免登录、无注册墙、无使用次数限制，颜色转换器打开即用；它属于 Design Box（设计盒），是站内 332 件小工具中的一件。</div>
+          </details>
+          <details class="faq-item">
+            <summary>我输入的数据会被上传或保存吗？</summary>
+            <div class="faq-a">不会离开浏览器。纯本地转换 · 支持透明度。所有计算都在你的设备上完成，BOX.WZ.ORG 不会收到你输入的内容。</div>
+          </details>
+          <details class="faq-item">
+            <summary>「颜色转换器」需要联网才能使用吗？</summary>
+            <div class="faq-a">不需要。颜色转换器属于本地优先工具，页面加载完成后即可在浏览器中离线完成处理，输入内容不会上传。</div>
+          </details>
+          <details class="faq-item">
+            <summary>可以在手机上使用「颜色转换器」吗？</summary>
+            <div class="faq-a">可以。页面采用响应式布局，在手机、平板与桌面浏览器中都能正常使用；涉及大段文本或表格的工具，建议横屏或使用桌面端获得更宽的视野。</div>
+          </details>
+          <details class="faq-item">
+            <summary>Design Box 里还有哪些相关工具？</summary>
+            <div class="faq-a">同一只盒子里还有 <a href="/palette">配色方案生成</a>、<a href="/contrast">对比度检测</a>、<a href="/pxrem">PX / REM 换算</a>、<a href="/aspect">宽高比计算</a> 等，共 39 件工具。可以打开 <a href="/box/design">Design Box · 设计盒盒子主页</a> 查看全部工具，或前往 <a href="/tools">全部工具索引</a> 浏览站内全部 332 件工具。</div>
+          </details>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ===== Related tools ===== -->
+    <section class="tool-related" aria-labelledby="relatedTitle">
+      <div class="container-narrow">
+        <div class="related-head">
+          <div>
+            <div class="section-kicker"><span class="kicker-num">↳</span><span>MORE IN DESIGN BOX</span></div>
+            <h2 class="related-title" id="relatedTitle">同一只盒子里的其他工具</h2>
+          </div>
+          <div class="related-actions">
+            <a class="btn btn-ghost btn-sm" href="/box/design">进入 Design Box 盒子主页（39 件）</a>
+            <a class="btn btn-ghost btn-sm" href="/tools">全部 332 件工具索引</a>
+          </div>
+        </div>
+        <div class="related-grid">
+          <a class="related-card" href="/palette">
+            <span class="related-idx" aria-hidden="true">02</span>
+            <span class="related-copy"><strong>配色方案生成</strong><small>从一个主色生成互补、类似、三角色与明暗色阶</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/contrast">
+            <span class="related-idx" aria-hidden="true">03</span>
+            <span class="related-copy"><strong>对比度检测</strong><small>计算前景色与背景色的对比度，检查 WCAG AA / AAA 达标情况</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/pxrem">
+            <span class="related-idx" aria-hidden="true">04</span>
+            <span class="related-copy"><strong>PX / REM 换算</strong><small>在 px 与 rem 之间互相换算，并列出常用字号对照表</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/imgfilter">
+            <span class="related-idx" aria-hidden="true">37</span>
+            <span class="related-copy"><strong>图片滤镜工作台</strong><small>用 8 组预设与亮度、对比度、饱和度、色相、模糊、锐化滑杆给照片加滤镜，实时预览并导出 PNG / JPG</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/imgborder">
+            <span class="related-idx" aria-hidden="true">38</span>
+            <span class="related-copy"><strong>图片加边框</strong><small>给照片添加纯色边框、圆角边框、拍立得白边（可写说明文字）或双线相框，调整边宽与颜色，导出 PNG / JPG</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/socialcover">
+            <span class="related-idx" aria-hidden="true">39</span>
+            <span class="related-copy"><strong>社媒封面生成</strong><small>按 OG、微信公众号、小红书、微博、Story、YouTube 等尺寸制作封面图，支持上传背景图、标题副标题、字体、配色与 PNG / JPEG 导出</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+        </div>
+        <nav class="tool-pager" aria-label="同一只盒子内翻页">
+          <a class="pager-link pager-prev" href="/socialcover" rel="prev">
+            <span class="pager-kicker"><span aria-hidden="true">←</span> PREV / 上一件</span>
+            <strong>社媒封面生成</strong>
+          </a>
+          <a class="pager-link pager-next" href="/palette" rel="next">
+            <span class="pager-kicker">NEXT / 下一件 <span aria-hidden="true">→</span></span>
+            <strong>配色方案生成</strong>
+          </a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/" aria-label="BOX.WZ.ORG 首页">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true">
+                      <rect class="px-acid" x="8" y="0" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="2" width="8" height="1"></rect>
+                      <rect class="px-paper" x="3" y="3" width="1" height="1"></rect>
+                      <rect class="px-acid" x="4" y="3" width="8" height="1"></rect>
+                      <rect class="px-paper" x="12" y="3" width="1" height="1"></rect>
+                      <rect class="px-acid" x="2" y="4" width="1" height="1"></rect>
+                      <rect class="px-acid" x="13" y="4" width="1" height="1"></rect>
+                      <rect class="px-acid" x="5" y="5" width="1" height="1"></rect>
+                      <rect class="px-acid" x="10" y="5" width="1" height="1"></rect>
+                      <rect class="px-paper" x="2" y="6" width="12" height="1"></rect>
+                      <rect class="px-acid" x="3" y="7" width="10" height="1"></rect>
+                      <rect class="px-acid" x="3" y="8" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="8" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="8" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="8" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="8" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="9" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="9" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="9" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="9" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="9" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="10" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="10" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="10" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="10" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="10" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="11" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="11" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="11" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="11" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="11" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="12" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="12" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="12" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="12" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="12" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="13" width="10" height="1"></rect>
+                      <rect class="px-acid" x="4" y="14" width="2" height="1"></rect>
+                      <rect class="px-acid" x="10" y="14" width="2" height="1"></rect>
+                    </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name"><span class="brand-box">BOX</span><span class="brand-domain">.wz.org</span></span>
+          <span class="brand-sub"><span class="brand-sub-px" aria-hidden="true"></span>WZ TOOLBOX</span>
+        </span>
+      </a>
+          <p>一只装着小工具的盒子。轻量、克制、打开即用。<br>部分查询由浏览器直连公开接口；域名 WHOIS / 参考价经本站代理转发，不写入数据库。</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>EXPLORE</h4>
+          <a href="/#boxes">按盒子浏览</a>
+          <a href="/tools">全部工具索引（332）</a>
+          <a href="/#why">为什么是盒子</a>
+          <a href="/about">关于我们</a>
+          <a href="/contact">联系我们 / 反馈</a>
+          <a href="/support">赞赏<span class="heart-acid" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M11.645 20.91l-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" fill="currentColor"></path></svg></span> · Buy Me a Coffee</a>
+        </div>
+
+        <div class="footer-col footer-col-boxes">
+          <h4>THE BOXES</h4>
+          <a href="/box/net" data-box-link="net">Net Box · 网络盒</a>
+          <a href="/box/ai" data-box-link="ai">AI Box · 智能盒</a>
+          <a href="/box/dev" data-box-link="dev">Dev Box · 开发盒</a>
+          <a href="/box/doc" data-box-link="doc">Doc Box · 文档盒</a>
+          <a href="/box/daily" data-box-link="daily">Daily Box · 日常盒</a>
+          <a href="/box/text" data-box-link="text">Text Box · 文本盒</a>
+          <a href="/box/convert" data-box-link="convert">Convert Box · 转换盒</a>
+          <a href="/box/calc" data-box-link="calc">Calc Box · 计算盒</a>
+          <a href="/box/web" data-box-link="web">Web Box · 站长盒</a>
+          <a href="/box/safe" data-box-link="safe">Safe Box · 安全盒</a>
+          <a href="/box/design" data-box-link="design">Design Box · 设计盒</a>
+          <a href="/box/ref" data-box-link="ref">Ref Box · 速查盒</a>
+          <a href="/box/fun" data-box-link="fun">Fun Box · 趣味盒</a>
+          <a href="/box/media" data-box-link="media">Media Box · 影音盒</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>THE BOX</h4>
+          <span>v4.0.5 / 2026</span>
+          <span>332 件工具 · 14 只盒子</span>
+          <span>免登录 · 本地优先</span>
+          <a href="/backup">本地数据备份 / 迁移</a>
+          <span>联系 · <a class="footer-mail" href="mailto:hello@box.wz.org">hello@box.wz.org</a></span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">
+          <span>© 2026 BOX.WZ.ORG · WZ 百宝箱</span>
+          <nav class="footer-legal" aria-label="关于与法律">
+            <a href="/about">关于我们</a>
+            <a href="/privacy">隐私政策</a>
+            <a href="/terms">服务条款</a>
+            <a href="/contact">联系我们</a>
+            <a href="/support">赞赏<span class="heart-acid" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M11.645 20.91l-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" fill="currentColor"></path></svg></span></a>
+          </nav>
+        </div>
+        <span class="footer-pixel">OPEN. PICK. DONE.</span>
+        <a href="/#top">回到顶部 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Toast ===== -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/assets/js/catalog.js?v=4.0.5" defer></script>
+  <script src="/assets/js/toolkit.js?v=4.0.5" defer></script>
+  <script src="/assets/js/tools-design.js?v=4.0.5" defer></script>
+  <script src="/assets/js/app.js?v=4.0.5" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;afe1563f7b87461d8d21b3ae83fabe9b&quot;,&quot;r&quot;:1,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cmdk" id="cmdk" hidden>
+      <div class="cmdk-backdrop" data-cmdk-close=""></div>
+      <div class="cmdk-dialog" role="dialog" aria-modal="true" aria-labelledby="cmdkLabel">
+        <div class="cmdk-bar">
+          <span class="cmdk-mark" aria-hidden="true"><svg class="pixel-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect x="4" y="1" width="8" height="1" fill="#111111"></rect><rect x="2" y="2" width="2" height="1" fill="#111111"></rect><rect x="12" y="2" width="2" height="1" fill="#111111"></rect><rect x="2" y="3" width="1" height="1" fill="#111111"></rect><rect x="13" y="3" width="1" height="1" fill="#111111"></rect><rect x="1" y="4" width="1" height="1" fill="#111111"></rect><rect x="6" y="4" width="1" height="1" fill="#111111"></rect><rect x="9" y="4" width="1" height="1" fill="#111111"></rect><rect x="14" y="4" width="1" height="1" fill="#111111"></rect><rect x="1" y="5" width="1" height="1" fill="#111111"></rect><rect x="6" y="5" width="1" height="1" fill="#111111"></rect><rect x="9" y="5" width="1" height="1" fill="#111111"></rect><rect x="14" y="5" width="1" height="1" fill="#111111"></rect><rect x="1" y="6" width="1" height="1" fill="#111111"></rect><rect x="6" y="6" width="1" height="1" fill="#111111"></rect><rect x="9" y="6" width="1" height="1" fill="#111111"></rect><rect x="14" y="6" width="1" height="1" fill="#111111"></rect><rect x="1" y="7" width="1" height="1" fill="#111111"></rect><rect x="14" y="7" width="1" height="1" fill="#111111"></rect><rect x="1" y="8" width="1" height="1" fill="#111111"></rect><rect x="4" y="8" width="2" height="1" fill="#D4FF33"></rect><rect x="10" y="8" width="2" height="1" fill="#D4FF33"></rect><rect x="14" y="8" width="1" height="1" fill="#111111"></rect><rect x="1" y="9" width="1" height="1" fill="#111111"></rect><rect x="4" y="9" width="2" height="1" fill="#D4FF33"></rect><rect x="10" y="9" width="2" height="1" fill="#D4FF33"></rect><rect x="14" y="9" width="1" height="1" fill="#111111"></rect><rect x="1" y="10" width="1" height="1" fill="#111111"></rect><rect x="14" y="10" width="1" height="1" fill="#111111"></rect><rect x="1" y="11" width="1" height="1" fill="#111111"></rect><rect x="6" y="11" width="4" height="1" fill="#111111"></rect><rect x="14" y="11" width="1" height="1" fill="#111111"></rect><rect x="2" y="12" width="1" height="1" fill="#111111"></rect><rect x="6" y="12" width="4" height="1" fill="#111111"></rect><rect x="13" y="12" width="1" height="1" fill="#111111"></rect><rect x="2" y="13" width="2" height="1" fill="#111111"></rect><rect x="12" y="13" width="2" height="1" fill="#111111"></rect><rect x="4" y="14" width="8" height="1" fill="#111111"></rect></svg></span>
+          <label class="sr-only" id="cmdkLabel" for="cmdkInput">全局搜索工具</label>
+          <input class="cmdk-input" id="cmdkInput" type="text" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="搜索 332 件工具：名称、拼音、首字母或别名…" role="combobox" aria-expanded="true" aria-controls="cmdkList" aria-autocomplete="list" aria-activedescendant="">
+          <button class="cmdk-close" id="cmdkClose" type="button" aria-label="关闭命令面板"><span>ESC</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 3.5 9 9M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path></svg></button>
+        </div>
+        <div class="cmdk-meta">
+          <span id="cmdkHint">输入工具名、拼音、首字母或别名</span>
+          <span id="cmdkCount">332 TOOLS IN THE BOX</span>
+        </div>
+        <div class="cmdk-list" id="cmdkList" role="listbox" aria-label="工具搜索结果"></div>
+        <div class="cmdk-foot">
+          <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+          <span><kbd>↵</kbd> 打开</span>
+          <span><kbd>ESC</kbd> 关闭</span>
+          <span class="cmdk-foot-brand">BOX.WZ.ORG / COMMAND</span>
+        </div>
+      </div></div></body></html>

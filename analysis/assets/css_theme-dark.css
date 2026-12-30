@@ -1,0 +1,264 @@
+
+```
+/* ==========================================================================
+   BOX.WZ.ORG — Dark theme overrides (v4.0.0)
+   Loaded after styles.css and page-specific stylesheets.
+   Light mode is untouched; tokens + overrides only apply when
+   html[data-theme="dark"] (resolved by /assets/js/theme-init.js + app.js).
+   ========================================================================== */
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0B0D09;
+  --paper: #11140F;
+  --white: #181C14;
+  --ink: #EDF2E5;
+  --ink-2: #F6FAF0;
+  --muted: #9BA392;
+  --muted-2: #737B6B;
+  --line: #2D3228;
+  --line-soft: #23271F;
+  --line-strong: #E9EEDD;
+  --acid: #D4FF33;
+  --acid-hover: #DEFF55;
+  --acid-wash: rgba(212, 255, 51, 0.16);
+  --acid-ink: #111111;
+  --text-soft: #C9D0BE;
+  --text-faint: #939B89;
+  --ok-text: #7FD98F;
+  --info-text: #8CB8F2;
+  --warn-text: #F0BE62;
+  --err-text: #FF8178;
+  --dot-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Ccircle cx='1.5' cy='1.5' r='1.1' fill='%232A3024'/%3E%3C/svg%3E");
+}
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) {
+  color-scheme: dark;
+  --bg: #0B0D09;
+  --paper: #11140F;
+  --white: #181C14;
+  --ink: #EDF2E5;
+  --ink-2: #F6FAF0;
+  --muted: #9BA392;
+  --muted-2: #737B6B;
+  --line: #2D3228;
+  --line-soft: #23271F;
+  --line-strong: #E9EEDD;
+  --acid: #D4FF33;
+  --acid-hover: #DEFF55;
+  --acid-wash: rgba(212, 255, 51, 0.16);
+  --acid-ink: #111111;
+  --text-soft: #C9D0BE;
+  --text-faint: #939B89;
+  --ok-text: #7FD98F;
+  --info-text: #8CB8F2;
+  --warn-text: #F0BE62;
+  --err-text: #FF8178;
+  --dot-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Ccircle cx='1.5' cy='1.5' r='1.1' fill='%232A3024'/%3E%3C/svg%3E");
+  }
+}
+
+/* ---------- Brand logo stays: acid-green tile + black pixel box / black tile + acid box ---------- */
+html[data-theme="dark"] .logo-mark { background: var(--acid); border-color: #111111; }
+html[data-theme="dark"] .brand:hover .logo-mark { background: #111111; border-color: var(--acid); }
+html[data-theme="dark"] .logo-mark .px-acid,
+html[data-theme="dark"] .logo-mark .px-paper { fill: #111111; }
+html[data-theme="dark"] .brand:hover .logo-mark .px-acid,
+html[data-theme="dark"] .brand:hover .logo-mark .px-paper { fill: var(--acid); }
+
+/* ---------- Pixel-art icons use fixed #111/#D4FF33 fills: keep their tiles light so every glyph stays legible ---------- */
+html[data-theme="dark"] :is(.box-icon, .about-box-icon, .sr-icon, .tool-hero-icon, .tool-art-tile, .dir-icon, .cmdk-mark, .cmdk-item-icon) {
+  background: #F4F5F3;
+  border-color: #F4F5F3;
+}
+html[data-theme="dark"] .box-icon {
+  box-shadow: 0 0 0 1px rgba(212, 255, 51, .55);
+}
+html[data-theme="dark"] .box-rail-icon {
+  background: #F4F5F3;
+  border-radius: 4px;
+}
+html[data-theme="dark"] .cmdk-item.is-active .cmdk-item-icon {
+  background: var(--acid);
+  border-color: var(--acid);
+}
+html[data-theme="dark"] .tool-hero-icon {
+  box-shadow: 0 0 0 1px rgba(212, 255, 51, .45);
+}
+html[data-theme="dark"] .tool-art-tile {
+  background: #FBFCFA;
+  border-color: var(--acid);
+}
+
+/* ---------- Accent surfaces keep black ink for crisp contrast ---------- */
+html[data-theme="dark"] :is(.btn:hover, .btn-primary, .btn-primary:hover, .btn-dark:hover, .btn-ghost:hover, .pill:hover, .chip.is-active, .chip[aria-pressed="true"], .logo-mark, .brand-sub-px, .status-dot, .theme-toggle:hover, .pixel-blink, .hl, .search-go, .search-go:hover, .note-mark, .bar-dot, .art-foot .foot-sq, .hero-box-cta, .hero-box-pop-meta i, .tool-row:hover .tool-arrow, .tool-star:hover, .tool-star.is-on, .noscript-note, .why-glyph, .pixel-blink-dark, .btn-ghost-dark:hover, .cta-pixels span, .cta-pixels span:nth-child(3), .meta-pill-acid, .tool-art-spark, .related-card:hover .related-arrow, .alert-ok, .badge-acid, .empty-px i:nth-child(2), .stat-tile.is-main, .switch input:checked + .switch-track, .progress > i, .loading-px i:nth-child(2), .seg button.is-active, .ip-hero .badge.badge-acid, .ip-hero .btn:hover, .speed-metric.is-primary, .chat-config summary .cfg-state.is-ready),
+:is(.note-item.is-active, .unit-result, .unit-arrow-btn:hover, .ts-live .btn:hover, .error-px i:nth-child(2), .btn-outline:hover, .check-line.is-ok .check-icon, .field-label .is-over, .drop-icon, .guide-step-no, .bar > i, .diff-line.is-add .diff-sign, .promptlib-item.is-active, .regex-mark, .todo-check input:checked + .todo-box, .prio-high, .bb-result.is-win .bb-result-rank, .coin-face, .coin-chip.is-head, .picker-win.is-main, .sleep-card.is-best, .bmi-cat.cat-ok, .prog > i, .compound-gain, .og-tw-avatar, .chmod-cell:has(input:checked), .pw-meter > i, .pw-meter > i.is-strong, .totp-bar > i, .contrast-level.is-ok, .contrast-check.is-ok > span, .contrast-check.is-ok em, .aspect-box, .ascii-char, .radius-preview, .cal-cell.is-selected, .breath-circle[data-state="in"], .habit-cell.is-done, .ans-cover-emblem, .ans-left-mark, .ans-answer-rule, .ans-ribbon, .ans-h-item:hover, .wheel-hub, .wheel-hub:hover),
+:is(.wheel-result.is-win, .muyu-plus, .muyu-btn.is-hit, .muyu-btn:active, .al-mark, .al-swatch, .rx-pad[data-state="go"], .ty-ch.is-cur, .lb-cell.is-now, .lb-dot.is-now, .tg-lamp.is-on .tg-lamp-core, .tg-key:hover, .tg-key:active, .cb-no, .bb-spark-1, #bbFav.is-active, #bbFav[aria-pressed="true"], .bb-h-item:hover, .rps-hand.is-locked, .rps-vs, .rps-turn.is-p2, .rps-turn.is-done .rps-turn-dot, .rps-verdict.is-win, .rps-verdict[data-result="win"], .rps-choice:hover, .rps-h-item.is-win, .mem-card.is-matched .mem-back, .dpad-btn:hover, .dpad-btn:active, .g2048-cell[data-val="8"], .g2048-cell[data-val="16"], .g2048-cell[data-val="512"], .km-item:hover, .cmd-trigger:hover, .search-hint-dot, .pin-star-mark, .pin-dot-mark, .pin-tool:hover, .pin-fav .pin-tool-px, .tool-pin-toggle:hover, .tool-pin-toggle.is-on, .cmdk-close:hover),
+:is(.cmdk-item.is-active .cmdk-item-icon, .cmdk-badge-fav, .cmdk-empty-mark, .text-link:hover, .tool-share-btn:hover, .dir-tool:hover .dir-tool-arrow, .error-tool:hover .error-tool-arrow, .info-art-tags span:first-child, .info-next-card:hover .info-next-arrow, .box-rail-px, .box-rail-all:hover, .box-more[open] .box-more-plus, .dir-alpha-btn:hover, .dir-clear-btn, .box-rail-pill.is-active:hover, .v27-icon-btn:hover, .v27-el:hover, .v27-el.is-selected, .v27-el-symbol, .v27-tag-acid, .v27-bubble.is-user, .btn-secondary:hover, .em-btn:hover, .v29-check-list li.is-pass .v29-state, .v29-badge.is-on, .v29-lunar-lu, .v29-fest, .v29-progress > i, .box-desc-link:hover, .dir-box-link:hover, .chip.is-playing, .piano-now-dot, .piano-brand i, .iw-drop-ico, .iw-empty-px, .ic-empty-px, .bc-verdict.is-ok, .bip-status.is-ok, .eta-bar i, .cg-ops button:hover:not(:disabled), .fl-preset.is-active, .cx-tab.is-active, .contact-copy-btn, .contact-copy-btn:hover, .cf-label .cf-req),
+:is(.cf-topic input:checked + span, .cf-success-icon, .cap-bar-track i, .support-qr-tag, .support-point:first-child .support-point-no, .v39-timing-track i, .v39-badge.is-acid, .v39-install-icon, .dnsw-ip-link:hover, .dnsw-type-chip:hover, .dnsw-chip:hover, .dnsw-pill-acid, .dnsw-badges .dnsw-pill.dnsw-pill-acid, .dnsw-act:hover, .dnsw-btn-mini:hover, .dnsw-copy-mini:hover, .dnsw-type-badge, .dnsw-badge-acid, .dnsw-prop-banner.ok, .dnsw-prop-status.is-ok, .dnsw-chain-node.is-start, .dnsw-chain-ip:hover, .dnsw-secure-step.is-ok, .dnsw-verdict.ok, .dnsw-ext.ok .dnsw-ext-tag, .dnsw-ext-link:hover, .ipw-chip:hover, .ipw-chip.is-active, .ipw-me-status.is-ok .ipw-dot, .ipw-btn-mini:hover, .ipw-stack-tag.on, .ipw-pill-acid, .ipw-badges .ipw-pill.acid, .ipw-act:hover, .ipw-ipchip.is-active, .ipw-asn-btn:hover, .ipw-flag-fb, .ipw-dot-target, .ipw-purity-score, .ipw-hb-track i, .ipw-clock-target, .ipw-dns-chip.is-active, .ipw-verdict.ok) {
+  --ink: #111111;
+  --ink-2: #111111;
+  --muted: #2F3527;
+  --muted-2: #3D4433;
+  --line-strong: #111111;
+  --text-soft: #242A1F;
+  --text-faint: #363D2C;
+}
+
+/* ---------- Elements that intentionally use the "ink" fill stay dark ---------- */
+html[data-theme="dark"] :is(.skip-link, .btn-dark, .pill-px, .chip-dark.is-active, .brand:hover .logo-mark, .eyebrow-tag, .hero-box-tip, .hero-box-cta i, .kicker-num, .filter-pill.is-active, .why-card-dark, .why-card-dark .why-glyph-acid, .cta-box, .cta-pixels span:nth-child(2), .tool-url, .tool-art-spark-3, .badge-solid, .empty-px i, .loading-px i, .toast, .ip-hero, .msg.user .msg-bubble, .ts-live, .error-px i, .check-line.is-warn .check-icon, .hex-byte.is-sign, .diff-line.is-del .diff-sign),
+:is(.coin-face.is-tail, .coin-chip.is-tail, .bmi-cat.cat-bad, .bmi-marker, .compound-inv, .pw-meter > i.is-weak, .totp-bar > i.is-low, .contrast-level.is-bad, .contrast-check.is-bad > span, .contrast-check.is-bad em, .cal-today-dot, .muyu-combo-meter i, .al-bad .al-mark, .al-dot, .rx-pad[data-state="result"], .ty-ch.is-bad, .lb-cell.is-passed, .lb-dot.is-passed, .tg-lamp-hood, .tg-lamp-stem, .bb-lid, .bb-body i, .bb-spark, .bb-spark-2, .rps-turn-dot, .rps-verdict.is-lose, .rps-verdict[data-result="lose"]),
+:is(.rps-h-item.is-lose, .mem-card, .mem-front, .g2048-board, .g2048-cell[data-val="32"], .g2048-cell[data-val="64"], .g2048-cell[data-val="1024"], .g2048-cell[data-val="2048"], .g2048-cell[data-val="4096"], .g2048-cell[data-val="8192"], .pin-tool-px, .pin-remove:hover, .cmdk-badge-recent, .info-art-logo, .info-callout-tag, .box-rail-all, .dir-alpha-btn.is-active, .dir-clear-btn:hover, .box-rail-pill.is-active, .v27-pixel-grid i.is-on, .piano-case, .iw-file-badge, .contact-mail-card, .tl-row-del:hover),
+:is(.tl-item-del:hover, .support-qr-card, .support-note-card, .v39-track-no, .v39-video-wrap, .v39-video-wrap video, .v39-video-wrap canvas, .cc-brand i, .dnsw-type-chip.is-active, .dnsw-px i, .dnsw-hero-panel, .dnsw-badge-warn, .dnsw-prop-banner.bad, .dnsw-prop-status.is-bad, .dnsw-verdict.bad, .ipw-me-status.is-busy .ipw-dot, .ipw-me-status.is-bad .ipw-dot, .ipw-hero-panel, .ipw-pill-dark, .ipw-sec-no, .ipw-map-tag, .ipw-dot-me, .ipw-bar i, .ipw-verdict.bad) {
+  --ink: #111111;
+  --ink-2: #111111;
+  --white: #FFFFFF;
+  --paper: #FBFCFA;
+}
+
+/* ---------- Large dark feature panels keep the exact light-mode dark-card look ---------- */
+html[data-theme="dark"] :is(.why-card-dark, .cta-box, .dnsw-hero-panel, .ipw-hero-panel, .ip-hero, .contact-mail-card, .support-qr-card, .support-note-card) {
+  --bg: #F4F5F3;
+  --paper: #FBFCFA;
+  --white: #FFFFFF;
+  --ink: #111111;
+  --ink-2: #1A1A1A;
+  --muted: #656B61;
+  --muted-2: #8A9085;
+  --line: #D4D4D4;
+  --line-soft: #DDE1D8;
+  --line-strong: #1A1A1A;
+  --acid: #D4FF33;
+  --acid-hover: #C8F92E;
+  --acid-wash: rgba(212, 255, 51, 0.22);
+  --acid-ink: #111111;
+  --text-soft: #3A4036;
+  --text-faint: #62695D;
+}
+
+/* ---------- Paper / export / game objects stay light so they remain legible & scannable ---------- */
+html[data-theme="dark"] :is(.li-doc, .ans-book, .qr-canvas, .tl-board, .sc-stage-shell, .pr-stage, .hp-stage, .v27-handwriting, .v27-stage-dark, .v27-led-stage, .bb-result.is-grand, .bb-chip, .bb-chip.is-red, .bb-prize.is-hit, .bb-prize-zhuang.is-hit, .piano-case) {
+  --bg: #F4F5F3;
+  --paper: #FBFCFA;
+  --white: #FFFFFF;
+  --ink: #111111;
+  --ink-2: #1A1A1A;
+  --muted: #656B61;
+  --muted-2: #8A9085;
+  --line: #D4D4D4;
+  --line-soft: #DDE1D8;
+  --line-strong: #1A1A1A;
+  --acid: #D4FF33;
+  --acid-hover: #C8F92E;
+  --acid-wash: rgba(212, 255, 51, 0.22);
+  --acid-ink: #111111;
+  --text-soft: #3A4036;
+  --text-faint: #62695D;
+}
+html[data-theme="dark"] .qr-canvas { background: #FFFFFF; }
+
+/* ---------- Form controls ---------- */
+html[data-theme="dark"] .select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%23EDF2E5' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+html[data-theme="dark"] .input[type="date"],
+html[data-theme="dark"] .input[type="time"],
+html[data-theme="dark"] .input[type="datetime-local"] { color-scheme: dark; }
+html[data-theme="dark"] .input::placeholder,
+html[data-theme="dark"] .textarea::placeholder,
+html[data-theme="dark"] .search-input::placeholder { color: var(--text-faint); }
+html[data-theme="dark"] ::selection { background: var(--acid); color: #111111; }
+
+/* ---------- Header / navigation ---------- */
+html[data-theme="dark"] .site-header { background-color: rgba(11, 13, 9, 0.94); backdrop-filter: blur(10px); }
+html[data-theme="dark"] .main-nav a:hover { color: var(--ink); }
+html[data-theme="dark"] .box-rail-all,
+html[data-theme="dark"] .box-rail-pill.is-active { border-color: var(--line-strong); }
+html[data-theme="dark"] .dir-alpha-btn.is-active,
+html[data-theme="dark"] .filter-pill.is-active { border-color: var(--line-strong); }
+
+/* ---------- Home / cards ---------- */
+html[data-theme="dark"] .box-card,
+html[data-theme="dark"] .why-card,
+html[data-theme="dark"] .tool-card,
+html[data-theme="dark"] .dir-tool { border-color: var(--line); }
+html[data-theme="dark"] .box-card:hover { border-color: var(--ink); }
+html[data-theme="dark"] .hero-box-scene { filter: drop-shadow(0 12px 26px rgba(0, 0, 0, .5)); }
+
+/* ---------- Markdown preview & prose ---------- */
+html[data-theme="dark"] .md-preview blockquote { background: var(--bg); color: var(--text-soft); }
+html[data-theme="dark"] .md-preview th { background: var(--bg); }
+
+/* ---------- v3.9 components ---------- */
+html[data-theme="dark"] .v39-drop.is-over,
+html[data-theme="dark"] .v39-drop.is-dragover { border-color: var(--acid); background: var(--acid-wash); color: var(--ink); }
+html[data-theme="dark"] .v39-callout { background: var(--paper); color: var(--text-soft); }
+html[data-theme="dark"] .v39-finding { border-left-color: var(--line-strong); }
+html[data-theme="dark"] .v39-finding.is-ok,
+html[data-theme="dark"] .v39-finding.is-pass { background: rgba(78, 154, 69, .16); border-left-color: #63BF72; }
+html[data-theme="dark"] .v39-finding.is-warn,
+html[data-theme="dark"] .v39-finding.is-medium { background: rgba(211, 154, 44, .16); border-left-color: #E0AC4F; }
+html[data-theme="dark"] .v39-finding.is-error,
+html[data-theme="dark"] .v39-finding.is-high { background: rgba(201, 80, 66, .18); border-left-color: #E4786C; }
+html[data-theme="dark"] .v39-finding.is-info,
+html[data-theme="dark"] .v39-finding.is-low { background: rgba(78, 134, 198, .18); border-left-color: #76A4DD; }
+html[data-theme="dark"] .v39-timing-track,
+html[data-theme="dark"] .v39-wf-track { background: var(--line-soft); }
+html[data-theme="dark"] .v39-install-icon { border-color: #111111; }
+html[data-theme="dark"] .v39-swatches span { border-color: rgba(255, 255, 255, .22); }
+html[data-theme="dark"] .cc-swatch { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .06); }
+html[data-theme="dark"] .cc-tile { box-shadow: 2px 2px 0 var(--ink); }
+html[data-theme="dark"] .cc-tile.cc-tile-idle { box-shadow: none; border-color: var(--line); }
+
+/* ---------- DNS workbench ---------- */
+html[data-theme="dark"] .dnsw-rec:hover { background: var(--paper); }
+html[data-theme="dark"] .dnsw-prop-card.is-diff { background: var(--paper); }
+html[data-theme="dark"] .dnsw-hero-panel .dnsw-pill-ghost,
+html[data-theme="dark"] .dnsw-hero-panel .dnsw-badges .dnsw-pill { color: #D7DBD3; border-color: #4B5047; }
+
+/* ---------- IP workbench ---------- */
+html[data-theme="dark"] .ipw-map-shell canvas { background: #0F120D; }
+html[data-theme="dark"] .ipw-bar,
+html[data-theme="dark"] .ipw-skel { background: var(--line-soft); }
+html[data-theme="dark"] .ipw-verdict.muted .ipw-verdict-tag { background: var(--white); color: var(--ink); border-color: var(--line); }
+html[data-theme="dark"] .ipw-dns-meta .ipw-pill.warn,
+html[data-theme="dark"] .ipw-badges .ipw-pill.warn { background: var(--white); border-color: var(--line); color: var(--ink); }
+html[data-theme="dark"] .ipw-rtc-row.ok code { background: var(--acid-wash); color: var(--ink); }
+html[data-theme="dark"] .ipw-rtc-row.warn code { background: rgba(240, 190, 98, .16); color: var(--ink); }
+html[data-theme="dark"] .ipw-hero-panel .ipw-pill-ghost,
+html[data-theme="dark"] .ipw-hero-panel .ipw-badges .ipw-pill { color: var(--white); border-color: #4B5047; }
+html[data-theme="dark"] .ipw-pill-dark { color: var(--white); }
+
+/* ---------- Misc components with hard-coded light fills ---------- */
+html[data-theme="dark"] .tl-label-input { background: rgba(255, 255, 255, .82); color: #111; }
+html[data-theme="dark"] .tl-row-del { background: rgba(255, 255, 255, .85); color: #111; }
+html[data-theme="dark"] .cap-bar-track { background: #FFFFFF; }
+html[data-theme="dark"] .bc-verdict.is-bad,
+html[data-theme="dark"] .bip-status.is-bad { background: var(--paper); color: var(--ink); }
+html[data-theme="dark"] .cx-err { background: rgba(229, 72, 77, .16); color: #FF9A92; }
+html[data-theme="dark"] .fh-verdict.fh-ok { color: var(--ok-text); }
+html[data-theme="dark"] .fh-verdict.fh-bad { color: var(--err-text); }
+html[data-theme="dark"] .cf-field.is-invalid .cf-input,
+html[data-theme="dark"] .cf-field.is-invalid .cf-textarea { background: rgba(229, 72, 77, .12); }
+html[data-theme="dark"] .cf-status.is-error { background: rgba(229, 72, 77, .16); color: #FFB3AC; }
+html[data-theme="dark"] .cf-verify-hint.is-error { color: #FF9A92; }
+html[data-theme="dark"] .bb-prize.is-hit,
+html[data-theme="dark"] .bb-chip { background: #F5FFCF; color: #111; }
+html[data-theme="dark"] .bb-prize-zhuang.is-hit { background: #FFF1ED; color: #111; }
+html[data-theme="dark"] .bb-chip.is-red { background: #FFF5F1; color: #B3211C; }
+html[data-theme="dark"] .ans-cover-back,
+html[data-theme="dark"] .ans-pages,
+html[data-theme="dark"] .ans-sheet { color: #111; }
+html[data-theme="dark"] .v27-el span { color: var(--text-soft); }
+html[data-theme="dark"] .footer-pixel { color: var(--muted); }
+
+/* ---------- Smooth transition when toggling ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  html[data-theme] body,
+  html[data-theme] .site-header,
+  html[data-theme] .box-card,
+  html[data-theme] .why-card {
+    transition: background-color .22s ease, color .22s ease, border-color .22s ease;
+  }
+}
+```

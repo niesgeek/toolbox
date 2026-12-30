@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="system"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>IP 查询 · Net Box 在线工具 — BOX.WZ.ORG</title>
+  <meta name="description" content="IP 查询：IP 情报工作台：归属地、ASN、点阵地图、线路画像与 DNS 批量查询。多源公开接口兜底 · 直连优先，DoH / 归属地接口受阻时本站同源兜底。属于 BOX.WZ.ORG Net Box · 网络盒，浏览器直连公开接口，免登录即开即用。">
+  <meta name="keywords" content="免费在线IP 查询,IP 查询,IP Lookup,ip ipv4 ipv6 地址 查询 归属地 运营商 网络 whois 我的ip 纯净度 风险 点阵地图 asn 批量 webrtc dns spf dmarc ptr 我的网络 出口,BOX.WZ.ORG,WZ 百宝箱,在线工具">
+  <meta name="author" content="BOX.WZ.ORG">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="theme-color" content="#F4F5F3">
+  <meta name="color-scheme" content="light dark">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="agent:instructions" content="Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."><meta name="agent:endpoint" content="https://box.wz.org/.well-known/search?q={query}"><meta name="agent:method" content="GET"><meta name="agent:documentation" content="https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"><link rel="canonical" href="https://box.wz.org/ip">
+  <link rel="prev" href="https://box.wz.org/hdrcmp">
+  <link rel="next" href="https://box.wz.org/dns">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="BOX.WZ.ORG">
+  <meta property="og:title" content="IP 查询 · Net Box 在线工具 — BOX.WZ.ORG">
+  <meta property="og:description" content="IP 查询：IP 情报工作台：归属地、ASN、点阵地图、线路画像与 DNS 批量查询。多源公开接口兜底 · 直连优先，DoH / 归属地接口受阻时本站同源兜底。属于 BOX.WZ.ORG Net Box · 网络盒，浏览器直连公开接口，免登录即开即用。">
+  <meta property="og:url" content="https://box.wz.org/ip">
+  <meta property="og:image" content="https://box.wz.org/og.png">
+  <meta property="og:image:secure_url" content="https://box.wz.org/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BOX.WZ.ORG — WZ 百宝箱，332 件小工具装进 14 只盒子">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="IP 查询 · Net Box 在线工具 — BOX.WZ.ORG">
+  <meta name="twitter:description" content="IP 查询：IP 情报工作台：归属地、ASN、点阵地图、线路画像与 DNS 批量查询。多源公开接口兜底 · 直连优先，DoH / 归属地接口受阻时本站同源兜底。属于 BOX.WZ.ORG Net Box · 网络盒，浏览器直连公开接口，免登录即开即用。">
+  <meta name="twitter:image" content="https://box.wz.org/og.png">
+  <meta name="twitter:image:alt" content="BOX.WZ.ORG — WZ 百宝箱，332 件小工具装进 14 只盒子">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="preload" href="/assets/fonts/silkscreen-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="preload" href="/assets/fonts/silkscreen-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <script src="/assets/js/theme-init.js?v=4.0.5"></script>
+  <link rel="stylesheet" href="/assets/css/styles.css?v=4.0.5">
+
+  <link rel="stylesheet" href="/assets/css/ip-tool.css?v=4.0.5">
+  <link rel="stylesheet" href="/assets/css/theme-dark.css?v=4.0.5">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://box.wz.org/#website",
+      "url": "https://box.wz.org/",
+      "name": "BOX.WZ.ORG — WZ 百宝箱",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@id": "https://box.wz.org/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://box.wz.org/#organization",
+      "name": "BOX.WZ.ORG",
+      "url": "https://box.wz.org/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://box.wz.org/apple-touch-icon.png",
+        "width": 180,
+        "height": 180
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://box.wz.org/ip#webpage",
+      "url": "https://box.wz.org/ip",
+      "name": "IP 查询 · Net Box 在线工具 — BOX.WZ.ORG",
+      "description": "IP 查询：IP 情报工作台：归属地、ASN、点阵地图、线路画像与 DNS 批量查询。多源公开接口兜底 · 直连优先，DoH / 归属地接口受阻时本站同源兜底。属于 BOX.WZ.ORG Net Box · 网络盒，浏览器直连公开接口，免登录即开即用。",
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-26",
+      "isPartOf": {
+        "@id": "https://box.wz.org/#website"
+      },
+      "about": {
+        "@id": "https://box.wz.org/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://box.wz.org/ip#app"
+      },
+      "breadcrumb": {
+        "@id": "https://box.wz.org/ip#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://box.wz.org/og.png",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://box.wz.org/ip#app",
+      "name": "IP 查询 — BOX.WZ.ORG",
+      "url": "https://box.wz.org/ip",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "softwareVersion": "4.0.5",
+      "dateModified": "2026-12-26",
+      "isAccessibleForFree": true,
+      "inLanguage": "zh-CN",
+      "description": "IP 情报工作台：归属地、ASN、点阵地图、线路画像与 DNS 批量查询。多源公开接口兜底 · 直连优先，DoH / 归属地接口受阻时本站同源兜底。免登录、即开即用。",
+      "image": "https://box.wz.org/og.png",
+      "isPartOf": {
+        "@id": "https://box.wz.org/#website"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://box.wz.org/ip#webpage"
+      },
+      "author": {
+        "@id": "https://box.wz.org/#organization"
+      },
+      "publisher": {
+        "@id": "https://box.wz.org/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CNY"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://box.wz.org/ip#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://box.wz.org/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Net Box · 网络盒",
+          "item": "https://box.wz.org/box/net"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "IP 查询",
+          "item": "https://box.wz.org/ip"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://box.wz.org/ip#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "使用「IP 查询」需要登录、注册或付费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。BOX.WZ.ORG 全站免登录、无注册墙、无使用次数限制，IP 查询打开即用；它属于 Net Box（网络盒），是站内 332 件小工具中的一件。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我输入的数据会被上传或保存吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "该工具需要联网获取公开数据：多源公开接口兜底 · 直连优先，DoH / 归属地接口受阻时本站同源兜底。请求优先由浏览器直连对应公开接口；直连受阻时会经本站 Cloudflare Worker（/api/domain/*）同源兜底，不写入本站数据库；请不要输入敏感信息。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "「IP 查询」需要联网才能使用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "需要联网。IP 查询优先由浏览器直连公开接口，直连受阻时自动回退到本站同源 Worker 兜底；网络不可用时请稍后重试。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以在手机上使用「IP 查询」吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。页面采用响应式布局，在手机、平板与桌面浏览器中都能正常使用；涉及大段文本或表格的工具，建议横屏或使用桌面端获得更宽的视野。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Net Box 里还有哪些相关工具？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "同一只盒子里还有 DNS 检测、网络测速、UA 解析、CIDR 子网计算 等，共 20 件工具。可以打开 Net Box · 网络盒盒子主页 查看全部工具，或前往 全部工具索引 浏览站内全部 332 件工具。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body id="top" data-share-url="https://box.wz.org/ip">
+  <a class="skip-link" href="#toolRoot">跳到IP 查询</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="BOX.WZ.ORG 首页">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true">
+                      <rect class="px-acid" x="8" y="0" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="2" width="8" height="1"></rect>
+                      <rect class="px-paper" x="3" y="3" width="1" height="1"></rect>
+                      <rect class="px-acid" x="4" y="3" width="8" height="1"></rect>
+                      <rect class="px-paper" x="12" y="3" width="1" height="1"></rect>
+                      <rect class="px-acid" x="2" y="4" width="1" height="1"></rect>
+                      <rect class="px-acid" x="13" y="4" width="1" height="1"></rect>
+                      <rect class="px-acid" x="5" y="5" width="1" height="1"></rect>
+                      <rect class="px-acid" x="10" y="5" width="1" height="1"></rect>
+                      <rect class="px-paper" x="2" y="6" width="12" height="1"></rect>
+                      <rect class="px-acid" x="3" y="7" width="10" height="1"></rect>
+                      <rect class="px-acid" x="3" y="8" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="8" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="8" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="8" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="8" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="9" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="9" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="9" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="9" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="9" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="10" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="10" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="10" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="10" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="10" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="11" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="11" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="11" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="11" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="11" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="12" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="12" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="12" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="12" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="12" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="13" width="10" height="1"></rect>
+                      <rect class="px-acid" x="4" y="14" width="2" height="1"></rect>
+                      <rect class="px-acid" x="10" y="14" width="2" height="1"></rect>
+                    </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name"><span class="brand-box">BOX</span><span class="brand-domain">.wz.org</span></span>
+          <span class="brand-sub"><span class="brand-sub-px" aria-hidden="true"></span>WZ TOOLBOX</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a href="/#boxes">工具盒子</a>
+        <a href="/tools">全部工具</a>
+        <a href="/#why">为什么是盒子</a>
+        <a href="/about">关于盒子</a>
+        <a href="/contact">联系我们</a>
+      </nav>
+
+      <div class="header-actions"><button type="button" id="cmdTrigger" class="cmd-trigger" aria-label="打开全局搜索（Ctrl 或 Command + K）" title="全局搜索工具 · / 或 Ctrl/⌘ + K"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"></circle><path d="m10.2 10.2 3 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg><span class="cmd-trigger-text">搜索工具</span><kbd class="cmd-trigger-kbd">Ctrl K</kbd></button>
+        <button type="button" id="themeToggle" class="theme-toggle" aria-label="外观主题：跟随系统（点击切换为浅色）" title="外观主题：跟随系统 · 点击切换（跟随系统 / 浅色 / 深色）"><span class="theme-toggle-ico" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="8.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"></rect><path d="M5.5 13.5h5M8 11v2.5M4.5 5.2h7v3.2h-7z" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"></path></svg></span><span class="theme-toggle-label">AUTO</span></button><span class="header-status"><span class="status-dot" aria-hidden="true"></span>332 TOOLS ONLINE</span>
+        <a class="btn btn-primary btn-sm header-cta" href="/#boxes">
+          打开百宝箱
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v11M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="tool-page" id="toolPage" data-tool="ip" data-box="net">
+    <!-- ===== Tool hero ===== -->
+    <section class="tool-hero" aria-labelledby="toolTitle">
+      <div class="container">
+        <nav class="crumbs" aria-label="面包屑">
+          <a href="/">首页</a>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+          <a href="/box/net">Net Box · 网络盒</a>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+          <span aria-current="page">IP 查询</span>
+        </nav>
+
+        <div class="tool-hero-grid">
+          <div class="tool-hero-main">
+            <div class="tool-kicker"><span class="kicker-num">001</span><span>BOX_01 / NET BOX / IP LOOKUP</span></div>
+            <div class="tool-title-row">
+              <span class="tool-hero-icon" aria-hidden="true"><svg class="pixel-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect x="5" y="1" width="6" height="1" fill="#111111"></rect><rect x="3" y="2" width="2" height="1" fill="#111111"></rect><rect x="11" y="2" width="2" height="1" fill="#111111"></rect><rect x="2" y="3" width="1" height="1" fill="#111111"></rect><rect x="13" y="3" width="1" height="1" fill="#111111"></rect><rect x="1" y="4" width="1" height="1" fill="#111111"></rect><rect x="6" y="4" width="4" height="1" fill="#D4FF33"></rect><rect x="14" y="4" width="1" height="1" fill="#111111"></rect><rect x="1" y="5" width="1" height="1" fill="#111111"></rect><rect x="5" y="5" width="6" height="1" fill="#D4FF33"></rect><rect x="14" y="5" width="1" height="1" fill="#111111"></rect><rect x="0" y="6" width="1" height="1" fill="#111111"></rect><rect x="4" y="6" width="3" height="1" fill="#D4FF33"></rect><rect x="9" y="6" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="6" width="1" height="1" fill="#111111"></rect><rect x="0" y="7" width="1" height="1" fill="#111111"></rect><rect x="4" y="7" width="3" height="1" fill="#D4FF33"></rect><rect x="7" y="7" width="2" height="1" fill="#111111"></rect><rect x="9" y="7" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="7" width="1" height="1" fill="#111111"></rect><rect x="0" y="8" width="1" height="1" fill="#111111"></rect><rect x="4" y="8" width="3" height="1" fill="#D4FF33"></rect><rect x="7" y="8" width="2" height="1" fill="#111111"></rect><rect x="9" y="8" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="8" width="1" height="1" fill="#111111"></rect><rect x="0" y="9" width="1" height="1" fill="#111111"></rect><rect x="4" y="9" width="3" height="1" fill="#D4FF33"></rect><rect x="9" y="9" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="9" width="1" height="1" fill="#111111"></rect><rect x="0" y="10" width="1" height="1" fill="#111111"></rect><rect x="4" y="10" width="3" height="1" fill="#D4FF33"></rect><rect x="9" y="10" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="10" width="1" height="1" fill="#111111"></rect><rect x="1" y="11" width="1" height="1" fill="#111111"></rect><rect x="5" y="11" width="6" height="1" fill="#D4FF33"></rect><rect x="14" y="11" width="1" height="1" fill="#111111"></rect><rect x="1" y="12" width="1" height="1" fill="#111111"></rect><rect x="6" y="12" width="4" height="1" fill="#D4FF33"></rect><rect x="14" y="12" width="1" height="1" fill="#111111"></rect><rect x="2" y="13" width="1" height="1" fill="#111111"></rect><rect x="13" y="13" width="1" height="1" fill="#111111"></rect><rect x="3" y="14" width="2" height="1" fill="#111111"></rect><rect x="11" y="14" width="2" height="1" fill="#111111"></rect><rect x="5" y="15" width="6" height="1" fill="#111111"></rect></svg></span>
+              <h1 class="tool-h1" id="toolTitle">IP 查询</h1>
+            </div>
+            <p class="tool-lead">IP 情报工作台：归属地、ASN、点阵地图、线路画像与 DNS 批量查询。</p>
+            <div class="tool-meta">
+              <span class="tool-url" title="页面地址">BOX.WZ.ORG/ip</span>
+              <span class="meta-pill meta-pill-acid">免登录</span>
+              <span class="meta-pill">即开即用</span>
+              <span class="meta-pill">NET BOX · 01/20</span>
+            <button type="button" id="toolPinToggle" class="tool-pin-toggle" aria-pressed="false" aria-label="收藏 IP 查询" title="收藏到首页「我的常用」"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.9 12.55 6.98l5.65.82-4.09 3.98.97 5.62L10 14.71 4.92 17.4l.97-5.62L1.8 7.8l5.65-.82z"></path></svg><span>收藏</span></button><button type="button" id="toolShareBtn" class="tool-share-btn" aria-label="复制「IP 查询」的页面链接" title="复制工具链接"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="12" cy="3.4" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="4" cy="8" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="12" cy="12.6" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><path d="m5.8 7 4.4-2.5M5.9 9l4.4 2.5" fill="none" stroke="currentColor" stroke-width="1.5"></path></svg><span>分享</span></button></div>
+          </div>
+
+          <div class="tool-hero-art" aria-hidden="true">
+            <div class="tool-art-card">
+              <div class="tool-art-bar">
+                <span class="tool-art-bar-left"><span class="bar-dot"></span>FIG.02 / TOOL PAGE</span>
+                <span>NO. 01 / 20</span>
+              </div>
+              <div class="tool-art-body">
+                <span class="tool-art-index">01</span>
+                <span class="tool-art-tile"><svg class="pixel-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect x="5" y="1" width="6" height="1" fill="#111111"></rect><rect x="3" y="2" width="2" height="1" fill="#111111"></rect><rect x="11" y="2" width="2" height="1" fill="#111111"></rect><rect x="2" y="3" width="1" height="1" fill="#111111"></rect><rect x="13" y="3" width="1" height="1" fill="#111111"></rect><rect x="1" y="4" width="1" height="1" fill="#111111"></rect><rect x="6" y="4" width="4" height="1" fill="#D4FF33"></rect><rect x="14" y="4" width="1" height="1" fill="#111111"></rect><rect x="1" y="5" width="1" height="1" fill="#111111"></rect><rect x="5" y="5" width="6" height="1" fill="#D4FF33"></rect><rect x="14" y="5" width="1" height="1" fill="#111111"></rect><rect x="0" y="6" width="1" height="1" fill="#111111"></rect><rect x="4" y="6" width="3" height="1" fill="#D4FF33"></rect><rect x="9" y="6" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="6" width="1" height="1" fill="#111111"></rect><rect x="0" y="7" width="1" height="1" fill="#111111"></rect><rect x="4" y="7" width="3" height="1" fill="#D4FF33"></rect><rect x="7" y="7" width="2" height="1" fill="#111111"></rect><rect x="9" y="7" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="7" width="1" height="1" fill="#111111"></rect><rect x="0" y="8" width="1" height="1" fill="#111111"></rect><rect x="4" y="8" width="3" height="1" fill="#D4FF33"></rect><rect x="7" y="8" width="2" height="1" fill="#111111"></rect><rect x="9" y="8" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="8" width="1" height="1" fill="#111111"></rect><rect x="0" y="9" width="1" height="1" fill="#111111"></rect><rect x="4" y="9" width="3" height="1" fill="#D4FF33"></rect><rect x="9" y="9" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="9" width="1" height="1" fill="#111111"></rect><rect x="0" y="10" width="1" height="1" fill="#111111"></rect><rect x="4" y="10" width="3" height="1" fill="#D4FF33"></rect><rect x="9" y="10" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="10" width="1" height="1" fill="#111111"></rect><rect x="1" y="11" width="1" height="1" fill="#111111"></rect><rect x="5" y="11" width="6" height="1" fill="#D4FF33"></rect><rect x="14" y="11" width="1" height="1" fill="#111111"></rect><rect x="1" y="12" width="1" height="1" fill="#111111"></rect><rect x="6" y="12" width="4" height="1" fill="#D4FF33"></rect><rect x="14" y="12" width="1" height="1" fill="#111111"></rect><rect x="2" y="13" width="1" height="1" fill="#111111"></rect><rect x="13" y="13" width="1" height="1" fill="#111111"></rect><rect x="3" y="14" width="2" height="1" fill="#111111"></rect><rect x="11" y="14" width="2" height="1" fill="#111111"></rect><rect x="5" y="15" width="6" height="1" fill="#111111"></rect></svg></span>
+                <span class="tool-art-spark tool-art-spark-1"></span>
+                <span class="tool-art-spark tool-art-spark-2"></span>
+                <span class="tool-art-spark tool-art-spark-3"></span>
+              </div>
+              <div class="tool-art-foot"><span>BOX_01 / NET BOX</span><span>OPEN. USE. DONE.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Workspace ===== -->
+    <section class="tool-workspace" aria-label="IP 查询">
+      <div class="container-narrow">
+        <div class="tool-page-card">
+          <div class="tool-card-bar">
+            <span class="tool-card-label"><span class="status-dot" aria-hidden="true"></span>TOOL READY</span>
+            <span class="tool-card-note">多源公开接口兜底 · 直连优先，DoH / 归属地接口受阻时本站同源兜底</span>
+          </div>
+          <div class="tool-body" id="toolRoot">
+<div class="ipw" id="ipwApp">
+  <section class="ipw-panel ipw-query-panel" aria-label="查询地址">
+    <div class="ipw-panel-head">
+      <div>
+        <div class="ipw-kicker">ADDRESS RESOLVER / 01</div>
+        <h2 class="ipw-h2">查一个 IP，或者一个域名</h2>
+      </div>
+      <button class="btn btn-sm btn-ghost" type="button" id="ipwLocateBtn">定位我的 IP</button>
+    </div>
+    <form class="ipw-form" id="ipwForm" novalidate>
+      <div class="ipw-input-row">
+        <span class="ipw-input-glyph" aria-hidden="true">&gt;_</span>
+        <input class="ipw-input" id="ipwInput" name="q" type="text" placeholder="输入 IPv4 / IPv6 / 域名，如 8.8.8.8 或 cloudflare.com" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="输入 IPv4、IPv6 或域名">
+        <button class="btn btn-primary ipw-submit" type="submit" id="ipwSubmit">查询</button>
+      </div>
+    </form>
+    <div class="ipw-quick" aria-label="快速示例">
+      <span class="ipw-quick-label">试试</span>
+      <button type="button" class="ipw-chip" data-ipw-q="8.8.8.8">8.8.8.8</button>
+      <button type="button" class="ipw-chip" data-ipw-q="1.1.1.1">1.1.1.1</button>
+      <button type="button" class="ipw-chip" data-ipw-q="114.114.114.114">114.114.114.114</button>
+      <button type="button" class="ipw-chip" data-ipw-q="2001:4860:4860::8888">IPv6 示例</button>
+      <button type="button" class="ipw-chip" data-ipw-q="cloudflare.com">cloudflare.com</button>
+    </div>
+    <div class="ipw-history-row" id="ipwHistoryRow" hidden>
+      <span class="ipw-quick-label">最近</span>
+      <div class="ipw-history" id="ipwHistory"></div>
+      <button type="button" class="ipw-textbtn" id="ipwHistoryClear">清空</button>
+    </div>
+    <div class="ipw-error" id="ipwError" hidden role="alert"></div>
+    <div class="ipw-loading" id="ipwLoading" hidden><span class="loading-px" aria-hidden="true"><i></i><i></i><i></i></span><span id="ipwLoadingText">正在解析…</span></div>
+  </section>
+
+  <section class="ipw-result" id="ipwResult" aria-label="查询结果">
+    <div class="ipw-panel ipw-hero-panel">
+      <div class="ipw-hero-main">
+        <div class="ipw-hero-kicker">
+          <span class="ipw-kicker" id="ipwResultKicker">RESULT / 当前出口</span>
+          <span class="ipw-pill ipw-pill-acid" id="ipwSelfPill">当前出口</span>
+          <span class="ipw-pill ipw-pill-ghost" id="ipwDomainPill" hidden></span>
+        </div>
+        <div class="ipw-ip-line"><span id="ipwHeroFlag"><span class="ipw-flag-wrap"><img class="ipw-flag" src="/assets/flags/us.svg" width="26" height="18" alt="" loading="lazy"><span class="ipw-flag-fb" aria-hidden="true">US</span></span></span><div class="ipw-ip" id="ipwIp">2606:54c1:1:daa::4cf:74</div></div>
+        <div class="ipw-badges" id="ipwBadges"><span class="ipw-pill acid">IPv6</span><span class="ipw-pill">US</span><span class="ipw-pill">数据中心</span><span class="ipw-pill">上游标记 hosting</span></div>
+        <div class="ipw-domain-ips" id="ipwDomainIps" hidden></div>
+        <div class="ipw-hero-meta" id="ipwHeroMeta">美国 · California · South Santa Clara Valley · AS13335 · Cloudflare Inc</div>
+      </div>
+      <div class="ipw-hero-actions">
+        <button type="button" class="ipw-act" id="ipwCopyIp">复制 IP</button>
+        <button type="button" class="ipw-act" id="ipwCopySummary">复制摘要</button>
+        <button type="button" class="ipw-act" id="ipwCopyLink">复制链接</button>
+      </div>
+    </div>
+
+    <div class="ipw-panel ipw-res-only">
+      <div class="ipw-sec-head"><span class="ipw-sec-no">01</span><h3 class="ipw-h3">基础归属与网络</h3><span class="ipw-sec-note" id="ipwInfoSource">ipwho.is · 实时</span></div>
+      <div class="ipw-kv" id="ipwInfoGrid"><div class="ipw-kv-item"><span>国家 / 地区</span><div class="ipw-kv-v"><span class="ipw-flag-wrap"><img class="ipw-flag" src="/assets/flags/us.svg" width="26" height="18" alt="" loading="lazy"><span class="ipw-flag-fb" aria-hidden="true">US</span></span>美国 <small>US · United States</small></div></div><div class="ipw-kv-item"><span>省 / 州</span><div class="ipw-kv-v">California</div></div><div class="ipw-kv-item"><span>城市</span><div class="ipw-kv-v">South Santa Clara Valley</div></div><div class="ipw-kv-item"><span>大洲</span><div class="ipw-kv-v">North America · NA</div></div><div class="ipw-kv-item"><span>运营商（ISP）</span><div class="ipw-kv-v">Cloudflare Inc</div></div><div class="ipw-kv-item"><span>组织（Org）</span><div class="ipw-kv-v">Cloudflare Inc</div></div><div class="ipw-kv-item"><span>ASN</span><div class="ipw-kv-v"><button type="button" class="ipw-asn-btn" id="ipwAsnBtn" data-ipw-asn="AS13335">AS13335 · 查看档案 ↗</button></div></div><div class="ipw-kv-item"><span>时区</span><div class="ipw-kv-v">America/Los_Angeles <small>UTC-8</small></div></div><div class="ipw-kv-item"><span>连接域名</span><div class="ipw-kv-v">cloudflare.com</div></div><div class="ipw-kv-item"><span>邮编 / 区号</span><div class="ipw-kv-v">95032 · +1</div></div><div class="ipw-kv-item"><span>经纬度</span><div class="ipw-kv-v">37.2554, -121.9547 <button type="button" class="ipw-copy-mini" data-ipw-copy="37.2554, -121.9547">复制</button></div></div><div class="ipw-kv-item"><span>数据来源</span><div class="ipw-kv-v">ipwho.is</div></div></div>
+    </div>
+
+    <div class="ipw-grid-2 ipw-res-only">
+      <div class="ipw-panel ipw-map-panel">
+        <div class="ipw-sec-head"><span class="ipw-sec-no">02</span><h3 class="ipw-h3">地理落点</h3><span class="ipw-sec-note" id="ipwMapRead">移动指针读取经纬度</span></div>
+        <div class="ipw-map-shell" id="ipwMapShell">
+          <canvas id="ipwMap" aria-label="IP 地理落点示意地图" width="1904" height="360" style="height: 360px;"></canvas>
+          <span class="ipw-map-tag" id="ipwMapTag" style="left: 325.05519084639997px; top: 119.79512056871448px;">目标 · 美国</span>
+          <div class="ipw-map-empty" id="ipwMapEmpty" hidden>该地址没有可用的地理坐标</div>
+        </div>
+        <div class="ipw-map-legend">
+          <span><i class="ipw-dot ipw-dot-target"></i>查询目标</span>
+          <span><i class="ipw-dot ipw-dot-me"></i>我的位置</span>
+          <span id="ipwMapHint">点阵底图由本地国界数据绘制，点击地图可复制坐标</span>
+        </div>
+        <div class="ipw-map-stats" id="ipwMapStats"><span class="ipw-map-stat">距你<b>0.0 km</b></span><span class="ipw-map-stat">半球<b>北半球 · 西半球</b></span><span class="ipw-map-stat">坐标<b>37.255, -121.955</b></span><span class="ipw-map-stat">时差<b>-16 小时</b></span></div>
+      </div>
+
+      <div class="ipw-panel ipw-profile-panel">
+        <div class="ipw-sec-head"><span class="ipw-sec-no">03</span><h3 class="ipw-h3">线路画像</h3><span class="ipw-sec-note">规则估算 · 非实测</span></div>
+        <div class="ipw-purity">
+          <div class="ipw-purity-score">
+            <div><span class="ipw-purity-num" id="ipwPurityScore">27</span><span class="ipw-purity-den" id="ipwPurityDen">/ 100</span></div>
+            <div class="ipw-purity-grade" id="ipwPurityGrade">D 级 · 风险极高</div>
+          </div>
+          <div class="ipw-purity-main">
+            <div class="ipw-purity-type"><span class="ipw-pill outline-dark" id="ipwNetType">数据中心 · Datacenter</span><span class="ipw-purity-basis" id="ipwNetBasis">上游标记 hosting</span></div>
+            <div class="ipw-bars">
+              <div class="ipw-bar-row"><span>Type</span><div class="ipw-bar"><i id="ipwBarType" style="width: 22%;"></i></div><b id="ipwBarTypeN">22</b></div>
+              <div class="ipw-bar-row"><span>Anon</span><div class="ipw-bar"><i id="ipwBarAnon" style="width: 21%;"></i></div><b id="ipwBarAnonN">21</b></div>
+              <div class="ipw-bar-row"><span>Route</span><div class="ipw-bar"><i id="ipwBarRoute" style="width: 42%;"></i></div><b id="ipwBarRouteN">42</b></div>
+            </div>
+            <div class="ipw-humanbot"><span>人机流量比（估算）</span><div class="ipw-hb-track"><i id="ipwHbHuman" style="width: 21%;"></i></div><b id="ipwHbText">人类 21% · 机器人 79%</b></div>
+          </div>
+        </div>
+        <div class="ipw-risk" id="ipwRisk">
+          <div class="ipw-risk-head"><span class="ipw-kicker">RISK SIGNAL</span><b id="ipwRiskScore">22</b><span class="ipw-pill" id="ipwRiskBand">存在少量风险信号</span></div>
+          <ul class="ipw-signals" id="ipwSignals"><li class="">机房 / 云主机特征：上游标记 hosting</li></ul>
+        </div>
+        <p class="ipw-fine">纯净度 = round(0.40×Type + 0.35×Anon + 0.25×Route)，命中匿名 / 代理特征 −32，夹在 4–97；风险信号为 0–100 启发式评分。<strong>仅为规则估算，不是实测流量或风控结论。</strong></p>
+      </div>
+    </div>
+
+    <div class="ipw-grid-2 ipw-res-only">
+      <div class="ipw-panel">
+        <div class="ipw-sec-head"><span class="ipw-sec-no">04</span><h3 class="ipw-h3">地址技术信息</h3><span class="ipw-sec-note">本地换算 · 不联网</span></div>
+        <div class="ipw-tech" id="ipwTech"><div class="ipw-tech-item"><span>地址性质</span><div>IPv6 · 公网单播地址</div></div><div class="ipw-tech-item"><span>所在网段</span><div>2606:54c1:1:daa::/64 <button type="button" class="ipw-copy-mini" data-ipw-copy="2606:54c1:1:daa::/64">复制</button></div></div><div class="ipw-tech-item"><span>十进制整数</span><div>50543536634421357581979002856985788532 <button type="button" class="ipw-copy-mini" data-ipw-copy="50543536634421357581979002856985788532">复制</button></div></div><div class="ipw-tech-item"><span>完整展开</span><div>2606:54c1:0001:0daa:0000:0000:04cf:0074 <button type="button" class="ipw-copy-mini" data-ipw-copy="2606:54c1:0001:0daa:0000:0000:04cf:0074">复制</button></div></div><div class="ipw-tech-item wide"><span>反向 PTR 查询名</span><div>4.7.0.0.f.c.4.0.0.0.0.0.0.0.0.0.a.a.d.0.1.0.0.0.1.c.4.5.6.0.6.2.ip6.arpa <button type="button" class="ipw-copy-mini" data-ipw-copy="4.7.0.0.f.c.4.0.0.0.0.0.0.0.0.0.a.a.d.0.1.0.0.0.1.c.4.5.6.0.6.2.ip6.arpa">复制</button></div></div><div class="ipw-tech-item wide"><span>PTR 主机名（实时 DoH）</span><div id="ipwTechPtr">未配置 PTR 反向记录</div></div></div>
+      </div>
+      <div class="ipw-panel">
+        <div class="ipw-sec-head"><span class="ipw-sec-no">05</span><h3 class="ipw-h3">时区对照</h3><span class="ipw-sec-note" id="ipwTzNote">目标出口时区</span></div>
+        <div class="ipw-clocks">
+          <div class="ipw-clock"><span>你的当地</span><b id="ipwClockYou">09:37:58</b><small id="ipwClockYouZone">Asia/Shanghai · UTC+8</small></div>
+          <div class="ipw-clock ipw-clock-target"><span>目标当地</span><b id="ipwClockTarget">17:37:58</b><small id="ipwClockTargetZone">America/Los_Angeles · UTC-8</small></div>
+          <div class="ipw-clock"><span>UTC</span><b id="ipwClockUtc">01:37:58</b><small id="ipwClockUtcDate">12/30周三 · UTC</small></div>
+        </div>
+        <p class="ipw-fine" id="ipwTimeDiff">目标时间比你所在的浏览器时区慢 16 小时（UTC-8 vs UTC+8）。</p>
+      </div>
+    </div>
+
+    <div class="ipw-panel" id="ipwDnsPanel">
+      <div class="ipw-sec-head"><span class="ipw-sec-no">06</span><h3 class="ipw-h3">域名解析与邮件配置</h3><span class="ipw-sec-note" id="ipwDnsNote">输入域名时展开</span></div>
+      <div id="ipwDnsBody"><div class="ipw-empty-note"><strong>当前目标是 IP 地址</strong>在上方输入域名（例如 cloudflare.com），这里会展开 A / AAAA / CNAME / MX / TXT / NS / SOA / CAA，以及 SPF / DMARC / MX 邮件配置体检；域名解析出的多个 IP 也可以一键切换查看。</div></div>
+    </div>
+
+    <div class="ipw-panel" id="ipwAsnPanel" hidden>
+      <div class="ipw-sec-head"><span class="ipw-sec-no">07</span><h3 class="ipw-h3">ASN 档案</h3><span class="ipw-sec-note" id="ipwAsnNote">RIPEstat · 公开数据</span></div>
+      <div class="ipw-asn-body" id="ipwAsnBody"></div>
+    </div>
+  </section>
+
+  <section class="ipw-panel" id="ipwBatchPanel" aria-labelledby="ipwBatchTitle">
+    <div class="ipw-panel-head">
+      <div><div class="ipw-kicker">BULK LOOKUP / 08</div><h2 class="ipw-h2 ipw-h2-sm" id="ipwBatchTitle">批量查询</h2></div>
+      <span class="ipw-count" id="ipwBatchCount">0 / 20</span>
+    </div>
+    <textarea class="ipw-textarea" id="ipwBatchInput" rows="4" aria-label="批量输入 IP 或域名" placeholder="粘贴多个 IP 或域名，换行 / 逗号 / 空格分隔，最多 20 个
+例如：8.8.8.8, 1.1.1.1, cloudflare.com"></textarea>
+    <div class="ipw-btn-row">
+      <button type="button" class="btn btn-primary" id="ipwBatchRun">解析并查询</button>
+      <button type="button" class="btn btn-ghost" id="ipwBatchCsv" disabled>导出 CSV</button>
+      <button type="button" class="btn btn-ghost" id="ipwBatchClear">清空</button>
+      <span class="ipw-batch-status" id="ipwBatchStatus">最多 20 个 · 两路并发 · 逐个解析域名</span>
+    </div>
+    <div class="ipw-table-wrap" id="ipwBatchTableWrap" hidden>
+      <table class="ipw-table">
+        <thead><tr><th>#</th><th>目标</th><th>解析 IP</th><th>位置</th><th>ASN / 运营商</th><th>类型</th><th>状态</th></tr></thead>
+        <tbody id="ipwBatchBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="ipw-grid-2">
+    <section class="ipw-panel" aria-labelledby="ipwRtcTitle">
+      <div class="ipw-sec-head"><span class="ipw-sec-no">09</span><h3 class="ipw-h3" id="ipwRtcTitle">WebRTC 出口自查</h3><span class="ipw-sec-note">按需运行 · 本地探测</span></div>
+      <p class="ipw-p">挂代理或 VPN 时，WebRTC 有时会绕过代理暴露真实出口。只有点击按钮后才会向 Cloudflare 公开 STUN 发一次探测，结果只在本机展示、不回传本站。</p>
+      <div class="ipw-btn-row"><button type="button" class="btn btn-ghost" id="ipwRtcRun">开始检测</button><span class="ipw-batch-status" id="ipwRtcStatus">未运行</span></div>
+      <div class="ipw-rtc-result" id="ipwRtcResult" hidden></div>
+    </section>
+
+    <section class="ipw-panel" aria-labelledby="ipwSessionTitle">
+      <div class="ipw-sec-head"><span class="ipw-sec-no">10</span><h3 class="ipw-h3" id="ipwSessionTitle">本次会话与导出</h3><span class="ipw-sec-note">仅存本机 · 刷新清零</span></div>
+      <div class="ipw-stats">
+        <div class="ipw-stat"><span>QUERIES</span><b id="ipwStatQ">1</b></div>
+        <div class="ipw-stat"><span>IP 解析</span><b id="ipwStatIps">1</b></div>
+        <div class="ipw-stat"><span>IPv6 命中</span><b id="ipwStatV6">1</b></div>
+        <div class="ipw-stat"><span>平均耗时</span><b id="ipwStatMs">—</b></div>
+      </div>
+      <div class="ipw-btn-row">
+        <button type="button" class="btn btn-ghost btn-sm" id="ipwExportJson">复制 JSON</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="ipwDownloadJson">下载 JSON</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="ipwExportMd">复制 Markdown</button>
+      </div>
+      <p class="ipw-fine">最近查询只写入当前浏览器的 localStorage，可随时清空；页面不落库、不追踪。分享链接格式：<code>BOX.WZ.ORG/ip?q=目标</code>。</p>
+    </section>
+  </div>
+
+  <p class="ipw-footnote">数据来源：归属地多源兜底（ipwho.is → ipapi.co → ip.sb → GeoJS）；域名 / PTR 走公共 DoH（AliDNS → Google，失败时 Cloudflare）；ASN 档案来自 RIPEstat。城市级定位、纯净度与风险信号均为近似或规则估算，不代表精确位置、安全结论或实际流量。</p>
+</div></div>
+        </div>
+
+        <noscript>
+          <div class="noscript-note">
+            <strong>需要开启 JavaScript</strong>
+            <p>BOX.WZ.ORG 的工具运行在你的浏览器里，请启用 JavaScript 后刷新页面。</p>
+          </div>
+        </noscript>
+
+        <section class="tool-guide" id="guide" aria-labelledby="guideTitle">
+          <div class="guide-grid">
+            <div class="panel guide-panel">
+              <div class="section-kicker"><span class="kicker-num">?</span><span>HOW TO USE</span></div>
+              <h2 class="guide-title" id="guideTitle">三步用顺手</h2>
+              <ol class="guide-steps">
+            <li><span class="guide-step-no">01</span><span>粘贴域名、IP、URL 或 HTTP 头</span></li>
+            <li><span class="guide-step-no">02</span><span>选择查询类型或调整参数</span></li>
+            <li><span class="guide-step-no">03</span><span>复制结果或导出数据</span></li>
+              </ol>
+              <p class="guide-note"><strong>本工具说明：</strong>多源公开接口兜底 · 直连优先，DoH / 归属地接口受阻时本站同源兜底。</p>
+            </div>
+            <div class="panel guide-panel">
+              <div class="section-kicker"><span class="kicker-num">i</span><span>ABOUT THIS TOOL</span></div>
+              <h2 class="guide-title">关于「IP 查询」</h2>
+              <p class="guide-lead">IP 情报工作台：归属地、ASN、点阵地图、线路画像与 DNS 批量查询。<strong>IP 查询</strong>（IP Lookup）属于 BOX.WZ.ORG 的 Net Box · 网络盒，处理方式为「浏览器直连公开接口」。</p>
+              <p class="micro-label">使用提示</p>
+              <ul class="plain-list guide-tips">
+            <li>IP 查询与 DNS 工具优先直连公开 DoH（AliDNS / Google / Cloudflare），直连受阻时自动回退到本站同源 Worker 兜底</li>
+            <li>子网、IPv6、URL 与端口工具完全在本地运行</li>
+                <li>当前页面地址为 <code>BOX.WZ.ORG/ip</code>，可以收藏、复制链接或直接分享给同事。</li>
+                <li>想逛完整只盒子？打开 <a href="/box/net">Net Box · 网络盒 盒子主页</a>。</li>
+                <li>多源公开接口兜底 · 直连优先，DoH / 归属地接口受阻时本站同源兜底。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="panel faq-panel">
+            <div class="section-kicker"><span class="kicker-num">FAQ</span><span>COMMON QUESTIONS</span></div>
+            <h2 class="guide-title">常见问题</h2>
+            <div class="faq-list">
+          <details class="faq-item">
+            <summary>使用「IP 查询」需要登录、注册或付费吗？</summary>
+            <div class="faq-a">不需要。BOX.WZ.ORG 全站免登录、无注册墙、无使用次数限制，IP 查询打开即用；它属于 Net Box（网络盒），是站内 332 件小工具中的一件。</div>
+          </details>
+          <details class="faq-item">
+            <summary>我输入的数据会被上传或保存吗？</summary>
+            <div class="faq-a">该工具需要联网获取公开数据：多源公开接口兜底 · 直连优先，DoH / 归属地接口受阻时本站同源兜底。请求优先由浏览器直连对应公开接口；直连受阻时会经本站 Cloudflare Worker（/api/domain/*）同源兜底，不写入本站数据库；请不要输入敏感信息。</div>
+          </details>
+          <details class="faq-item">
+            <summary>「IP 查询」需要联网才能使用吗？</summary>
+            <div class="faq-a">需要联网。IP 查询优先由浏览器直连公开接口，直连受阻时自动回退到本站同源 Worker 兜底；网络不可用时请稍后重试。</div>
+          </details>
+          <details class="faq-item">
+            <summary>可以在手机上使用「IP 查询」吗？</summary>
+            <div class="faq-a">可以。页面采用响应式布局，在手机、平板与桌面浏览器中都能正常使用；涉及大段文本或表格的工具，建议横屏或使用桌面端获得更宽的视野。</div>
+          </details>
+          <details class="faq-item">
+            <summary>Net Box 里还有哪些相关工具？</summary>
+            <div class="faq-a">同一只盒子里还有 <a href="/dns">DNS 检测</a>、<a href="/speed">网络测速</a>、<a href="/ua">UA 解析</a>、<a href="/cidr">CIDR 子网计算</a> 等，共 20 件工具。可以打开 <a href="/box/net">Net Box · 网络盒盒子主页</a> 查看全部工具，或前往 <a href="/tools">全部工具索引</a> 浏览站内全部 332 件工具。</div>
+          </details>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ===== Related tools ===== -->
+    <section class="tool-related" aria-labelledby="relatedTitle">
+      <div class="container-narrow">
+        <div class="related-head">
+          <div>
+            <div class="section-kicker"><span class="kicker-num">↳</span><span>MORE IN NET BOX</span></div>
+            <h2 class="related-title" id="relatedTitle">同一只盒子里的其他工具</h2>
+          </div>
+          <div class="related-actions">
+            <a class="btn btn-ghost btn-sm" href="/box/net">进入 Net Box 盒子主页（20 件）</a>
+            <a class="btn btn-ghost btn-sm" href="/tools">全部 332 件工具索引</a>
+          </div>
+        </div>
+        <div class="related-grid">
+          <a class="related-card" href="/dns">
+            <span class="related-idx" aria-hidden="true">02</span>
+            <span class="related-copy"><strong>DNS 检测</strong><small>DNS 工作台：记录总览、3 家公共解析器传播比对、CNAME 解析链、NS / SOA、DNSSEC 与 SPF / DMARC / DKIM / MX 邮件体检</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/speed">
+            <span class="related-idx" aria-hidden="true">03</span>
+            <span class="related-copy"><strong>网络测速</strong><small>测一测当前线路的延迟、下载与上传速度</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/ua">
+            <span class="related-idx" aria-hidden="true">04</span>
+            <span class="related-copy"><strong>UA 解析</strong><small>一眼看懂当前浏览器、系统与设备</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/range2cidr">
+            <span class="related-idx" aria-hidden="true">18</span>
+            <span class="related-copy"><strong>IP 范围转 CIDR</strong><small>把 IPv4 起止地址范围合并为最简 CIDR 列表，也支持 CIDR 反查网络地址、广播地址、掩码与主机数</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/harview">
+            <span class="related-idx" aria-hidden="true">19</span>
+            <span class="related-copy"><strong>HAR 性能分析</strong><small>导入浏览器导出的 .har 文件，查看请求耗时瀑布图、状态码、响应头与慢请求排行</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/hdrcmp">
+            <span class="related-idx" aria-hidden="true">20</span>
+            <span class="related-copy"><strong>HTTP 响应头对比</strong><small>粘贴两组 HTTP 响应头，逐项高亮新增、缺失与值变化的字段，快速定位缓存与安全头差异</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+        </div>
+        <nav class="tool-pager" aria-label="同一只盒子内翻页">
+          <a class="pager-link pager-prev" href="/hdrcmp" rel="prev">
+            <span class="pager-kicker"><span aria-hidden="true">←</span> PREV / 上一件</span>
+            <strong>HTTP 响应头对比</strong>
+          </a>
+          <a class="pager-link pager-next" href="/dns" rel="next">
+            <span class="pager-kicker">NEXT / 下一件 <span aria-hidden="true">→</span></span>
+            <strong>DNS 检测</strong>
+          </a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/" aria-label="BOX.WZ.ORG 首页">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true">
+                      <rect class="px-acid" x="8" y="0" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="2" width="8" height="1"></rect>
+                      <rect class="px-paper" x="3" y="3" width="1" height="1"></rect>
+                      <rect class="px-acid" x="4" y="3" width="8" height="1"></rect>
+                      <rect class="px-paper" x="12" y="3" width="1" height="1"></rect>
+                      <rect class="px-acid" x="2" y="4" width="1" height="1"></rect>
+                      <rect class="px-acid" x="13" y="4" width="1" height="1"></rect>
+                      <rect class="px-acid" x="5" y="5" width="1" height="1"></rect>
+                      <rect class="px-acid" x="10" y="5" width="1" height="1"></rect>
+                      <rect class="px-paper" x="2" y="6" width="12" height="1"></rect>
+                      <rect class="px-acid" x="3" y="7" width="10" height="1"></rect>
+                      <rect class="px-acid" x="3" y="8" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="8" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="8" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="8" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="8" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="9" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="9" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="9" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="9" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="9" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="10" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="10" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="10" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="10" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="10" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="11" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="11" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="11" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="11" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="11" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="12" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="12" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="12" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="12" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="12" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="13" width="10" height="1"></rect>
+                      <rect class="px-acid" x="4" y="14" width="2" height="1"></rect>
+                      <rect class="px-acid" x="10" y="14" width="2" height="1"></rect>
+                    </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name"><span class="brand-box">BOX</span><span class="brand-domain">.wz.org</span></span>
+          <span class="brand-sub"><span class="brand-sub-px" aria-hidden="true"></span>WZ TOOLBOX</span>
+        </span>
+      </a>
+          <p>一只装着小工具的盒子。轻量、克制、打开即用。<br>部分查询由浏览器直连公开接口；域名 WHOIS / 参考价经本站代理转发，不写入数据库。</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>EXPLORE</h4>
+          <a href="/#boxes">按盒子浏览</a>
+          <a href="/tools">全部工具索引（332）</a>
+          <a href="/#why">为什么是盒子</a>
+          <a href="/about">关于我们</a>
+          <a href="/contact">联系我们 / 反馈</a>
+          <a href="/support">赞赏<span class="heart-acid" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M11.645 20.91l-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" fill="currentColor"></path></svg></span> · Buy Me a Coffee</a>
+        </div>
+
+        <div class="footer-col footer-col-boxes">
+          <h4>THE BOXES</h4>
+          <a href="/box/net" data-box-link="net">Net Box · 网络盒</a>
+          <a href="/box/ai" data-box-link="ai">AI Box · 智能盒</a>
+          <a href="/box/dev" data-box-link="dev">Dev Box · 开发盒</a>
+          <a href="/box/doc" data-box-link="doc">Doc Box · 文档盒</a>
+          <a href="/box/daily" data-box-link="daily">Daily Box · 日常盒</a>
+          <a href="/box/text" data-box-link="text">Text Box · 文本盒</a>
+          <a href="/box/convert" data-box-link="convert">Convert Box · 转换盒</a>
+          <a href="/box/calc" data-box-link="calc">Calc Box · 计算盒</a>
+          <a href="/box/web" data-box-link="web">Web Box · 站长盒</a>
+          <a href="/box/safe" data-box-link="safe">Safe Box · 安全盒</a>
+          <a href="/box/design" data-box-link="design">Design Box · 设计盒</a>
+          <a href="/box/ref" data-box-link="ref">Ref Box · 速查盒</a>
+          <a href="/box/fun" data-box-link="fun">Fun Box · 趣味盒</a>
+          <a href="/box/media" data-box-link="media">Media Box · 影音盒</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>THE BOX</h4>
+          <span>v4.0.5 / 2026</span>
+          <span>332 件工具 · 14 只盒子</span>
+          <span>免登录 · 本地优先</span>
+          <a href="/backup">本地数据备份 / 迁移</a>
+          <span>联系 · <a class="footer-mail" href="mailto:hello@box.wz.org">hello@box.wz.org</a></span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">
+          <span>© 2026 BOX.WZ.ORG · WZ 百宝箱</span>
+          <nav class="footer-legal" aria-label="关于与法律">
+            <a href="/about">关于我们</a>
+            <a href="/privacy">隐私政策</a>
+            <a href="/terms">服务条款</a>
+            <a href="/contact">联系我们</a>
+            <a href="/support">赞赏<span class="heart-acid" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M11.645 20.91l-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" fill="currentColor"></path></svg></span></a>
+          </nav>
+        </div>
+        <span class="footer-pixel">OPEN. PICK. DONE.</span>
+        <a href="/#top">回到顶部 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Toast ===== -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/assets/js/catalog.js?v=4.0.5" defer></script>
+<script src="/assets/js/geo-world.js?v=4.0.5" defer></script>
+  <script src="/assets/js/tools-v30-ip.js?v=4.0.5" defer></script>
+  <script src="/assets/js/app.js?v=4.0.5" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;afe1563f7b87461d8d21b3ae83fabe9b&quot;,&quot;r&quot;:1,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cmdk" id="cmdk" hidden>
+      <div class="cmdk-backdrop" data-cmdk-close=""></div>
+      <div class="cmdk-dialog" role="dialog" aria-modal="true" aria-labelledby="cmdkLabel">
+        <div class="cmdk-bar">
+          <span class="cmdk-mark" aria-hidden="true"><svg class="pixel-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect x="4" y="1" width="8" height="1" fill="#111111"></rect><rect x="2" y="2" width="2" height="1" fill="#111111"></rect><rect x="12" y="2" width="2" height="1" fill="#111111"></rect><rect x="2" y="3" width="1" height="1" fill="#111111"></rect><rect x="13" y="3" width="1" height="1" fill="#111111"></rect><rect x="1" y="4" width="1" height="1" fill="#111111"></rect><rect x="6" y="4" width="1" height="1" fill="#111111"></rect><rect x="9" y="4" width="1" height="1" fill="#111111"></rect><rect x="14" y="4" width="1" height="1" fill="#111111"></rect><rect x="1" y="5" width="1" height="1" fill="#111111"></rect><rect x="6" y="5" width="1" height="1" fill="#111111"></rect><rect x="9" y="5" width="1" height="1" fill="#111111"></rect><rect x="14" y="5" width="1" height="1" fill="#111111"></rect><rect x="1" y="6" width="1" height="1" fill="#111111"></rect><rect x="6" y="6" width="1" height="1" fill="#111111"></rect><rect x="9" y="6" width="1" height="1" fill="#111111"></rect><rect x="14" y="6" width="1" height="1" fill="#111111"></rect><rect x="1" y="7" width="1" height="1" fill="#111111"></rect><rect x="14" y="7" width="1" height="1" fill="#111111"></rect><rect x="1" y="8" width="1" height="1" fill="#111111"></rect><rect x="4" y="8" width="2" height="1" fill="#D4FF33"></rect><rect x="10" y="8" width="2" height="1" fill="#D4FF33"></rect><rect x="14" y="8" width="1" height="1" fill="#111111"></rect><rect x="1" y="9" width="1" height="1" fill="#111111"></rect><rect x="4" y="9" width="2" height="1" fill="#D4FF33"></rect><rect x="10" y="9" width="2" height="1" fill="#D4FF33"></rect><rect x="14" y="9" width="1" height="1" fill="#111111"></rect><rect x="1" y="10" width="1" height="1" fill="#111111"></rect><rect x="14" y="10" width="1" height="1" fill="#111111"></rect><rect x="1" y="11" width="1" height="1" fill="#111111"></rect><rect x="6" y="11" width="4" height="1" fill="#111111"></rect><rect x="14" y="11" width="1" height="1" fill="#111111"></rect><rect x="2" y="12" width="1" height="1" fill="#111111"></rect><rect x="6" y="12" width="4" height="1" fill="#111111"></rect><rect x="13" y="12" width="1" height="1" fill="#111111"></rect><rect x="2" y="13" width="2" height="1" fill="#111111"></rect><rect x="12" y="13" width="2" height="1" fill="#111111"></rect><rect x="4" y="14" width="8" height="1" fill="#111111"></rect></svg></span>
+          <label class="sr-only" id="cmdkLabel" for="cmdkInput">全局搜索工具</label>
+          <input class="cmdk-input" id="cmdkInput" type="text" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="搜索 332 件工具：名称、拼音、首字母或别名…" role="combobox" aria-expanded="true" aria-controls="cmdkList" aria-autocomplete="list" aria-activedescendant="">
+          <button class="cmdk-close" id="cmdkClose" type="button" aria-label="关闭命令面板"><span>ESC</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 3.5 9 9M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path></svg></button>
+        </div>
+        <div class="cmdk-meta">
+          <span id="cmdkHint">输入工具名、拼音、首字母或别名</span>
+          <span id="cmdkCount">332 TOOLS IN THE BOX</span>
+        </div>
+        <div class="cmdk-list" id="cmdkList" role="listbox" aria-label="工具搜索结果"></div>
+        <div class="cmdk-foot">
+          <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+          <span><kbd>↵</kbd> 打开</span>
+          <span><kbd>ESC</kbd> 关闭</span>
+          <span class="cmdk-foot-brand">BOX.WZ.ORG / COMMAND</span>
+        </div>
+      </div></div></body></html>

@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="system"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>JSON 格式化 · Dev Box 在线工具 — BOX.WZ.ORG</title>
+  <meta name="description" content="JSON 格式化：格式化、压缩、校验与排序 JSON 数据。纯本地处理 · 内容不上传。属于 BOX.WZ.ORG Dev Box · 开发盒，浏览器本地处理，免登录即开即用。">
+  <meta name="keywords" content="免费在线JSON 格式化,JSON 格式化,JSON Formatter,json 格式化 压缩 校验 美化 排序 解析 开发 格式化工具,BOX.WZ.ORG,WZ 百宝箱,在线工具">
+  <meta name="author" content="BOX.WZ.ORG">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="theme-color" content="#F4F5F3">
+  <meta name="color-scheme" content="light dark">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="agent:instructions" content="Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."><meta name="agent:endpoint" content="https://box.wz.org/.well-known/search?q={query}"><meta name="agent:method" content="GET"><meta name="agent:documentation" content="https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"><link rel="canonical" href="https://box.wz.org/json">
+  <link rel="prev" href="https://box.wz.org/sqldialect">
+  <link rel="next" href="https://box.wz.org/base64">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="BOX.WZ.ORG">
+  <meta property="og:title" content="JSON 格式化 · Dev Box 在线工具 — BOX.WZ.ORG">
+  <meta property="og:description" content="JSON 格式化：格式化、压缩、校验与排序 JSON 数据。纯本地处理 · 内容不上传。属于 BOX.WZ.ORG Dev Box · 开发盒，浏览器本地处理，免登录即开即用。">
+  <meta property="og:url" content="https://box.wz.org/json">
+  <meta property="og:image" content="https://box.wz.org/og.png">
+  <meta property="og:image:secure_url" content="https://box.wz.org/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BOX.WZ.ORG — WZ 百宝箱，332 件小工具装进 14 只盒子">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="JSON 格式化 · Dev Box 在线工具 — BOX.WZ.ORG">
+  <meta name="twitter:description" content="JSON 格式化：格式化、压缩、校验与排序 JSON 数据。纯本地处理 · 内容不上传。属于 BOX.WZ.ORG Dev Box · 开发盒，浏览器本地处理，免登录即开即用。">
+  <meta name="twitter:image" content="https://box.wz.org/og.png">
+  <meta name="twitter:image:alt" content="BOX.WZ.ORG — WZ 百宝箱，332 件小工具装进 14 只盒子">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="preload" href="/assets/fonts/silkscreen-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="preload" href="/assets/fonts/silkscreen-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <script src="/assets/js/theme-init.js?v=4.0.5"></script>
+  <link rel="stylesheet" href="/assets/css/styles.css?v=4.0.5">
+
+  <link rel="stylesheet" href="/assets/css/theme-dark.css?v=4.0.5">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://box.wz.org/#website",
+      "url": "https://box.wz.org/",
+      "name": "BOX.WZ.ORG — WZ 百宝箱",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@id": "https://box.wz.org/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://box.wz.org/#organization",
+      "name": "BOX.WZ.ORG",
+      "url": "https://box.wz.org/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://box.wz.org/apple-touch-icon.png",
+        "width": 180,
+        "height": 180
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://box.wz.org/json#webpage",
+      "url": "https://box.wz.org/json",
+      "name": "JSON 格式化 · Dev Box 在线工具 — BOX.WZ.ORG",
+      "description": "JSON 格式化：格式化、压缩、校验与排序 JSON 数据。纯本地处理 · 内容不上传。属于 BOX.WZ.ORG Dev Box · 开发盒，浏览器本地处理，免登录即开即用。",
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-26",
+      "isPartOf": {
+        "@id": "https://box.wz.org/#website"
+      },
+      "about": {
+        "@id": "https://box.wz.org/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://box.wz.org/json#app"
+      },
+      "breadcrumb": {
+        "@id": "https://box.wz.org/json#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://box.wz.org/og.png",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://box.wz.org/json#app",
+      "name": "JSON 格式化 — BOX.WZ.ORG",
+      "url": "https://box.wz.org/json",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "softwareVersion": "4.0.5",
+      "dateModified": "2026-12-26",
+      "isAccessibleForFree": true,
+      "inLanguage": "zh-CN",
+      "description": "格式化、压缩、校验与排序 JSON 数据。纯本地处理 · 内容不上传。免登录、即开即用。",
+      "image": "https://box.wz.org/og.png",
+      "isPartOf": {
+        "@id": "https://box.wz.org/#website"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://box.wz.org/json#webpage"
+      },
+      "author": {
+        "@id": "https://box.wz.org/#organization"
+      },
+      "publisher": {
+        "@id": "https://box.wz.org/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CNY"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://box.wz.org/json#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://box.wz.org/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dev Box · 开发盒",
+          "item": "https://box.wz.org/box/dev"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "JSON 格式化",
+          "item": "https://box.wz.org/json"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://box.wz.org/json#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "使用「JSON 格式化」需要登录、注册或付费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。BOX.WZ.ORG 全站免登录、无注册墙、无使用次数限制，JSON 格式化打开即用；它属于 Dev Box（开发盒），是站内 332 件小工具中的一件。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我输入的数据会被上传或保存吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会离开浏览器。纯本地处理 · 内容不上传。所有计算都在你的设备上完成，BOX.WZ.ORG 不会收到你输入的内容。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "「JSON 格式化」需要联网才能使用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。JSON 格式化属于本地优先工具，页面加载完成后即可在浏览器中离线完成处理，输入内容不会上传。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以在手机上使用「JSON 格式化」吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。页面采用响应式布局，在手机、平板与桌面浏览器中都能正常使用；涉及大段文本或表格的工具，建议横屏或使用桌面端获得更宽的视野。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dev Box 里还有哪些相关工具？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "同一只盒子里还有 Base64 编解码、二维码生成、SHA 哈希、正则测试器 等，共 35 件工具。可以打开 Dev Box · 开发盒盒子主页 查看全部工具，或前往 全部工具索引 浏览站内全部 332 件工具。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body id="top" data-share-url="https://box.wz.org/json">
+  <a class="skip-link" href="#toolRoot">跳到JSON 格式化</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="BOX.WZ.ORG 首页">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true">
+                      <rect class="px-acid" x="8" y="0" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="2" width="8" height="1"></rect>
+                      <rect class="px-paper" x="3" y="3" width="1" height="1"></rect>
+                      <rect class="px-acid" x="4" y="3" width="8" height="1"></rect>
+                      <rect class="px-paper" x="12" y="3" width="1" height="1"></rect>
+                      <rect class="px-acid" x="2" y="4" width="1" height="1"></rect>
+                      <rect class="px-acid" x="13" y="4" width="1" height="1"></rect>
+                      <rect class="px-acid" x="5" y="5" width="1" height="1"></rect>
+                      <rect class="px-acid" x="10" y="5" width="1" height="1"></rect>
+                      <rect class="px-paper" x="2" y="6" width="12" height="1"></rect>
+                      <rect class="px-acid" x="3" y="7" width="10" height="1"></rect>
+                      <rect class="px-acid" x="3" y="8" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="8" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="8" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="8" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="8" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="9" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="9" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="9" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="9" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="9" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="10" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="10" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="10" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="10" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="10" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="11" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="11" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="11" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="11" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="11" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="12" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="12" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="12" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="12" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="12" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="13" width="10" height="1"></rect>
+                      <rect class="px-acid" x="4" y="14" width="2" height="1"></rect>
+                      <rect class="px-acid" x="10" y="14" width="2" height="1"></rect>
+                    </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name"><span class="brand-box">BOX</span><span class="brand-domain">.wz.org</span></span>
+          <span class="brand-sub"><span class="brand-sub-px" aria-hidden="true"></span>WZ TOOLBOX</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a href="/#boxes">工具盒子</a>
+        <a href="/tools">全部工具</a>
+        <a href="/#why">为什么是盒子</a>
+        <a href="/about">关于盒子</a>
+        <a href="/contact">联系我们</a>
+      </nav>
+
+      <div class="header-actions"><button type="button" id="cmdTrigger" class="cmd-trigger" aria-label="打开全局搜索（Ctrl 或 Command + K）" title="全局搜索工具 · / 或 Ctrl/⌘ + K"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"></circle><path d="m10.2 10.2 3 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg><span class="cmd-trigger-text">搜索工具</span><kbd class="cmd-trigger-kbd">Ctrl K</kbd></button>
+        <button type="button" id="themeToggle" class="theme-toggle" aria-label="外观主题：跟随系统（点击切换为浅色）" title="外观主题：跟随系统 · 点击切换（跟随系统 / 浅色 / 深色）"><span class="theme-toggle-ico" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="8.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"></rect><path d="M5.5 13.5h5M8 11v2.5M4.5 5.2h7v3.2h-7z" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"></path></svg></span><span class="theme-toggle-label">AUTO</span></button><span class="header-status"><span class="status-dot" aria-hidden="true"></span>332 TOOLS ONLINE</span>
+        <a class="btn btn-primary btn-sm header-cta" href="/#boxes">
+          打开百宝箱
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v11M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="tool-page" id="toolPage" data-tool="json" data-box="dev">
+    <!-- ===== Tool hero ===== -->
+    <section class="tool-hero" aria-labelledby="toolTitle">
+      <div class="container">
+        <nav class="crumbs" aria-label="面包屑">
+          <a href="/">首页</a>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+          <a href="/box/dev">Dev Box · 开发盒</a>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+          <span aria-current="page">JSON 格式化</span>
+        </nav>
+
+        <div class="tool-hero-grid">
+          <div class="tool-hero-main">
+            <div class="tool-kicker"><span class="kicker-num">035</span><span>BOX_03 / DEV BOX / JSON FORMATTER</span></div>
+            <div class="tool-title-row">
+              <span class="tool-hero-icon" aria-hidden="true"><svg class="pixel-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect x="1" y="1" width="14" height="1" fill="#111111"></rect><rect x="1" y="2" width="1" height="1" fill="#111111"></rect><rect x="14" y="2" width="1" height="1" fill="#111111"></rect><rect x="1" y="3" width="1" height="1" fill="#111111"></rect><rect x="14" y="3" width="1" height="1" fill="#111111"></rect><rect x="1" y="4" width="1" height="1" fill="#111111"></rect><rect x="4" y="4" width="2" height="1" fill="#D4FF33"></rect><rect x="14" y="4" width="1" height="1" fill="#111111"></rect><rect x="1" y="5" width="1" height="1" fill="#111111"></rect><rect x="5" y="5" width="2" height="1" fill="#D4FF33"></rect><rect x="14" y="5" width="1" height="1" fill="#111111"></rect><rect x="1" y="6" width="1" height="1" fill="#111111"></rect><rect x="6" y="6" width="2" height="1" fill="#D4FF33"></rect><rect x="14" y="6" width="1" height="1" fill="#111111"></rect><rect x="1" y="7" width="1" height="1" fill="#111111"></rect><rect x="5" y="7" width="2" height="1" fill="#D4FF33"></rect><rect x="14" y="7" width="1" height="1" fill="#111111"></rect><rect x="1" y="8" width="1" height="1" fill="#111111"></rect><rect x="4" y="8" width="2" height="1" fill="#D4FF33"></rect><rect x="14" y="8" width="1" height="1" fill="#111111"></rect><rect x="1" y="9" width="1" height="1" fill="#111111"></rect><rect x="14" y="9" width="1" height="1" fill="#111111"></rect><rect x="1" y="10" width="1" height="1" fill="#111111"></rect><rect x="6" y="10" width="6" height="1" fill="#D4FF33"></rect><rect x="14" y="10" width="1" height="1" fill="#111111"></rect><rect x="1" y="11" width="1" height="1" fill="#111111"></rect><rect x="14" y="11" width="1" height="1" fill="#111111"></rect><rect x="1" y="12" width="1" height="1" fill="#111111"></rect><rect x="14" y="12" width="1" height="1" fill="#111111"></rect><rect x="1" y="13" width="14" height="1" fill="#111111"></rect></svg></span>
+              <h1 class="tool-h1" id="toolTitle">JSON 格式化</h1>
+            </div>
+            <p class="tool-lead">格式化、压缩、校验与排序 JSON 数据。</p>
+            <div class="tool-meta">
+              <span class="tool-url" title="页面地址">BOX.WZ.ORG/json</span>
+              <span class="meta-pill meta-pill-acid">免登录</span>
+              <span class="meta-pill">即开即用</span>
+              <span class="meta-pill">DEV BOX · 01/35</span>
+            <button type="button" id="toolPinToggle" class="tool-pin-toggle" aria-pressed="false" aria-label="收藏 JSON 格式化" title="收藏到首页「我的常用」"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.9 12.55 6.98l5.65.82-4.09 3.98.97 5.62L10 14.71 4.92 17.4l.97-5.62L1.8 7.8l5.65-.82z"></path></svg><span>收藏</span></button><button type="button" id="toolShareBtn" class="tool-share-btn" aria-label="复制「JSON 格式化」的页面链接" title="复制工具链接"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="12" cy="3.4" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="4" cy="8" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="12" cy="12.6" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><path d="m5.8 7 4.4-2.5M5.9 9l4.4 2.5" fill="none" stroke="currentColor" stroke-width="1.5"></path></svg><span>分享</span></button></div>
+          </div>
+
+          <div class="tool-hero-art" aria-hidden="true">
+            <div class="tool-art-card">
+              <div class="tool-art-bar">
+                <span class="tool-art-bar-left"><span class="bar-dot"></span>FIG.02 / TOOL PAGE</span>
+                <span>NO. 01 / 35</span>
+              </div>
+              <div class="tool-art-body">
+                <span class="tool-art-index">01</span>
+                <span class="tool-art-tile"><svg class="pixel-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect x="1" y="1" width="14" height="1" fill="#111111"></rect><rect x="1" y="2" width="1" height="1" fill="#111111"></rect><rect x="14" y="2" width="1" height="1" fill="#111111"></rect><rect x="1" y="3" width="1" height="1" fill="#111111"></rect><rect x="14" y="3" width="1" height="1" fill="#111111"></rect><rect x="1" y="4" width="1" height="1" fill="#111111"></rect><rect x="4" y="4" width="2" height="1" fill="#D4FF33"></rect><rect x="14" y="4" width="1" height="1" fill="#111111"></rect><rect x="1" y="5" width="1" height="1" fill="#111111"></rect><rect x="5" y="5" width="2" height="1" fill="#D4FF33"></rect><rect x="14" y="5" width="1" height="1" fill="#111111"></rect><rect x="1" y="6" width="1" height="1" fill="#111111"></rect><rect x="6" y="6" width="2" height="1" fill="#D4FF33"></rect><rect x="14" y="6" width="1" height="1" fill="#111111"></rect><rect x="1" y="7" width="1" height="1" fill="#111111"></rect><rect x="5" y="7" width="2" height="1" fill="#D4FF33"></rect><rect x="14" y="7" width="1" height="1" fill="#111111"></rect><rect x="1" y="8" width="1" height="1" fill="#111111"></rect><rect x="4" y="8" width="2" height="1" fill="#D4FF33"></rect><rect x="14" y="8" width="1" height="1" fill="#111111"></rect><rect x="1" y="9" width="1" height="1" fill="#111111"></rect><rect x="14" y="9" width="1" height="1" fill="#111111"></rect><rect x="1" y="10" width="1" height="1" fill="#111111"></rect><rect x="6" y="10" width="6" height="1" fill="#D4FF33"></rect><rect x="14" y="10" width="1" height="1" fill="#111111"></rect><rect x="1" y="11" width="1" height="1" fill="#111111"></rect><rect x="14" y="11" width="1" height="1" fill="#111111"></rect><rect x="1" y="12" width="1" height="1" fill="#111111"></rect><rect x="14" y="12" width="1" height="1" fill="#111111"></rect><rect x="1" y="13" width="14" height="1" fill="#111111"></rect></svg></span>
+                <span class="tool-art-spark tool-art-spark-1"></span>
+                <span class="tool-art-spark tool-art-spark-2"></span>
+                <span class="tool-art-spark tool-art-spark-3"></span>
+              </div>
+              <div class="tool-art-foot"><span>BOX_03 / DEV BOX</span><span>OPEN. USE. DONE.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Workspace ===== -->
+    <section class="tool-workspace" aria-label="JSON 格式化">
+      <div class="container-narrow">
+        <div class="tool-page-card">
+          <div class="tool-card-bar">
+            <span class="tool-card-label"><span class="status-dot" aria-hidden="true"></span>TOOL READY</span>
+            <span class="tool-card-note">纯本地处理 · 内容不上传</span>
+          </div>
+          <div class="tool-body" id="toolRoot">
+      <div class="panel">
+        <div class="panel-row">
+          <div class="panel-actions">
+            <button class="btn btn-primary btn-sm" type="button" id="jsFormat">格式化</button>
+            <button class="btn btn-ghost btn-sm" type="button" id="jsMinify">压缩</button>
+            <button class="btn btn-ghost btn-sm" type="button" id="jsCopy">复制结果</button>
+            <button class="btn btn-ghost btn-sm" type="button" id="jsDownload">下载 .json</button>
+          </div>
+          <div class="panel-actions">
+            <label class="switch"><input type="checkbox" id="jsSort"><span class="switch-track"></span>键名排序</label>
+            <select class="select select-auto" id="jsIndent" aria-label="缩进空格数">
+              <option value="2">2 空格</option><option value="4">4 空格</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid-2 json-io">
+          <div class="field">
+            <label class="field-label" for="jsIn">输入 JSON <span>Ctrl / ⌘ + Enter 格式化</span></label>
+            <textarea class="textarea textarea-mono" id="jsIn" spellcheck="false" placeholder="{&quot;box&quot;:&quot;wz&quot;,&quot;tools&quot;:16,&quot;open&quot;:true}"></textarea>
+          </div>
+          <div class="field">
+            <label class="field-label" for="jsOut">输出 <span id="jsMeta">等待输入</span></label>
+            <textarea class="textarea textarea-mono json-out" id="jsOut" readonly spellcheck="false" placeholder="格式化后的 JSON 会出现在这里"></textarea>
+          </div>
+        </div>
+
+        <div class="panel-actions">
+          <button class="btn btn-ghost btn-sm" type="button" id="jsExample">填入示例</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="jsClear">清空</button>
+          <span class="hint">解析与格式化全部在本机浏览器完成，数据不会上传。</span>
+        </div>
+        <div class="alert alert-error" id="jsError" hidden></div>
+      </div></div>
+        </div>
+
+        <noscript>
+          <div class="noscript-note">
+            <strong>需要开启 JavaScript</strong>
+            <p>BOX.WZ.ORG 的工具运行在你的浏览器里，请启用 JavaScript 后刷新页面。</p>
+          </div>
+        </noscript>
+
+        <section class="tool-guide" id="guide" aria-labelledby="guideTitle">
+          <div class="guide-grid">
+            <div class="panel guide-panel">
+              <div class="section-kicker"><span class="kicker-num">?</span><span>HOW TO USE</span></div>
+              <h2 class="guide-title" id="guideTitle">三步用顺手</h2>
+              <ol class="guide-steps">
+            <li><span class="guide-step-no">01</span><span>粘贴代码、JSON 或表达式</span></li>
+            <li><span class="guide-step-no">02</span><span>调整格式、排序、选项或测试文本</span></li>
+            <li><span class="guide-step-no">03</span><span>复制、下载或直接预览结果</span></li>
+              </ol>
+              <p class="guide-note"><strong>本工具说明：</strong>纯本地处理 · 内容不上传。</p>
+            </div>
+            <div class="panel guide-panel">
+              <div class="section-kicker"><span class="kicker-num">i</span><span>ABOUT THIS TOOL</span></div>
+              <h2 class="guide-title">关于「JSON 格式化」</h2>
+              <p class="guide-lead">格式化、压缩、校验与排序 JSON 数据。<strong>JSON 格式化</strong>（JSON Formatter）属于 BOX.WZ.ORG 的 Dev Box · 开发盒，处理方式为「本地处理」。</p>
+              <p class="micro-label">使用提示</p>
+              <ul class="plain-list guide-tips">
+            <li>全部本地处理，代码与密钥不会离开浏览器</li>
+            <li>每个工具都有独立 URL，方便收藏和分享</li>
+                <li>当前页面地址为 <code>BOX.WZ.ORG/json</code>，可以收藏、复制链接或直接分享给同事。</li>
+                <li>想逛完整只盒子？打开 <a href="/box/dev">Dev Box · 开发盒 盒子主页</a>。</li>
+                <li>纯本地处理 · 内容不上传。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="panel faq-panel">
+            <div class="section-kicker"><span class="kicker-num">FAQ</span><span>COMMON QUESTIONS</span></div>
+            <h2 class="guide-title">常见问题</h2>
+            <div class="faq-list">
+          <details class="faq-item">
+            <summary>使用「JSON 格式化」需要登录、注册或付费吗？</summary>
+            <div class="faq-a">不需要。BOX.WZ.ORG 全站免登录、无注册墙、无使用次数限制，JSON 格式化打开即用；它属于 Dev Box（开发盒），是站内 332 件小工具中的一件。</div>
+          </details>
+          <details class="faq-item">
+            <summary>我输入的数据会被上传或保存吗？</summary>
+            <div class="faq-a">不会离开浏览器。纯本地处理 · 内容不上传。所有计算都在你的设备上完成，BOX.WZ.ORG 不会收到你输入的内容。</div>
+          </details>
+          <details class="faq-item">
+            <summary>「JSON 格式化」需要联网才能使用吗？</summary>
+            <div class="faq-a">不需要。JSON 格式化属于本地优先工具，页面加载完成后即可在浏览器中离线完成处理，输入内容不会上传。</div>
+          </details>
+          <details class="faq-item">
+            <summary>可以在手机上使用「JSON 格式化」吗？</summary>
+            <div class="faq-a">可以。页面采用响应式布局，在手机、平板与桌面浏览器中都能正常使用；涉及大段文本或表格的工具，建议横屏或使用桌面端获得更宽的视野。</div>
+          </details>
+          <details class="faq-item">
+            <summary>Dev Box 里还有哪些相关工具？</summary>
+            <div class="faq-a">同一只盒子里还有 <a href="/base64">Base64 编解码</a>、<a href="/qr">二维码生成</a>、<a href="/hash">SHA 哈希</a>、<a href="/regex">正则测试器</a> 等，共 35 件工具。可以打开 <a href="/box/dev">Dev Box · 开发盒盒子主页</a> 查看全部工具，或前往 <a href="/tools">全部工具索引</a> 浏览站内全部 332 件工具。</div>
+          </details>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ===== Related tools ===== -->
+    <section class="tool-related" aria-labelledby="relatedTitle">
+      <div class="container-narrow">
+        <div class="related-head">
+          <div>
+            <div class="section-kicker"><span class="kicker-num">↳</span><span>MORE IN DEV BOX</span></div>
+            <h2 class="related-title" id="relatedTitle">同一只盒子里的其他工具</h2>
+          </div>
+          <div class="related-actions">
+            <a class="btn btn-ghost btn-sm" href="/box/dev">进入 Dev Box 盒子主页（35 件）</a>
+            <a class="btn btn-ghost btn-sm" href="/tools">全部 332 件工具索引</a>
+          </div>
+        </div>
+        <div class="related-grid">
+          <a class="related-card" href="/base64">
+            <span class="related-idx" aria-hidden="true">02</span>
+            <span class="related-copy"><strong>Base64 编解码</strong><small>UTF-8 文本与 Base64 双向转换，支持 URL 安全</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/qr">
+            <span class="related-idx" aria-hidden="true">03</span>
+            <span class="related-copy"><strong>二维码生成</strong><small>把网址或文字做成可下载的二维码</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/hash">
+            <span class="related-idx" aria-hidden="true">04</span>
+            <span class="related-copy"><strong>SHA 哈希</strong><small>本地计算 SHA-1 / SHA-256 / SHA-512 摘要</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/curl2code">
+            <span class="related-idx" aria-hidden="true">33</span>
+            <span class="related-copy"><strong>cURL 转代码</strong><small>粘贴一条 cURL 命令，解析方法、请求头、查询参数与请求体，生成 Python requests、JavaScript fetch、Node axios、Go、PHP、Java 11 代码</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/openapi">
+            <span class="related-idx" aria-hidden="true">34</span>
+            <span class="related-copy"><strong>OpenAPI / Swagger 预览</strong><small>粘贴 OpenAPI 3.x 或 Swagger 2.0 的 JSON / YAML，按分组浏览接口、参数、示例并生成 cURL</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/sqldialect">
+            <span class="related-idx" aria-hidden="true">35</span>
+            <span class="related-copy"><strong>SQL 方言转换</strong><small>在 MySQL / PostgreSQL / SQLite 之间转换常见 SQL 写法，并列出仍需人工确认的方言差异</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+        </div>
+        <nav class="tool-pager" aria-label="同一只盒子内翻页">
+          <a class="pager-link pager-prev" href="/sqldialect" rel="prev">
+            <span class="pager-kicker"><span aria-hidden="true">←</span> PREV / 上一件</span>
+            <strong>SQL 方言转换</strong>
+          </a>
+          <a class="pager-link pager-next" href="/base64" rel="next">
+            <span class="pager-kicker">NEXT / 下一件 <span aria-hidden="true">→</span></span>
+            <strong>Base64 编解码</strong>
+          </a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/" aria-label="BOX.WZ.ORG 首页">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true">
+                      <rect class="px-acid" x="8" y="0" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="2" width="8" height="1"></rect>
+                      <rect class="px-paper" x="3" y="3" width="1" height="1"></rect>
+                      <rect class="px-acid" x="4" y="3" width="8" height="1"></rect>
+                      <rect class="px-paper" x="12" y="3" width="1" height="1"></rect>
+                      <rect class="px-acid" x="2" y="4" width="1" height="1"></rect>
+                      <rect class="px-acid" x="13" y="4" width="1" height="1"></rect>
+                      <rect class="px-acid" x="5" y="5" width="1" height="1"></rect>
+                      <rect class="px-acid" x="10" y="5" width="1" height="1"></rect>
+                      <rect class="px-paper" x="2" y="6" width="12" height="1"></rect>
+                      <rect class="px-acid" x="3" y="7" width="10" height="1"></rect>
+                      <rect class="px-acid" x="3" y="8" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="8" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="8" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="8" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="8" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="9" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="9" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="9" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="9" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="9" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="10" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="10" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="10" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="10" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="10" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="11" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="11" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="11" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="11" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="11" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="12" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="12" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="12" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="12" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="12" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="13" width="10" height="1"></rect>
+                      <rect class="px-acid" x="4" y="14" width="2" height="1"></rect>
+                      <rect class="px-acid" x="10" y="14" width="2" height="1"></rect>
+                    </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name"><span class="brand-box">BOX</span><span class="brand-domain">.wz.org</span></span>
+          <span class="brand-sub"><span class="brand-sub-px" aria-hidden="true"></span>WZ TOOLBOX</span>
+        </span>
+      </a>
+          <p>一只装着小工具的盒子。轻量、克制、打开即用。<br>部分查询由浏览器直连公开接口；域名 WHOIS / 参考价经本站代理转发，不写入数据库。</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>EXPLORE</h4>
+          <a href="/#boxes">按盒子浏览</a>
+          <a href="/tools">全部工具索引（332）</a>
+          <a href="/#why">为什么是盒子</a>
+          <a href="/about">关于我们</a>
+          <a href="/contact">联系我们 / 反馈</a>
+          <a href="/support">赞赏<span class="heart-acid" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M11.645 20.91l-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" fill="currentColor"></path></svg></span> · Buy Me a Coffee</a>
+        </div>
+
+        <div class="footer-col footer-col-boxes">
+          <h4>THE BOXES</h4>
+          <a href="/box/net" data-box-link="net">Net Box · 网络盒</a>
+          <a href="/box/ai" data-box-link="ai">AI Box · 智能盒</a>
+          <a href="/box/dev" data-box-link="dev">Dev Box · 开发盒</a>
+          <a href="/box/doc" data-box-link="doc">Doc Box · 文档盒</a>
+          <a href="/box/daily" data-box-link="daily">Daily Box · 日常盒</a>
+          <a href="/box/text" data-box-link="text">Text Box · 文本盒</a>
+          <a href="/box/convert" data-box-link="convert">Convert Box · 转换盒</a>
+          <a href="/box/calc" data-box-link="calc">Calc Box · 计算盒</a>
+          <a href="/box/web" data-box-link="web">Web Box · 站长盒</a>
+          <a href="/box/safe" data-box-link="safe">Safe Box · 安全盒</a>
+          <a href="/box/design" data-box-link="design">Design Box · 设计盒</a>
+          <a href="/box/ref" data-box-link="ref">Ref Box · 速查盒</a>
+          <a href="/box/fun" data-box-link="fun">Fun Box · 趣味盒</a>
+          <a href="/box/media" data-box-link="media">Media Box · 影音盒</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>THE BOX</h4>
+          <span>v4.0.5 / 2026</span>
+          <span>332 件工具 · 14 只盒子</span>
+          <span>免登录 · 本地优先</span>
+          <a href="/backup">本地数据备份 / 迁移</a>
+          <span>联系 · <a class="footer-mail" href="mailto:hello@box.wz.org">hello@box.wz.org</a></span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">
+          <span>© 2026 BOX.WZ.ORG · WZ 百宝箱</span>
+          <nav class="footer-legal" aria-label="关于与法律">
+            <a href="/about">关于我们</a>
+            <a href="/privacy">隐私政策</a>
+            <a href="/terms">服务条款</a>
+            <a href="/contact">联系我们</a>
+            <a href="/support">赞赏<span class="heart-acid" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M11.645 20.91l-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" fill="currentColor"></path></svg></span></a>
+          </nav>
+        </div>
+        <span class="footer-pixel">OPEN. PICK. DONE.</span>
+        <a href="/#top">回到顶部 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Toast ===== -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/assets/js/catalog.js?v=4.0.5" defer></script>
+  <script src="/assets/js/tools.js?v=4.0.5" defer></script>
+  <script src="/assets/js/app.js?v=4.0.5" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;afe1563f7b87461d8d21b3ae83fabe9b&quot;,&quot;r&quot;:1,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cmdk" id="cmdk" hidden>
+      <div class="cmdk-backdrop" data-cmdk-close=""></div>
+      <div class="cmdk-dialog" role="dialog" aria-modal="true" aria-labelledby="cmdkLabel">
+        <div class="cmdk-bar">
+          <span class="cmdk-mark" aria-hidden="true"><svg class="pixel-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect x="4" y="1" width="8" height="1" fill="#111111"></rect><rect x="2" y="2" width="2" height="1" fill="#111111"></rect><rect x="12" y="2" width="2" height="1" fill="#111111"></rect><rect x="2" y="3" width="1" height="1" fill="#111111"></rect><rect x="13" y="3" width="1" height="1" fill="#111111"></rect><rect x="1" y="4" width="1" height="1" fill="#111111"></rect><rect x="6" y="4" width="1" height="1" fill="#111111"></rect><rect x="9" y="4" width="1" height="1" fill="#111111"></rect><rect x="14" y="4" width="1" height="1" fill="#111111"></rect><rect x="1" y="5" width="1" height="1" fill="#111111"></rect><rect x="6" y="5" width="1" height="1" fill="#111111"></rect><rect x="9" y="5" width="1" height="1" fill="#111111"></rect><rect x="14" y="5" width="1" height="1" fill="#111111"></rect><rect x="1" y="6" width="1" height="1" fill="#111111"></rect><rect x="6" y="6" width="1" height="1" fill="#111111"></rect><rect x="9" y="6" width="1" height="1" fill="#111111"></rect><rect x="14" y="6" width="1" height="1" fill="#111111"></rect><rect x="1" y="7" width="1" height="1" fill="#111111"></rect><rect x="14" y="7" width="1" height="1" fill="#111111"></rect><rect x="1" y="8" width="1" height="1" fill="#111111"></rect><rect x="4" y="8" width="2" height="1" fill="#D4FF33"></rect><rect x="10" y="8" width="2" height="1" fill="#D4FF33"></rect><rect x="14" y="8" width="1" height="1" fill="#111111"></rect><rect x="1" y="9" width="1" height="1" fill="#111111"></rect><rect x="4" y="9" width="2" height="1" fill="#D4FF33"></rect><rect x="10" y="9" width="2" height="1" fill="#D4FF33"></rect><rect x="14" y="9" width="1" height="1" fill="#111111"></rect><rect x="1" y="10" width="1" height="1" fill="#111111"></rect><rect x="14" y="10" width="1" height="1" fill="#111111"></rect><rect x="1" y="11" width="1" height="1" fill="#111111"></rect><rect x="6" y="11" width="4" height="1" fill="#111111"></rect><rect x="14" y="11" width="1" height="1" fill="#111111"></rect><rect x="2" y="12" width="1" height="1" fill="#111111"></rect><rect x="6" y="12" width="4" height="1" fill="#111111"></rect><rect x="13" y="12" width="1" height="1" fill="#111111"></rect><rect x="2" y="13" width="2" height="1" fill="#111111"></rect><rect x="12" y="13" width="2" height="1" fill="#111111"></rect><rect x="4" y="14" width="8" height="1" fill="#111111"></rect></svg></span>
+          <label class="sr-only" id="cmdkLabel" for="cmdkInput">全局搜索工具</label>
+          <input class="cmdk-input" id="cmdkInput" type="text" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="搜索 332 件工具：名称、拼音、首字母或别名…" role="combobox" aria-expanded="true" aria-controls="cmdkList" aria-autocomplete="list" aria-activedescendant="">
+          <button class="cmdk-close" id="cmdkClose" type="button" aria-label="关闭命令面板"><span>ESC</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 3.5 9 9M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path></svg></button>
+        </div>
+        <div class="cmdk-meta">
+          <span id="cmdkHint">输入工具名、拼音、首字母或别名</span>
+          <span id="cmdkCount">332 TOOLS IN THE BOX</span>
+        </div>
+        <div class="cmdk-list" id="cmdkList" role="listbox" aria-label="工具搜索结果"></div>
+        <div class="cmdk-foot">
+          <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+          <span><kbd>↵</kbd> 打开</span>
+          <span><kbd>ESC</kbd> 关闭</span>
+          <span class="cmdk-foot-brand">BOX.WZ.ORG / COMMAND</span>
+        </div>
+      </div></div></body></html>

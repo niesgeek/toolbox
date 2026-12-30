@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="system"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>DNS 检测 · Net Box 在线工具 — BOX.WZ.ORG</title>
+  <meta name="description" content="DNS 检测：DNS 工作台：记录总览、3 家公共解析器传播比对、CNAME 解析链、NS / SOA、DNSSEC 与 SPF / DMARC / DKIM / MX 邮件体检。属于 BOX.WZ.ORG Net Box · 网络盒，浏览器直连公开接口，免登录即开即用。">
+  <meta name="keywords" content="免费在线DNS 检测,DNS 检测,DNS Workbench,dns 域名 解析 记录 mx txt ns cname aaaa caa soa srv ptr https svcb dnskey ds 域名检测 生效 传播 比对 dnssec dkim spf dmarc mta-sts tlsrpt bimi dns查询 dns检测 工作台,BOX.WZ.ORG,WZ 百宝箱,在线工具">
+  <meta name="author" content="BOX.WZ.ORG">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="theme-color" content="#F4F5F3">
+  <meta name="color-scheme" content="light dark">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="agent:instructions" content="Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."><meta name="agent:endpoint" content="https://box.wz.org/.well-known/search?q={query}"><meta name="agent:method" content="GET"><meta name="agent:documentation" content="https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"><link rel="canonical" href="https://box.wz.org/dns">
+  <link rel="prev" href="https://box.wz.org/ip">
+  <link rel="next" href="https://box.wz.org/speed">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="BOX.WZ.ORG">
+  <meta property="og:title" content="DNS 检测 · Net Box 在线工具 — BOX.WZ.ORG">
+  <meta property="og:description" content="DNS 检测：DNS 工作台：记录总览、3 家公共解析器传播比对、CNAME 解析链、NS / SOA、DNSSEC 与 SPF / DMARC / DKIM / MX 邮件体检。属于 BOX.WZ.ORG Net Box · 网络盒，浏览器直连公开接口，免登录即开即用。">
+  <meta property="og:url" content="https://box.wz.org/dns">
+  <meta property="og:image" content="https://box.wz.org/og.png">
+  <meta property="og:image:secure_url" content="https://box.wz.org/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BOX.WZ.ORG — WZ 百宝箱，332 件小工具装进 14 只盒子">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DNS 检测 · Net Box 在线工具 — BOX.WZ.ORG">
+  <meta name="twitter:description" content="DNS 检测：DNS 工作台：记录总览、3 家公共解析器传播比对、CNAME 解析链、NS / SOA、DNSSEC 与 SPF / DMARC / DKIM / MX 邮件体检。属于 BOX.WZ.ORG Net Box · 网络盒，浏览器直连公开接口，免登录即开即用。">
+  <meta name="twitter:image" content="https://box.wz.org/og.png">
+  <meta name="twitter:image:alt" content="BOX.WZ.ORG — WZ 百宝箱，332 件小工具装进 14 只盒子">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="preload" href="/assets/fonts/silkscreen-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="preload" href="/assets/fonts/silkscreen-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <script src="/assets/js/theme-init.js?v=4.0.5"></script>
+  <link rel="stylesheet" href="/assets/css/styles.css?v=4.0.5">
+
+  <link rel="stylesheet" href="/assets/css/dns-tool.css?v=4.0.5">
+  <link rel="stylesheet" href="/assets/css/theme-dark.css?v=4.0.5">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://box.wz.org/#website",
+      "url": "https://box.wz.org/",
+      "name": "BOX.WZ.ORG — WZ 百宝箱",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@id": "https://box.wz.org/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://box.wz.org/#organization",
+      "name": "BOX.WZ.ORG",
+      "url": "https://box.wz.org/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://box.wz.org/apple-touch-icon.png",
+        "width": 180,
+        "height": 180
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://box.wz.org/dns#webpage",
+      "url": "https://box.wz.org/dns",
+      "name": "DNS 检测 · Net Box 在线工具 — BOX.WZ.ORG",
+      "description": "DNS 检测：DNS 工作台：记录总览、3 家公共解析器传播比对、CNAME 解析链、NS / SOA、DNSSEC 与 SPF / DMARC / DKIM / MX 邮件体检。属于 BOX.WZ.ORG Net Box · 网络盒，浏览器直连公开接口，免登录即开即用。",
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-26",
+      "isPartOf": {
+        "@id": "https://box.wz.org/#website"
+      },
+      "about": {
+        "@id": "https://box.wz.org/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://box.wz.org/dns#app"
+      },
+      "breadcrumb": {
+        "@id": "https://box.wz.org/dns#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://box.wz.org/og.png",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://box.wz.org/dns#app",
+      "name": "DNS 检测 — BOX.WZ.ORG",
+      "url": "https://box.wz.org/dns",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "softwareVersion": "4.0.5",
+      "dateModified": "2026-12-26",
+      "isAccessibleForFree": true,
+      "inLanguage": "zh-CN",
+      "description": "DNS 工作台：记录总览、3 家公共解析器传播比对、CNAME 解析链、NS / SOA、DNSSEC 与 SPF / DMARC / DKIM / MX 邮件体检。直连 AliDNS / Google / Cloudflare DoH，受阻时本站 Worker 同源兜底 · 支持 16 种记录类型 · 附 dig 文本与 JSON / Markdown 导出。免登录、即开即用。",
+      "image": "https://box.wz.org/og.png",
+      "isPartOf": {
+        "@id": "https://box.wz.org/#website"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://box.wz.org/dns#webpage"
+      },
+      "author": {
+        "@id": "https://box.wz.org/#organization"
+      },
+      "publisher": {
+        "@id": "https://box.wz.org/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CNY"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://box.wz.org/dns#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://box.wz.org/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Net Box · 网络盒",
+          "item": "https://box.wz.org/box/net"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "DNS 检测",
+          "item": "https://box.wz.org/dns"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://box.wz.org/dns#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "使用「DNS 检测」需要登录、注册或付费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。BOX.WZ.ORG 全站免登录、无注册墙、无使用次数限制，DNS 检测打开即用；它属于 Net Box（网络盒），是站内 332 件小工具中的一件。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我输入的数据会被上传或保存吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "该工具需要联网获取公开数据：直连 AliDNS / Google / Cloudflare DoH，受阻时本站 Worker 同源兜底 · 支持 16 种记录类型 · 附 dig 文本与 JSON / Markdown 导出。请求优先由浏览器直连对应公开接口；直连受阻时会经本站 Cloudflare Worker（/api/domain/*）同源兜底，不写入本站数据库；请不要输入敏感信息。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "「DNS 检测」需要联网才能使用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "需要联网。DNS 检测优先由浏览器直连公开接口，直连受阻时自动回退到本站同源 Worker 兜底；网络不可用时请稍后重试。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以在手机上使用「DNS 检测」吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。页面采用响应式布局，在手机、平板与桌面浏览器中都能正常使用；涉及大段文本或表格的工具，建议横屏或使用桌面端获得更宽的视野。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Net Box 里还有哪些相关工具？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "同一只盒子里还有 IP 查询、网络测速、UA 解析、CIDR 子网计算 等，共 20 件工具。可以打开 Net Box · 网络盒盒子主页 查看全部工具，或前往 全部工具索引 浏览站内全部 332 件工具。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body id="top" data-share-url="https://box.wz.org/dns">
+  <a class="skip-link" href="#toolRoot">跳到DNS 检测</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="BOX.WZ.ORG 首页">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true">
+                      <rect class="px-acid" x="8" y="0" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="2" width="8" height="1"></rect>
+                      <rect class="px-paper" x="3" y="3" width="1" height="1"></rect>
+                      <rect class="px-acid" x="4" y="3" width="8" height="1"></rect>
+                      <rect class="px-paper" x="12" y="3" width="1" height="1"></rect>
+                      <rect class="px-acid" x="2" y="4" width="1" height="1"></rect>
+                      <rect class="px-acid" x="13" y="4" width="1" height="1"></rect>
+                      <rect class="px-acid" x="5" y="5" width="1" height="1"></rect>
+                      <rect class="px-acid" x="10" y="5" width="1" height="1"></rect>
+                      <rect class="px-paper" x="2" y="6" width="12" height="1"></rect>
+                      <rect class="px-acid" x="3" y="7" width="10" height="1"></rect>
+                      <rect class="px-acid" x="3" y="8" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="8" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="8" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="8" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="8" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="9" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="9" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="9" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="9" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="9" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="10" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="10" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="10" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="10" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="10" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="11" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="11" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="11" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="11" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="11" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="12" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="12" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="12" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="12" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="12" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="13" width="10" height="1"></rect>
+                      <rect class="px-acid" x="4" y="14" width="2" height="1"></rect>
+                      <rect class="px-acid" x="10" y="14" width="2" height="1"></rect>
+                    </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name"><span class="brand-box">BOX</span><span class="brand-domain">.wz.org</span></span>
+          <span class="brand-sub"><span class="brand-sub-px" aria-hidden="true"></span>WZ TOOLBOX</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a href="/#boxes">工具盒子</a>
+        <a href="/tools">全部工具</a>
+        <a href="/#why">为什么是盒子</a>
+        <a href="/about">关于盒子</a>
+        <a href="/contact">联系我们</a>
+      </nav>
+
+      <div class="header-actions"><button type="button" id="cmdTrigger" class="cmd-trigger" aria-label="打开全局搜索（Ctrl 或 Command + K）" title="全局搜索工具 · / 或 Ctrl/⌘ + K"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"></circle><path d="m10.2 10.2 3 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg><span class="cmd-trigger-text">搜索工具</span><kbd class="cmd-trigger-kbd">Ctrl K</kbd></button>
+        <button type="button" id="themeToggle" class="theme-toggle" aria-label="外观主题：跟随系统（点击切换为浅色）" title="外观主题：跟随系统 · 点击切换（跟随系统 / 浅色 / 深色）"><span class="theme-toggle-ico" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="8.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"></rect><path d="M5.5 13.5h5M8 11v2.5M4.5 5.2h7v3.2h-7z" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"></path></svg></span><span class="theme-toggle-label">AUTO</span></button><span class="header-status"><span class="status-dot" aria-hidden="true"></span>332 TOOLS ONLINE</span>
+        <a class="btn btn-primary btn-sm header-cta" href="/#boxes">
+          打开百宝箱
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v11M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="tool-page" id="toolPage" data-tool="dns" data-box="net">
+    <!-- ===== Tool hero ===== -->
+    <section class="tool-hero" aria-labelledby="toolTitle">
+      <div class="container">
+        <nav class="crumbs" aria-label="面包屑">
+          <a href="/">首页</a>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+          <a href="/box/net">Net Box · 网络盒</a>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+          <span aria-current="page">DNS 检测</span>
+        </nav>
+
+        <div class="tool-hero-grid">
+          <div class="tool-hero-main">
+            <div class="tool-kicker"><span class="kicker-num">002</span><span>BOX_01 / NET BOX / DNS WORKBENCH</span></div>
+            <div class="tool-title-row">
+              <span class="tool-hero-icon" aria-hidden="true"><svg class="pixel-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect x="5" y="1" width="6" height="1" fill="#111111"></rect><rect x="3" y="2" width="2" height="1" fill="#111111"></rect><rect x="11" y="2" width="2" height="1" fill="#111111"></rect><rect x="2" y="3" width="1" height="1" fill="#111111"></rect><rect x="13" y="3" width="1" height="1" fill="#111111"></rect><rect x="1" y="4" width="1" height="1" fill="#111111"></rect><rect x="6" y="4" width="4" height="1" fill="#D4FF33"></rect><rect x="14" y="4" width="1" height="1" fill="#111111"></rect><rect x="1" y="5" width="1" height="1" fill="#111111"></rect><rect x="5" y="5" width="6" height="1" fill="#D4FF33"></rect><rect x="14" y="5" width="1" height="1" fill="#111111"></rect><rect x="0" y="6" width="1" height="1" fill="#111111"></rect><rect x="4" y="6" width="3" height="1" fill="#D4FF33"></rect><rect x="9" y="6" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="6" width="1" height="1" fill="#111111"></rect><rect x="0" y="7" width="1" height="1" fill="#111111"></rect><rect x="4" y="7" width="3" height="1" fill="#D4FF33"></rect><rect x="7" y="7" width="2" height="1" fill="#111111"></rect><rect x="9" y="7" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="7" width="1" height="1" fill="#111111"></rect><rect x="0" y="8" width="1" height="1" fill="#111111"></rect><rect x="4" y="8" width="3" height="1" fill="#D4FF33"></rect><rect x="7" y="8" width="2" height="1" fill="#111111"></rect><rect x="9" y="8" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="8" width="1" height="1" fill="#111111"></rect><rect x="0" y="9" width="1" height="1" fill="#111111"></rect><rect x="4" y="9" width="3" height="1" fill="#D4FF33"></rect><rect x="9" y="9" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="9" width="1" height="1" fill="#111111"></rect><rect x="0" y="10" width="1" height="1" fill="#111111"></rect><rect x="4" y="10" width="3" height="1" fill="#D4FF33"></rect><rect x="9" y="10" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="10" width="1" height="1" fill="#111111"></rect><rect x="1" y="11" width="1" height="1" fill="#111111"></rect><rect x="5" y="11" width="6" height="1" fill="#D4FF33"></rect><rect x="14" y="11" width="1" height="1" fill="#111111"></rect><rect x="1" y="12" width="1" height="1" fill="#111111"></rect><rect x="6" y="12" width="4" height="1" fill="#D4FF33"></rect><rect x="14" y="12" width="1" height="1" fill="#111111"></rect><rect x="2" y="13" width="1" height="1" fill="#111111"></rect><rect x="13" y="13" width="1" height="1" fill="#111111"></rect><rect x="3" y="14" width="2" height="1" fill="#111111"></rect><rect x="11" y="14" width="2" height="1" fill="#111111"></rect><rect x="5" y="15" width="6" height="1" fill="#111111"></rect></svg></span>
+              <h1 class="tool-h1" id="toolTitle">DNS 检测</h1>
+            </div>
+            <p class="tool-lead">DNS 工作台：记录总览、3 家公共解析器传播比对、CNAME 解析链、NS / SOA、DNSSEC 与 SPF / DMARC / DKIM / MX 邮件体检。</p>
+            <div class="tool-meta">
+              <span class="tool-url" title="页面地址">BOX.WZ.ORG/dns</span>
+              <span class="meta-pill meta-pill-acid">免登录</span>
+              <span class="meta-pill">即开即用</span>
+              <span class="meta-pill">NET BOX · 02/20</span>
+            <button type="button" id="toolPinToggle" class="tool-pin-toggle" aria-pressed="false" aria-label="收藏 DNS 检测" title="收藏到首页「我的常用」"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.9 12.55 6.98l5.65.82-4.09 3.98.97 5.62L10 14.71 4.92 17.4l.97-5.62L1.8 7.8l5.65-.82z"></path></svg><span>收藏</span></button><button type="button" id="toolShareBtn" class="tool-share-btn" aria-label="复制「DNS 检测」的页面链接" title="复制工具链接"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="12" cy="3.4" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="4" cy="8" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="12" cy="12.6" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><path d="m5.8 7 4.4-2.5M5.9 9l4.4 2.5" fill="none" stroke="currentColor" stroke-width="1.5"></path></svg><span>分享</span></button></div>
+          </div>
+
+          <div class="tool-hero-art" aria-hidden="true">
+            <div class="tool-art-card">
+              <div class="tool-art-bar">
+                <span class="tool-art-bar-left"><span class="bar-dot"></span>FIG.02 / TOOL PAGE</span>
+                <span>NO. 02 / 20</span>
+              </div>
+              <div class="tool-art-body">
+                <span class="tool-art-index">02</span>
+                <span class="tool-art-tile"><svg class="pixel-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect x="5" y="1" width="6" height="1" fill="#111111"></rect><rect x="3" y="2" width="2" height="1" fill="#111111"></rect><rect x="11" y="2" width="2" height="1" fill="#111111"></rect><rect x="2" y="3" width="1" height="1" fill="#111111"></rect><rect x="13" y="3" width="1" height="1" fill="#111111"></rect><rect x="1" y="4" width="1" height="1" fill="#111111"></rect><rect x="6" y="4" width="4" height="1" fill="#D4FF33"></rect><rect x="14" y="4" width="1" height="1" fill="#111111"></rect><rect x="1" y="5" width="1" height="1" fill="#111111"></rect><rect x="5" y="5" width="6" height="1" fill="#D4FF33"></rect><rect x="14" y="5" width="1" height="1" fill="#111111"></rect><rect x="0" y="6" width="1" height="1" fill="#111111"></rect><rect x="4" y="6" width="3" height="1" fill="#D4FF33"></rect><rect x="9" y="6" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="6" width="1" height="1" fill="#111111"></rect><rect x="0" y="7" width="1" height="1" fill="#111111"></rect><rect x="4" y="7" width="3" height="1" fill="#D4FF33"></rect><rect x="7" y="7" width="2" height="1" fill="#111111"></rect><rect x="9" y="7" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="7" width="1" height="1" fill="#111111"></rect><rect x="0" y="8" width="1" height="1" fill="#111111"></rect><rect x="4" y="8" width="3" height="1" fill="#D4FF33"></rect><rect x="7" y="8" width="2" height="1" fill="#111111"></rect><rect x="9" y="8" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="8" width="1" height="1" fill="#111111"></rect><rect x="0" y="9" width="1" height="1" fill="#111111"></rect><rect x="4" y="9" width="3" height="1" fill="#D4FF33"></rect><rect x="9" y="9" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="9" width="1" height="1" fill="#111111"></rect><rect x="0" y="10" width="1" height="1" fill="#111111"></rect><rect x="4" y="10" width="3" height="1" fill="#D4FF33"></rect><rect x="9" y="10" width="3" height="1" fill="#D4FF33"></rect><rect x="15" y="10" width="1" height="1" fill="#111111"></rect><rect x="1" y="11" width="1" height="1" fill="#111111"></rect><rect x="5" y="11" width="6" height="1" fill="#D4FF33"></rect><rect x="14" y="11" width="1" height="1" fill="#111111"></rect><rect x="1" y="12" width="1" height="1" fill="#111111"></rect><rect x="6" y="12" width="4" height="1" fill="#D4FF33"></rect><rect x="14" y="12" width="1" height="1" fill="#111111"></rect><rect x="2" y="13" width="1" height="1" fill="#111111"></rect><rect x="13" y="13" width="1" height="1" fill="#111111"></rect><rect x="3" y="14" width="2" height="1" fill="#111111"></rect><rect x="11" y="14" width="2" height="1" fill="#111111"></rect><rect x="5" y="15" width="6" height="1" fill="#111111"></rect></svg></span>
+                <span class="tool-art-spark tool-art-spark-1"></span>
+                <span class="tool-art-spark tool-art-spark-2"></span>
+                <span class="tool-art-spark tool-art-spark-3"></span>
+              </div>
+              <div class="tool-art-foot"><span>BOX_01 / NET BOX</span><span>OPEN. USE. DONE.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Workspace ===== -->
+    <section class="tool-workspace" aria-label="DNS 检测">
+      <div class="container-narrow">
+        <div class="tool-page-card">
+          <div class="tool-card-bar">
+            <span class="tool-card-label"><span class="status-dot" aria-hidden="true"></span>TOOL READY</span>
+            <span class="tool-card-note">直连 AliDNS / Google / Cloudflare DoH，受阻时本站 Worker 同源兜底 · 支持 16 种记录类型 · 附 dig 文本与 JSON / Markdown 导出</span>
+          </div>
+          <div class="tool-body" id="toolRoot">
+<div class="dnsw">
+  <section class="dnsw-panel dnsw-query-panel" aria-labelledby="dnswQueryTitle">
+    <div class="dnsw-panel-head dnsw-panel-head-tight">
+      <div class="dnsw-head-left">
+        <div class="dnsw-kicker">BOX.WZ.ORG / DNS WORKBENCH / 3 SOURCES</div>
+        <h2 class="dnsw-h2" id="dnswQueryTitle">查一个域名，或者一个 IP</h2>
+      </div>
+      <span class="dnsw-panel-tag">只读 · 直连优先 · 受阻同源兜底</span>
+    </div>
+    <form class="dnsw-form" id="dnswForm" novalidate>
+      <div class="dnsw-input-row">
+        <span class="dnsw-input-glyph" aria-hidden="true">DNS://</span>
+        <label class="dnsw-sr" for="dnswInput">域名或 IP 地址</label>
+        <input class="dnsw-input" id="dnswInput" type="text" placeholder="example.com / 8.8.8.8" spellcheck="false" autocomplete="off" autocapitalize="off" inputmode="url">
+        <button class="btn btn-primary dnsw-submit" id="dnswSubmit" type="submit">解析</button>
+      </div>
+    </form>
+    <div class="dnsw-type-row" id="dnswTypes" role="group" aria-label="记录类型"><button class="dnsw-type-chip is-active" type="button" data-dnsw-type="ALL" aria-pressed="true" title="8 类常用记录一次铺开" aria-disabled="false">全部</button><button class="dnsw-type-chip" type="button" data-dnsw-type="A" aria-pressed="false" title="IPv4 地址" aria-disabled="false">A</button><button class="dnsw-type-chip" type="button" data-dnsw-type="AAAA" aria-pressed="false" title="IPv6 地址" aria-disabled="false">AAAA</button><button class="dnsw-type-chip" type="button" data-dnsw-type="CNAME" aria-pressed="false" title="别名指向" aria-disabled="false">CNAME</button><button class="dnsw-type-chip" type="button" data-dnsw-type="MX" aria-pressed="false" title="谁在收信 · 优先级" aria-disabled="false">MX</button><button class="dnsw-type-chip" type="button" data-dnsw-type="TXT" aria-pressed="false" title="SPF / 验证 / 任意文本" aria-disabled="false">TXT</button><button class="dnsw-type-chip" type="button" data-dnsw-type="NS" aria-pressed="false" title="权威服务器委派" aria-disabled="false">NS</button><button class="dnsw-type-chip" type="button" data-dnsw-type="SOA" aria-pressed="false" title="区域原点与刷新参数" aria-disabled="false">SOA</button><button class="dnsw-type-chip" type="button" data-dnsw-type="CAA" aria-pressed="false" title="谁能签发证书" aria-disabled="false">CAA</button><button class="dnsw-type-chip" type="button" data-dnsw-type="SRV" aria-pressed="false" title="服务位置记录" aria-disabled="false">SRV</button><button class="dnsw-type-chip" type="button" data-dnsw-type="PTR" aria-pressed="false" title="反向解析" aria-disabled="false">PTR</button><button class="dnsw-type-chip" type="button" data-dnsw-type="HTTPS" aria-pressed="false" title="HTTPS / SVCB 服务绑定" aria-disabled="false">HTTPS</button><button class="dnsw-type-chip" type="button" data-dnsw-type="SVCB" aria-pressed="false" title="服务绑定记录" aria-disabled="false">SVCB</button><button class="dnsw-type-chip" type="button" data-dnsw-type="TLSA" aria-pressed="false" title="DANE 证书绑定" aria-disabled="false">TLSA</button><button class="dnsw-type-chip" type="button" data-dnsw-type="SSHFP" aria-pressed="false" title="SSH 主机指纹" aria-disabled="false">SSHFP</button><button class="dnsw-type-chip" type="button" data-dnsw-type="DS" aria-pressed="false" title="DNSSEC 委托签名" aria-disabled="false">DS</button><button class="dnsw-type-chip" type="button" data-dnsw-type="DNSKEY" aria-pressed="false" title="DNSSEC 公钥" aria-disabled="false">DNSKEY</button></div>
+    <div class="dnsw-quick"><span class="dnsw-quick-label">试试</span><button class="dnsw-chip" type="button" data-dnsw-sample="example.com">example.com</button><button class="dnsw-chip" type="button" data-dnsw-sample="cloudflare.com">cloudflare.com</button><button class="dnsw-chip" type="button" data-dnsw-sample="github.com">github.com</button><button class="dnsw-chip" type="button" data-dnsw-sample="google.com">google.com</button><button class="dnsw-chip" type="button" data-dnsw-sample="BOX.WZ.ORG">BOX.WZ.ORG</button><button class="dnsw-chip" type="button" data-dnsw-sample="8.8.8.8">8.8.8.8</button></div>
+    <div class="dnsw-history-row">
+      <span class="dnsw-quick-label">最近</span>
+      <div class="dnsw-history" id="dnswHistory"><button class="dnsw-chip" type="button" data-dnsw-history="0" title="再次查询 example.com">example.com<em>ALL</em></button></div>
+      <button class="dnsw-textbtn" id="dnswHistoryClear" type="button">清空</button>
+    </div>
+    <div class="dnsw-error" id="dnswError" role="alert" hidden></div>
+    <div class="dnsw-loading" id="dnswLoading" role="status" hidden><span class="dnsw-px" aria-hidden="true"><i></i><i></i><i></i></span><span id="dnswLoadingText">正在向公共 DoH 查询 8 类常用记录…</span></div>
+  </section>
+
+  <div class="dnsw-result" id="dnswResult">
+    <section class="dnsw-hero-panel" id="dnswHero" aria-live="polite">
+      <div class="dnsw-hero-main">
+        <div class="dnsw-hero-kicker"><span class="dnsw-pill dnsw-pill-acid">DNS · ALL</span><span class="dnsw-hero-kicker-txt">DOMAIN → RECORDS / BOX.WZ.ORG</span></div>
+        <div class="dnsw-hero-domain-line"><h2 class="dnsw-hero-domain" id="dnswHeroTarget">example.com</h2></div>
+        <div class="dnsw-badges" id="dnswHeroBadges"><span class="dnsw-pill dnsw-pill-acid">NOERROR</span><span class="dnsw-pill dnsw-pill-ghost">ALL · 8 类</span><span class="dnsw-pill dnsw-pill-ghost">阿里 AliDNS · 1143 ms</span><span class="dnsw-pill dnsw-pill-ghost">6 / 8 类命中</span><span class="dnsw-pill dnsw-pill-ghost">10 条记录</span><span class="dnsw-pill dnsw-pill-ghost">最小 TTL 300s</span></div>
+        <div class="dnsw-hero-meta" id="dnswHeroMeta">一次铺开 8 类常用记录 · 主解析器 阿里 AliDNS · 总耗时 1763 ms</div>
+      </div>
+      <div class="dnsw-hero-actions">
+        <button class="dnsw-act" type="button" id="dnswCopyTarget">复制目标</button>
+        <button class="dnsw-act" type="button" id="dnswCopySummary">复制摘要</button>
+        <button class="dnsw-act" type="button" id="dnswCopyHeroLink">分享链接</button>
+      </div></section>
+
+    <section class="dnsw-panel dnsw-state-panel" id="dnswStatePanel" hidden></section>
+
+    <section class="dnsw-panel" id="dnswLedgerPanel">
+      <div class="dnsw-sec-head">
+        <span class="dnsw-sec-no">03</span><h3 class="dnsw-h3">记录总览</h3>
+        <span class="dnsw-sec-note" id="dnswLedgerMeta">6 类命中 · 10 条记录 · 最小 TTL 300s</span>
+      </div>
+      <div id="dnswLedgerBody"><section class="dnsw-type-block" data-type="A">
+      <div class="dnsw-type-head">
+        <div class="dnsw-type-title"><span class="dnsw-type-badge dnsw-type-badge-lg">A</span><span class="dnsw-type-desc">IPv4 地址</span><span class="dnsw-type-count">2 条</span></div>
+        <button class="dnsw-btn-mini" type="button" data-dnsw-copy-block="A">复制本组</button>
+      </div>
+      <ul class="dnsw-rec-list"><li class="dnsw-rec">
+      <div class="dnsw-rec-main"><span class="dnsw-type-badge">A</span><div class="dnsw-rec-text"><a class="dnsw-ip-link" href="/ip?q=104.20.23.154" title="在 IP 情报工作台查看">104.20.23.154</a></div></div>
+      <div class="dnsw-rec-side"><span class="dnsw-rec-ttl">TTL 300s · 5m</span><button class="dnsw-copy-mini" type="button" data-dnsw-copy="104.20.23.154">复制</button></div>
+    </li><li class="dnsw-rec">
+      <div class="dnsw-rec-main"><span class="dnsw-type-badge">A</span><div class="dnsw-rec-text"><a class="dnsw-ip-link" href="/ip?q=172.66.147.243" title="在 IP 情报工作台查看">172.66.147.243</a></div></div>
+      <div class="dnsw-rec-side"><span class="dnsw-rec-ttl">TTL 300s · 5m</span><button class="dnsw-copy-mini" type="button" data-dnsw-copy="172.66.147.243">复制</button></div>
+    </li></ul>
+    </section><section class="dnsw-type-block" data-type="AAAA">
+      <div class="dnsw-type-head">
+        <div class="dnsw-type-title"><span class="dnsw-type-badge dnsw-type-badge-lg">AAAA</span><span class="dnsw-type-desc">IPv6 地址</span><span class="dnsw-type-count">2 条</span></div>
+        <button class="dnsw-btn-mini" type="button" data-dnsw-copy-block="AAAA">复制本组</button>
+      </div>
+      <ul class="dnsw-rec-list"><li class="dnsw-rec">
+      <div class="dnsw-rec-main"><span class="dnsw-type-badge">AAAA</span><div class="dnsw-rec-text"><a class="dnsw-ip-link" href="/ip?q=2606%3A4700%3A10%3A%3A6814%3A179a" title="在 IP 情报工作台查看">2606:4700:10::6814:179a</a></div></div>
+      <div class="dnsw-rec-side"><span class="dnsw-rec-ttl">TTL 300s · 5m</span><button class="dnsw-copy-mini" type="button" data-dnsw-copy="2606:4700:10::6814:179a">复制</button></div>
+    </li><li class="dnsw-rec">
+      <div class="dnsw-rec-main"><span class="dnsw-type-badge">AAAA</span><div class="dnsw-rec-text"><a class="dnsw-ip-link" href="/ip?q=2606%3A4700%3A10%3A%3Aac42%3A93f3" title="在 IP 情报工作台查看">2606:4700:10::ac42:93f3</a></div></div>
+      <div class="dnsw-rec-side"><span class="dnsw-rec-ttl">TTL 300s · 5m</span><button class="dnsw-copy-mini" type="button" data-dnsw-copy="2606:4700:10::ac42:93f3">复制</button></div>
+    </li></ul>
+    </section><section class="dnsw-type-block" data-type="MX">
+      <div class="dnsw-type-head">
+        <div class="dnsw-type-title"><span class="dnsw-type-badge dnsw-type-badge-lg">MX</span><span class="dnsw-type-desc">谁在收信 · 优先级</span><span class="dnsw-type-count">1 条</span></div>
+        <button class="dnsw-btn-mini" type="button" data-dnsw-copy-block="MX">复制本组</button>
+      </div>
+      <ul class="dnsw-rec-list"><li class="dnsw-rec">
+      <div class="dnsw-rec-main"><span class="dnsw-type-badge">MX</span><div class="dnsw-rec-text"><span class="dnsw-badge-mini dnsw-badge-warn">Null MX</span> <span class="dnsw-rec-val">不接收邮件（0 .）</span></div></div>
+      <div class="dnsw-rec-side"><span class="dnsw-rec-ttl">TTL 300s · 5m</span><button class="dnsw-copy-mini" type="button" data-dnsw-copy="0 .">复制</button></div>
+    </li></ul>
+    </section><section class="dnsw-type-block" data-type="TXT">
+      <div class="dnsw-type-head">
+        <div class="dnsw-type-title"><span class="dnsw-type-badge dnsw-type-badge-lg">TXT</span><span class="dnsw-type-desc">SPF / 验证 / 任意文本</span><span class="dnsw-type-count">2 条</span></div>
+        <button class="dnsw-btn-mini" type="button" data-dnsw-copy-block="TXT">复制本组</button>
+      </div>
+      <ul class="dnsw-rec-list"><li class="dnsw-rec">
+      <div class="dnsw-rec-main"><span class="dnsw-type-badge">TXT</span><div class="dnsw-rec-text"><span class="dnsw-rec-val dnsw-break">_k2n1y4vw3qtb4skdx9e7dxt97qrmmq9</span></div></div>
+      <div class="dnsw-rec-side"><span class="dnsw-rec-ttl">TTL 300s · 5m</span><button class="dnsw-copy-mini" type="button" data-dnsw-copy="_k2n1y4vw3qtb4skdx9e7dxt97qrmmq9">复制</button></div>
+    </li><li class="dnsw-rec">
+      <div class="dnsw-rec-main"><span class="dnsw-type-badge">TXT</span><div class="dnsw-rec-text"><span class="dnsw-badge-mini dnsw-badge-acid">SPF</span> <span class="dnsw-rec-val dnsw-break">v=spf1 -all</span></div></div>
+      <div class="dnsw-rec-side"><span class="dnsw-rec-ttl">TTL 300s · 5m</span><button class="dnsw-copy-mini" type="button" data-dnsw-copy="v=spf1 -all">复制</button></div>
+    </li></ul>
+    </section><section class="dnsw-type-block" data-type="NS">
+      <div class="dnsw-type-head">
+        <div class="dnsw-type-title"><span class="dnsw-type-badge dnsw-type-badge-lg">NS</span><span class="dnsw-type-desc">权威服务器委派</span><span class="dnsw-type-count">2 条</span></div>
+        <button class="dnsw-btn-mini" type="button" data-dnsw-copy-block="NS">复制本组</button>
+      </div>
+      <ul class="dnsw-rec-list"><li class="dnsw-rec">
+      <div class="dnsw-rec-main"><span class="dnsw-type-badge">NS</span><div class="dnsw-rec-text"><span class="dnsw-rec-val dnsw-break">elliott.ns.cloudflare.com.</span></div></div>
+      <div class="dnsw-rec-side"><span class="dnsw-rec-ttl">TTL 3600s · 1h</span><button class="dnsw-copy-mini" type="button" data-dnsw-copy="elliott.ns.cloudflare.com.">复制</button></div>
+    </li><li class="dnsw-rec">
+      <div class="dnsw-rec-main"><span class="dnsw-type-badge">NS</span><div class="dnsw-rec-text"><span class="dnsw-rec-val dnsw-break">hera.ns.cloudflare.com.</span></div></div>
+      <div class="dnsw-rec-side"><span class="dnsw-rec-ttl">TTL 3600s · 1h</span><button class="dnsw-copy-mini" type="button" data-dnsw-copy="hera.ns.cloudflare.com.">复制</button></div>
+    </li></ul>
+    </section><section class="dnsw-type-block" data-type="SOA">
+      <div class="dnsw-type-head">
+        <div class="dnsw-type-title"><span class="dnsw-type-badge dnsw-type-badge-lg">SOA</span><span class="dnsw-type-desc">区域原点与刷新参数</span><span class="dnsw-type-count">1 条</span></div>
+        <button class="dnsw-btn-mini" type="button" data-dnsw-copy-block="SOA">复制本组</button>
+      </div>
+      <ul class="dnsw-rec-list"><li class="dnsw-rec">
+      <div class="dnsw-rec-main"><span class="dnsw-type-badge">SOA</span><div class="dnsw-rec-text"><span class="dnsw-rec-val">elliott.ns.cloudflare.com · dns.cloudflare.com · serial 2422151317</span></div></div>
+      <div class="dnsw-rec-side"><span class="dnsw-rec-ttl">TTL 1800s · 30m</span><button class="dnsw-copy-mini" type="button" data-dnsw-copy="elliott.ns.cloudflare.com. dns.cloudflare.com. 2422151317 10000 2400 604800 1800">复制</button></div>
+    </li></ul>
+    </section><div class="dnsw-missing"><span class="dnsw-missing-k">未命中</span><code>CNAME</code><code>CAA</code></div></div>
+    </section>
+
+    <section class="dnsw-panel" id="dnswPropPanel">
+      <div class="dnsw-sec-head">
+        <span class="dnsw-sec-no">04</span><h3 class="dnsw-h3">解析传播比对</h3>
+        <span class="dnsw-sec-note" id="dnswPropScope">3 家公共递归 · TTL 不参与比对</span>
+      </div>
+      <div class="dnsw-prop-controls">
+        <label class="dnsw-prop-label" for="dnswPropType">比对类型</label>
+        <select class="dnsw-select" id="dnswPropType"><option value="A">A</option><option value="AAAA">AAAA</option><option value="CNAME">CNAME</option><option value="MX">MX</option><option value="TXT">TXT</option><option value="NS">NS</option><option value="SOA">SOA</option><option value="CAA">CAA</option><option value="SRV">SRV</option><option value="PTR">PTR</option><option value="HTTPS">HTTPS</option><option value="SVCB">SVCB</option><option value="TLSA">TLSA</option><option value="SSHFP">SSHFP</option><option value="DS">DS</option><option value="DNSKEY">DNSKEY</option></select>
+        <button class="dnsw-btn-mini" type="button" id="dnswPropRun">重新比对</button>
+        <label class="dnsw-ext-toggle" title="额外对比 Quad9 与 AdGuard DNS；直连受阻时同样经本站 Worker 同源兜底，部分环境可能显示不可用"><input type="checkbox" id="dnswPropExt"> 扩展对比 +2 家隐私解析器（实验）</label>
+        <span class="dnsw-prop-tip">阿里 / Google / Cloudflare 同一时刻观测到的答案</span>
+      </div>
+      <div id="dnswPropVerdict"><div class="dnsw-prop-banner ok">
+      <div class="dnsw-prop-banner-main"><span class="dnsw-prop-k">PROPAGATION · A</span><b id="dnswPropSummary">3 / 3 家可用 · 答案一致</b></div>
+      <div class="dnsw-prop-banner-chips"><span>平均 712 ms</span><span>3 / 3 家可用</span><span>最小 TTL 185s</span></div>
+    </div></div>
+      <div id="dnswPropGrid" class="dnsw-prop-grid"><div class="dnsw-prop-card" data-resolver="alidns">
+        <div class="dnsw-prop-head">
+          <div class="dnsw-prop-name"><b>阿里 AliDNS</b><small>223.5.5.5 · 中国</small></div>
+          <span class="dnsw-prop-status is-ok">NOERROR</span>
+        </div>
+        <div class="dnsw-prop-meta"><span>387 ms</span><span>2 条</span><span>TTL 299s</span></div>
+        <div class="dnsw-prop-answers"><code>104.20.23.154</code><code>172.66.147.243</code></div>
+        <details class="dnsw-prop-raw"><summary>原始 JSON</summary><pre>{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": {
+    "name": "example.com.",
+    "type": 1
+  },
+  "Answer": [
+    {
+      "name": "example.com.",
+      "TTL": 299,
+      "type": 1,
+      "data": "104.20.23.154"
+    },
+    {
+      "name": "example.com.",
+      "TTL": 299,
+      "type": 1,
+      "data": "172.66.147.243"
+    }
+  ]
+}</pre></details>
+      </div><div class="dnsw-prop-card" data-resolver="google">
+        <div class="dnsw-prop-head">
+          <div class="dnsw-prop-name"><b>Google DNS</b><small>8.8.8.8 · 全球</small></div>
+          <span class="dnsw-prop-status is-ok">NOERROR</span>
+        </div>
+        <div class="dnsw-prop-meta"><span>957 ms</span><span>2 条</span><span>TTL 300s</span></div>
+        <div class="dnsw-prop-answers"><code>172.66.147.243</code><code>104.20.23.154</code></div>
+        <details class="dnsw-prop-raw"><summary>原始 JSON</summary><pre>{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": true,
+  "CD": false,
+  "Question": [
+    {
+      "name": "example.com.",
+      "type": 1
+    }
+  ],
+  "Answer": [
+    {
+      "name": "example.com.",
+      "type": 1,
+      "TTL": 300,
+      "data": "172.66.147.243"
+    },
+    {
+      "name": "example.com.",
+      "type": 1,
+      "TTL": 300,
+      "data": "104.20.23.154"
+    }
+  ],
+  "Comment": "Response from 172.64.32.162."
+}</pre></details>
+      </div><div class="dnsw-prop-card" data-resolver="cloudflare">
+        <div class="dnsw-prop-head">
+          <div class="dnsw-prop-name"><b>Cloudflare</b><small>1.1.1.1 · 全球</small></div>
+          <span class="dnsw-prop-status is-ok">NOERROR</span>
+        </div>
+        <div class="dnsw-prop-meta"><span>791 ms</span><span>2 条</span><span>TTL 185s</span></div>
+        <div class="dnsw-prop-answers"><code>104.20.23.154</code><code>172.66.147.243</code></div>
+        <details class="dnsw-prop-raw"><summary>原始 JSON</summary><pre>{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": true,
+  "CD": false,
+  "Question": [
+    {
+      "name": "example.com",
+      "type": 1
+    }
+  ],
+  "Answer": [
+    {
+      "name": "example.com",
+      "type": 1,
+      "TTL": 185,
+      "data": "104.20.23.154"
+    },
+    {
+      "name": "example.com",
+      "type": 1,
+      "TTL": 185,
+      "data": "172.66.147.243"
+    }
+  ]
+}</pre></details>
+      </div></div>
+      <p class="dnsw-fine">公共递归解析器会受缓存 TTL、线路调度与本地拦截影响；CDN / 负载均衡域名返回不同边缘 IP 属正常现象。答案集合（去 TTL 排序）一致只说明当前观测一致，不代表权威区配置一定正确。请求优先由你的浏览器直连各 DoH 接口；直连受阻时回退到本站 Worker（<code>/api/domain/doh</code>）代为查询同一家解析器，边缘最多缓存 5 分钟。</p>
+    </section>
+
+    <section class="dnsw-panel dnsw-domain-only" id="dnswChainPanel">
+      <div class="dnsw-sec-head">
+        <span class="dnsw-sec-no">05</span><h3 class="dnsw-h3">解析链与 CNAME</h3>
+        <span class="dnsw-sec-note">别名逐跳展开 · 最终 A / AAAA</span>
+      </div>
+      <div id="dnswChainBody" data-dnsw-body=""><div class="dnsw-chain-flow"><span class="dnsw-chain-node is-start">example.com</span><span class="dnsw-chain-arrow" aria-hidden="true">→</span><a class="dnsw-chain-ip" href="/ip?q=104.20.23.154">104.20.23.154</a><a class="dnsw-chain-ip" href="/ip?q=172.66.147.243">172.66.147.243</a><a class="dnsw-chain-ip" href="/ip?q=2606%3A4700%3A10%3A%3A6814%3A179a">2606:4700:10::6814:179a</a><a class="dnsw-chain-ip" href="/ip?q=2606%3A4700%3A10%3A%3Aac42%3A93f3">2606:4700:10::ac42:93f3</a></div>
+      <div class="dnsw-chain-meta"><span>没有 CNAME 别名，直接解析到 4 个地址</span><button class="dnsw-copy-mini" type="button" data-dnsw-copy="example.com -&gt; 104.20.23.154
+example.com -&gt; 172.66.147.243
+example.com -&gt; 2606:4700:10::6814:179a
+example.com -&gt; 2606:4700:10::ac42:93f3">复制解析链</button></div>
+      </div>
+    </section>
+
+    <section class="dnsw-panel dnsw-domain-only" id="dnswNsPanel">
+      <div class="dnsw-sec-head">
+        <span class="dnsw-sec-no">06</span><h3 class="dnsw-h3">NS 委派与 SOA 参数</h3>
+        <span class="dnsw-sec-note">委派路径 · 权威服务器地址 · 区域刷新参数</span>
+      </div>
+      <div id="dnswNsBody" data-dnsw-body=""><div class="dnsw-delegation" id="dnswDelegation">
+      <div class="dnsw-del-step"><span class="dnsw-del-k">根</span><b>.</b><small>根区委派</small></div>
+      <span class="dnsw-chain-arrow" aria-hidden="true">→</span>
+      <div class="dnsw-del-step"><span class="dnsw-del-k">TLD</span><b>.com</b><small>13 台 NS · c.gtld-servers.net / g.gtld-servers.net</small></div>
+      <span class="dnsw-chain-arrow" aria-hidden="true">→</span>
+      <div class="dnsw-del-step is-accent"><span class="dnsw-del-k">ZONE</span><b>example.com</b><small>2 台 NS · Cloudflare DNS</small></div>
+    </div>
+      <div class="dnsw-grid-2 dnsw-ns-grid">
+        <div><h4 class="dnsw-sub-h">NS · 权威服务器与地址</h4><div class="dnsw-ns-list" id="dnswNsList">
+      <div class="dnsw-ns-item"><div class="dnsw-ns-head"><span class="dnsw-ns-name">elliott.ns.cloudflare.com</span><button class="dnsw-copy-mini" type="button" data-dnsw-copy="elliott.ns.cloudflare.com">复制</button></div>
+          <div class="dnsw-ns-ips"><span class="dnsw-ip-chip">108.162.195.228</span><span class="dnsw-ip-chip">172.64.35.228</span><span class="dnsw-ip-chip">162.159.44.228</span><span class="dnsw-ip-chip">2803:f800:50::6ca2:c3e4</span><span class="dnsw-ip-chip">2606:4700:58::a29f:2ce4</span><span class="dnsw-ip-chip">2a06:98c1:50::ac40:23e4</span></div></div><div class="dnsw-ns-item"><div class="dnsw-ns-head"><span class="dnsw-ns-name">hera.ns.cloudflare.com</span><button class="dnsw-copy-mini" type="button" data-dnsw-copy="hera.ns.cloudflare.com">复制</button></div>
+          <div class="dnsw-ns-ips"><span class="dnsw-ip-chip">173.245.58.162</span><span class="dnsw-ip-chip">108.162.192.162</span><span class="dnsw-ip-chip">172.64.32.162</span><span class="dnsw-ip-chip">2803:f800:50::6ca2:c0a2</span><span class="dnsw-ip-chip">2a06:98c1:50::ac40:20a2</span><span class="dnsw-ip-chip">2606:4700:50::adf5:3aa2</span></div></div>
+      
+    </div></div>
+        <div><h4 class="dnsw-sub-h">SOA · 区域参数</h4><div class="dnsw-kv" id="dnswSoaGrid">
+        <div class="dnsw-kv-item"><span>主 NS · MNAME</span><div class="dnsw-kv-v">elliott.ns.cloudflare.com</div></div>
+        <div class="dnsw-kv-item"><span>管理员 · RNAME</span><div class="dnsw-kv-v">dns@cloudflare.com</div></div>
+        <div class="dnsw-kv-item"><span>SERIAL</span><div class="dnsw-kv-v">2422151317</div></div>
+        <div class="dnsw-kv-item"><span>REFRESH · 刷新</span><div class="dnsw-kv-v">10000s <small>2h 47m</small></div></div>
+        <div class="dnsw-kv-item"><span>RETRY · 重试</span><div class="dnsw-kv-v">2400s <small>40m</small></div></div>
+        <div class="dnsw-kv-item"><span>EXPIRE · 过期</span><div class="dnsw-kv-v">604800s <small>7d</small></div></div>
+        <div class="dnsw-kv-item wide"><span>MINIMUM · 负缓存 TTL</span><div class="dnsw-kv-v">1800s <small>30m</small></div></div>
+      </div>
+      <details class="dnsw-soa-raw"><summary>SOA 原文</summary><code>elliott.ns.cloudflare.com. dns.cloudflare.com. 2422151317 10000 2400 604800 1800</code></details></div>
+      </div></div>
+    </section>
+
+    <section class="dnsw-panel dnsw-domain-only" id="dnswDnssecPanel">
+      <div class="dnsw-sec-head">
+        <span class="dnsw-sec-no">07</span><h3 class="dnsw-h3">DNSSEC 链检查</h3>
+        <span class="dnsw-sec-note">DS / DNSKEY / RRSIG / AD 位</span>
+      </div>
+      <div id="dnswDnssecBody" data-dnsw-body="">
+      <div id="dnswDnssecVerdict" class="dnsw-verdict ok">
+        <div class="dnsw-verdict-head"><b>DNSSEC · 信任链检查</b><span class="dnsw-verdict-tag">链完整</span></div>
+        <p class="dnsw-verdict-main">DNSSEC 已启用 · DS 与 DNSKEY 匹配</p>
+        <p class="dnsw-verdict-note">匹配 keyTag 2371 · 验证型解析器 AD=true · 已见 RRSIG 签名 · 区域 example.com</p>
+      </div>
+      <div id="dnswDnssecChain" class="dnsw-secure-chain">
+        <div class="dnsw-secure-step is-ok"><span class="dnsw-secure-k">父区 DS</span><b>1 条 · keyTag 2371</b><small>委托签名存在</small></div>
+        <div class="dnsw-secure-step is-ok"><span class="dnsw-secure-k">区域 DNSKEY</span><b>4 把 · KSK 4 / ZSK 0</b><small>公钥记录存在</small></div>
+        <div class="dnsw-secure-step is-ok"><span class="dnsw-secure-k">RRSIG 签名</span><b>已见 2 条 RRSIG</b><small>GOOG AD=true · CF AD=true</small></div>
+        <div class="dnsw-secure-step is-ok"><span class="dnsw-secure-k">AD 验证位</span><b>AD=true</b><small>GOOG AD=true · CF AD=true</small></div>
+      </div>
+      <details class="dnsw-raw dnsw-secure-details" id="dnswDnssecDetails"><summary>DS / DNSKEY 原始记录（5 条）</summary><div class="dnsw-mini-list"><div class="dnsw-mini-row"><code>DS</code><span class="dnsw-break">2371 13 2 c988ec423e3880eb8dd8a46fe06ca230ee23f35b578d64e78b29c3e1c83d245a</span></div><div class="dnsw-mini-row"><code>DNSKEY · KSK · tag 34505</code><span class="dnsw-break">256 3 13 oJMRESz5E4gYzS/q6XDrvU1qMPYIjCWzJaOau8XNEZeqCYKD5ar0IRd8KqXXFJkqmVfRvMGPmM1x8fGAa2XhSA==</span></div><div class="dnsw-mini-row"><code>DNSKEY · KSK · tag 2371</code><span class="dnsw-break">257 3 13 mdsswUyr3DPW132mOi8V9xESWE8jTo0dxCjjnopKl+GqJxpVXckHAeF+KkxLbxILfDLUT0rAK9iUzy1L53eKGQ==</span></div><div class="dnsw-mini-row"><code>DNSKEY · KSK · tag 36315</code><span class="dnsw-break">256 3 13 MjyZielP0GqniI1+j+wAG/3t0ImDDIlj1CxR0oobkZQHSKH2Fqx6tm2NcYu57POJ83SzCWLkqIjZHS1mh5wbaw==</span></div><div class="dnsw-mini-row"><code>DNSKEY · KSK · tag 9776</code><span class="dnsw-break">256 3 13 kxipjoIbNZDsWqEKaYaGq6fM/XThrRp1ue6AV9R/n3eWxpGCeCWJb47PEEEj/Q6VAYFW/7UFo5mXoZfxKYZa3A==</span></div></div></details></div>
+      <p class="dnsw-fine">只检查 DS / DNSKEY / RRSIG 的存在性、keyTag 匹配与解析器 AD 位，不做密码学验签；「链看起来完整」不等于签名一定有效，完整验证请用 <code>dig +dnssec</code> 或在线 DNSSEC 验证器复核。</p>
+    </section>
+
+    <section class="dnsw-panel dnsw-domain-only" id="dnswMailPanel">
+      <div class="dnsw-sec-head">
+        <span class="dnsw-sec-no">08</span><h3 class="dnsw-h3">邮件与安全体检</h3>
+        <span class="dnsw-sec-note">SPF · DMARC · DKIM · MX · MTA-STS / TLS-RPT / BIMI / CAA</span>
+      </div>
+      <div id="dnswMailBody" data-dnsw-body=""><div id="dnswMailGrid" class="dnsw-mail-grid"><article class="dnsw-verdict ok" data-check="spf">
+      <div class="dnsw-verdict-head"><b>SPF · 发信授权</b><span class="dnsw-verdict-tag">-all 硬拒绝</span></div>
+      <p class="dnsw-verdict-main">SPF -all · 硬拒绝未授权来源</p>
+      <p class="dnsw-verdict-note">约 0 / 10 次 DNS 查询。</p>
+      <code>v=spf1 -all</code>
+      
+    </article><article class="dnsw-verdict ok" data-check="dmarc">
+      <div class="dnsw-verdict-head"><b>DMARC · 伪造处理</b><span class="dnsw-verdict-tag">p=reject</span></div>
+      <p class="dnsw-verdict-main">DMARC p=reject · 拒收</p>
+      <p class="dnsw-verdict-note">未通过对齐的邮件会被拒收，是较严格的策略。 DKIM 严格 · SPF 严格 · pct 100%</p>
+      <code>v=DMARC1;p=reject;sp=reject;adkim=s;aspf=s</code>
+      
+    </article><article class="dnsw-verdict warn" data-check="dkim">
+      <div class="dnsw-verdict-head"><b>DKIM · 公钥选择器</b><span class="dnsw-verdict-tag">空公钥</span></div>
+      <p class="dnsw-verdict-main">发现 10 个空公钥（已吊销）</p>
+      <p class="dnsw-verdict-note">选择器 default、google、selector1、selector2、s1、s2、k1、dkim、mail、20230601 返回 p=（空公钥），未发现可用 DKIM 公钥。</p>
+      
+      <details class="dnsw-verdict-more"><summary>选择器明细（探测 10 个）</summary><div class="dnsw-mini-list"><div class="dnsw-mini-row"><code>default</code><span>空公钥 p=</span></div><div class="dnsw-mini-row"><code>google</code><span>空公钥 p=</span></div><div class="dnsw-mini-row"><code>selector1</code><span>空公钥 p=</span></div><div class="dnsw-mini-row"><code>selector2</code><span>空公钥 p=</span></div><div class="dnsw-mini-row"><code>s1</code><span>空公钥 p=</span></div><div class="dnsw-mini-row"><code>s2</code><span>空公钥 p=</span></div><div class="dnsw-mini-row"><code>k1</code><span>空公钥 p=</span></div><div class="dnsw-mini-row"><code>dkim</code><span>空公钥 p=</span></div><div class="dnsw-mini-row"><code>mail</code><span>空公钥 p=</span></div><div class="dnsw-mini-row"><code>20230601</code><span>空公钥 p=</span></div></div></details>
+    </article><article class="dnsw-verdict muted" data-check="mx">
+      <div class="dnsw-verdict-head"><b>MX · 收信服务器</b><span class="dnsw-verdict-tag">Null MX</span></div>
+      <p class="dnsw-verdict-main">Null MX · 声明不接收邮件</p>
+      <p class="dnsw-verdict-note">0 . 表示该域名明确不接收邮件（RFC 7505）。</p>
+      <code>0 .</code>
+      
+    </article></div>
+      <form id="dnswDkimForm" class="dnsw-dkim-form" novalidate>
+        <label class="dnsw-dkim-label" for="dnswDkimInput">自定义 DKIM 选择器</label>
+        <input id="dnswDkimInput" class="dnsw-dkim-input" type="text" placeholder="例如 20230601" value="" spellcheck="false" autocomplete="off" autocapitalize="off">
+        <button class="dnsw-btn-mini" type="submit">查这个选择器</button>
+        <span class="dnsw-dkim-msg" id="dnswDkimMsg"></span>
+      </form>
+      <h4 class="dnsw-sub-h dnsw-ext-h">扩展检测 · 传输安全与证书授权</h4>
+      <div id="dnswExtGrid" class="dnsw-ext-grid"><div class="dnsw-ext muted" data-check="mta-sts">
+      <div class="dnsw-ext-head"><span class="dnsw-ext-k">MTA-STS</span><span class="dnsw-ext-tag">未发现</span></div>
+      <b class="dnsw-ext-main">未发现 MTA-STS TXT</b>
+      <p class="dnsw-ext-note">未发布 _mta-sts 策略标识；部分服务商会自动尝试 TLS 升级。</p>
+      
+      
+    </div><div class="dnsw-ext muted" data-check="tlsrpt">
+      <div class="dnsw-ext-head"><span class="dnsw-ext-k">TLS-RPT</span><span class="dnsw-ext-tag">未发现</span></div>
+      <b class="dnsw-ext-main">未发现 TLS-RPT 记录</b>
+      <p class="dnsw-ext-note">没有发布 _smtp._tls TXT；TLS 失败报告不会发送到指定邮箱。</p>
+      
+      
+    </div><div class="dnsw-ext muted" data-check="bimi">
+      <div class="dnsw-ext-head"><span class="dnsw-ext-k">BIMI</span><span class="dnsw-ext-tag">未发现</span></div>
+      <b class="dnsw-ext-main">未发现 BIMI 记录</b>
+      <p class="dnsw-ext-note">没有发布 default._bimi TXT；部分邮箱不会显示品牌头像。</p>
+      
+      
+    </div><div class="dnsw-ext muted" data-check="caa">
+      <div class="dnsw-ext-head"><span class="dnsw-ext-k">CAA</span><span class="dnsw-ext-tag">未配置</span></div>
+      <b class="dnsw-ext-main">未配置 CAA 记录</b>
+      <p class="dnsw-ext-note">任何公共 CA 都可以为该域名签发证书（仍受域名验证约束）。</p>
+      
+      
+    </div></div>
+      <p class="dnsw-fine">规则判定基于公共 DNS 记录原文：不验证 DKIM 签名有效性、不测试真实投递与黑名单；每张卡片只回答「记录看起来是否齐全」，不能替代真实发信测试。</p></div>
+    </section>
+
+    <section class="dnsw-panel" id="dnswExportPanel">
+      <div class="dnsw-sec-head">
+        <span class="dnsw-sec-no">09</span><h3 class="dnsw-h3">导出、统计与原始回答</h3>
+        <span class="dnsw-sec-note">仅存当前浏览器 · 纯本地生成</span>
+      </div>
+      <div class="dnsw-stats">
+        <div class="dnsw-stat"><span>查询次数</span><b id="dnswStatQ">1</b></div>
+        <div class="dnsw-stat"><span>当前记录</span><b id="dnswStatRecords">10</b></div>
+        <div class="dnsw-stat"><span>DoH 请求</span><b id="dnswStatProbes">31</b></div>
+        <div class="dnsw-stat"><span>平均耗时</span><b id="dnswStatMs">1763 ms</b></div>
+      </div>
+      <div class="dnsw-btn-row">
+        <button class="btn btn-primary" type="button" id="dnswExportJson">复制 JSON</button>
+        <button class="btn btn-ghost" type="button" id="dnswDownloadJson">下载 JSON</button>
+        <button class="btn btn-ghost" type="button" id="dnswExportMd">复制 Markdown</button>
+        <button class="btn btn-ghost" type="button" id="dnswCopyDig" data-dnsw-copy-dig="1">复制 dig 文本</button>
+        <button class="btn btn-ghost" type="button" id="dnswCopyLink">复制分享链接</button>
+      </div>
+      <div class="dnsw-dig">
+        <div class="dnsw-dig-head"><span>DIG STYLE OUTPUT</span><button class="dnsw-copy-mini" type="button" data-dnsw-copy-dig="1">复制</button></div>
+        <pre id="dnswDigText">;; BOX.WZ.ORG DNS Workbench v3.1.0
+;; target: example.com  type: ALL
+;; time: 2026-12-30T01:38:02.096Z
+
+;; A via 阿里 AliDNS (223.5.5.5)  status NOERROR  1143ms
+example.com.	300	IN	A	104.20.23.154
+example.com.	300	IN	A	172.66.147.243
+
+;; AAAA via 阿里 AliDNS (223.5.5.5)  status NOERROR  1454ms
+example.com.	300	IN	AAAA	2606:4700:10::6814:179a
+example.com.	300	IN	AAAA	2606:4700:10::ac42:93f3
+
+;; CNAME via 阿里 AliDNS (223.5.5.5)  status NOERROR  1762ms
+; no CNAME answers
+
+;; MX via 阿里 AliDNS (223.5.5.5)  status NOERROR  1508ms
+example.com.	300	IN	MX	0 .
+
+;; TXT via 阿里 AliDNS (223.5.5.5)  status NOERROR  1323ms
+example.com.	300	IN	TXT	"_k2n1y4vw3qtb4skdx9e7dxt97qrmmq9"
+example.com.	300	IN	TXT	"v=spf1 -all"
+
+;; NS via 阿里 AliDNS (223.5.5.5)  status NOERROR  1583ms
+example.com.	3600	IN	NS	elliott.ns.cloudflare.com.
+example.com.	3600	IN	NS	hera.ns.cloudflare.com.
+
+;; SOA via 阿里 AliDNS (223.5.5.5)  status NOERROR  1654ms
+example.com.	1800	IN	SOA	elliott.ns.cloudflare.com. dns.cloudflare.com. 2422151317 10000 2400 604800 1800
+
+;; CAA via 阿里 AliDNS (223.5.5.5)  status NOERROR  1693ms
+; no CAA answers
+</pre>
+      </div>
+      <details class="dnsw-raw" id="dnswRawBox">
+        <summary>原始 DoH 回答（JSON）</summary>
+        <div id="dnswRawList"><details class="dnsw-raw-item">
+      <summary><span class="dnsw-type-badge">A</span> 阿里 AliDNS · NOERROR · 1143 ms · 2 条</summary>
+      <div class="dnsw-raw-body"><button class="dnsw-btn-mini" type="button" data-dnsw-copy-raw="A">复制 JSON</button><pre>{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": {
+    "name": "example.com.",
+    "type": 1
+  },
+  "Answer": [
+    {
+      "name": "example.com.",
+      "TTL": 300,
+      "type": 1,
+      "data": "104.20.23.154"
+    },
+    {
+      "name": "example.com.",
+      "TTL": 300,
+      "type": 1,
+      "data": "172.66.147.243"
+    }
+  ]
+}</pre></div>
+    </details><details class="dnsw-raw-item">
+      <summary><span class="dnsw-type-badge">AAAA</span> 阿里 AliDNS · NOERROR · 1454 ms · 2 条</summary>
+      <div class="dnsw-raw-body"><button class="dnsw-btn-mini" type="button" data-dnsw-copy-raw="AAAA">复制 JSON</button><pre>{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": {
+    "name": "example.com.",
+    "type": 28
+  },
+  "Answer": [
+    {
+      "name": "example.com.",
+      "TTL": 300,
+      "type": 28,
+      "data": "2606:4700:10::6814:179a"
+    },
+    {
+      "name": "example.com.",
+      "TTL": 300,
+      "type": 28,
+      "data": "2606:4700:10::ac42:93f3"
+    }
+  ]
+}</pre></div>
+    </details><details class="dnsw-raw-item">
+      <summary><span class="dnsw-type-badge">CNAME</span> 阿里 AliDNS · NOERROR · 1762 ms · 0 条</summary>
+      <div class="dnsw-raw-body"><button class="dnsw-btn-mini" type="button" data-dnsw-copy-raw="CNAME">复制 JSON</button><pre>{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": {
+    "name": "example.com.",
+    "type": 5
+  },
+  "Authority": [
+    {
+      "name": "example.com.",
+      "TTL": 600,
+      "type": 6,
+      "data": "elliott.ns.cloudflare.com. dns.cloudflare.com. 2422151317 10000 2400 604800 1800"
+    }
+  ]
+}</pre></div>
+    </details><details class="dnsw-raw-item">
+      <summary><span class="dnsw-type-badge">MX</span> 阿里 AliDNS · NOERROR · 1508 ms · 1 条</summary>
+      <div class="dnsw-raw-body"><button class="dnsw-btn-mini" type="button" data-dnsw-copy-raw="MX">复制 JSON</button><pre>{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": {
+    "name": "example.com.",
+    "type": 15
+  },
+  "Answer": [
+    {
+      "name": "example.com.",
+      "TTL": 300,
+      "type": 15,
+      "data": "0 ."
+    }
+  ]
+}</pre></div>
+    </details><details class="dnsw-raw-item">
+      <summary><span class="dnsw-type-badge">TXT</span> 阿里 AliDNS · NOERROR · 1323 ms · 2 条</summary>
+      <div class="dnsw-raw-body"><button class="dnsw-btn-mini" type="button" data-dnsw-copy-raw="TXT">复制 JSON</button><pre>{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": {
+    "name": "example.com.",
+    "type": 16
+  },
+  "Answer": [
+    {
+      "name": "example.com.",
+      "TTL": 300,
+      "type": 16,
+      "data": "\"_k2n1y4vw3qtb4skdx9e7dxt97qrmmq9\""
+    },
+    {
+      "name": "example.com.",
+      "TTL": 300,
+      "type": 16,
+      "data": "\"v=spf1 -all\""
+    }
+  ]
+}</pre></div>
+    </details><details class="dnsw-raw-item">
+      <summary><span class="dnsw-type-badge">NS</span> 阿里 AliDNS · NOERROR · 1583 ms · 2 条</summary>
+      <div class="dnsw-raw-body"><button class="dnsw-btn-mini" type="button" data-dnsw-copy-raw="NS">复制 JSON</button><pre>{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": {
+    "name": "example.com.",
+    "type": 2
+  },
+  "Answer": [
+    {
+      "name": "example.com.",
+      "TTL": 3600,
+      "type": 2,
+      "data": "elliott.ns.cloudflare.com."
+    },
+    {
+      "name": "example.com.",
+      "TTL": 3600,
+      "type": 2,
+      "data": "hera.ns.cloudflare.com."
+    }
+  ]
+}</pre></div>
+    </details><details class="dnsw-raw-item">
+      <summary><span class="dnsw-type-badge">SOA</span> 阿里 AliDNS · NOERROR · 1654 ms · 1 条</summary>
+      <div class="dnsw-raw-body"><button class="dnsw-btn-mini" type="button" data-dnsw-copy-raw="SOA">复制 JSON</button><pre>{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": {
+    "name": "example.com.",
+    "type": 6
+  },
+  "Answer": [
+    {
+      "name": "example.com.",
+      "TTL": 1800,
+      "type": 6,
+      "data": "elliott.ns.cloudflare.com. dns.cloudflare.com. 2422151317 10000 2400 604800 1800"
+    }
+  ]
+}</pre></div>
+    </details><details class="dnsw-raw-item">
+      <summary><span class="dnsw-type-badge">CAA</span> 阿里 AliDNS · NOERROR · 1693 ms · 0 条</summary>
+      <div class="dnsw-raw-body"><button class="dnsw-btn-mini" type="button" data-dnsw-copy-raw="CAA">复制 JSON</button><pre>{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": {
+    "name": "example.com.",
+    "type": 257
+  },
+  "Authority": [
+    {
+      "name": "example.com.",
+      "TTL": 600,
+      "type": 6,
+      "data": "elliott.ns.cloudflare.com. dns.cloudflare.com. 2422151317 10000 2400 604800 1800"
+    }
+  ]
+}</pre></div>
+    </details></div>
+      </details>
+      <p class="dnsw-fine" id="dnswFootnote">本站不保存查询内容；最近查询与自定义 DKIM 选择器仅写入本机 <code>localStorage</code>，可随时清空。公共 DoH 直连受阻时经本站 Worker 同源兜底（最多缓存 5 分钟）。</p>
+    </section>
+  </div>
+</div></div>
+        </div>
+
+        <noscript>
+          <div class="noscript-note">
+            <strong>需要开启 JavaScript</strong>
+            <p>BOX.WZ.ORG 的工具运行在你的浏览器里，请启用 JavaScript 后刷新页面。</p>
+          </div>
+        </noscript>
+
+        <section class="tool-guide" id="guide" aria-labelledby="guideTitle">
+          <div class="guide-grid">
+            <div class="panel guide-panel">
+              <div class="section-kicker"><span class="kicker-num">?</span><span>HOW TO USE</span></div>
+              <h2 class="guide-title" id="guideTitle">三步用顺手</h2>
+              <ol class="guide-steps">
+            <li><span class="guide-step-no">01</span><span>粘贴域名、IP、URL 或 HTTP 头</span></li>
+            <li><span class="guide-step-no">02</span><span>选择查询类型或调整参数</span></li>
+            <li><span class="guide-step-no">03</span><span>复制结果或导出数据</span></li>
+              </ol>
+              <p class="guide-note"><strong>本工具说明：</strong>直连 AliDNS / Google / Cloudflare DoH，受阻时本站 Worker 同源兜底 · 支持 16 种记录类型 · 附 dig 文本与 JSON / Markdown 导出。</p>
+            </div>
+            <div class="panel guide-panel">
+              <div class="section-kicker"><span class="kicker-num">i</span><span>ABOUT THIS TOOL</span></div>
+              <h2 class="guide-title">关于「DNS 检测」</h2>
+              <p class="guide-lead">DNS 工作台：记录总览、3 家公共解析器传播比对、CNAME 解析链、NS / SOA、DNSSEC 与 SPF / DMARC / DKIM / MX 邮件体检。<strong>DNS 检测</strong>（DNS Workbench）属于 BOX.WZ.ORG 的 Net Box · 网络盒，处理方式为「浏览器直连公开接口」。</p>
+              <p class="micro-label">使用提示</p>
+              <ul class="plain-list guide-tips">
+            <li>IP 查询与 DNS 工具优先直连公开 DoH（AliDNS / Google / Cloudflare），直连受阻时自动回退到本站同源 Worker 兜底</li>
+            <li>子网、IPv6、URL 与端口工具完全在本地运行</li>
+                <li>当前页面地址为 <code>BOX.WZ.ORG/dns</code>，可以收藏、复制链接或直接分享给同事。</li>
+                <li>想逛完整只盒子？打开 <a href="/box/net">Net Box · 网络盒 盒子主页</a>。</li>
+                <li>直连 AliDNS / Google / Cloudflare DoH，受阻时本站 Worker 同源兜底 · 支持 16 种记录类型 · 附 dig 文本与 JSON / Markdown 导出。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="panel faq-panel">
+            <div class="section-kicker"><span class="kicker-num">FAQ</span><span>COMMON QUESTIONS</span></div>
+            <h2 class="guide-title">常见问题</h2>
+            <div class="faq-list">
+          <details class="faq-item">
+            <summary>使用「DNS 检测」需要登录、注册或付费吗？</summary>
+            <div class="faq-a">不需要。BOX.WZ.ORG 全站免登录、无注册墙、无使用次数限制，DNS 检测打开即用；它属于 Net Box（网络盒），是站内 332 件小工具中的一件。</div>
+          </details>
+          <details class="faq-item">
+            <summary>我输入的数据会被上传或保存吗？</summary>
+            <div class="faq-a">该工具需要联网获取公开数据：直连 AliDNS / Google / Cloudflare DoH，受阻时本站 Worker 同源兜底 · 支持 16 种记录类型 · 附 dig 文本与 JSON / Markdown 导出。请求优先由浏览器直连对应公开接口；直连受阻时会经本站 Cloudflare Worker（/api/domain/*）同源兜底，不写入本站数据库；请不要输入敏感信息。</div>
+          </details>
+          <details class="faq-item">
+            <summary>「DNS 检测」需要联网才能使用吗？</summary>
+            <div class="faq-a">需要联网。DNS 检测优先由浏览器直连公开接口，直连受阻时自动回退到本站同源 Worker 兜底；网络不可用时请稍后重试。</div>
+          </details>
+          <details class="faq-item">
+            <summary>可以在手机上使用「DNS 检测」吗？</summary>
+            <div class="faq-a">可以。页面采用响应式布局，在手机、平板与桌面浏览器中都能正常使用；涉及大段文本或表格的工具，建议横屏或使用桌面端获得更宽的视野。</div>
+          </details>
+          <details class="faq-item">
+            <summary>Net Box 里还有哪些相关工具？</summary>
+            <div class="faq-a">同一只盒子里还有 <a href="/ip">IP 查询</a>、<a href="/speed">网络测速</a>、<a href="/ua">UA 解析</a>、<a href="/cidr">CIDR 子网计算</a> 等，共 20 件工具。可以打开 <a href="/box/net">Net Box · 网络盒盒子主页</a> 查看全部工具，或前往 <a href="/tools">全部工具索引</a> 浏览站内全部 332 件工具。</div>
+          </details>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ===== Related tools ===== -->
+    <section class="tool-related" aria-labelledby="relatedTitle">
+      <div class="container-narrow">
+        <div class="related-head">
+          <div>
+            <div class="section-kicker"><span class="kicker-num">↳</span><span>MORE IN NET BOX</span></div>
+            <h2 class="related-title" id="relatedTitle">同一只盒子里的其他工具</h2>
+          </div>
+          <div class="related-actions">
+            <a class="btn btn-ghost btn-sm" href="/box/net">进入 Net Box 盒子主页（20 件）</a>
+            <a class="btn btn-ghost btn-sm" href="/tools">全部 332 件工具索引</a>
+          </div>
+        </div>
+        <div class="related-grid">
+          <a class="related-card" href="/ip">
+            <span class="related-idx" aria-hidden="true">01</span>
+            <span class="related-copy"><strong>IP 查询</strong><small>IP 情报工作台：归属地、ASN、点阵地图、线路画像与 DNS 批量查询</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/speed">
+            <span class="related-idx" aria-hidden="true">03</span>
+            <span class="related-copy"><strong>网络测速</strong><small>测一测当前线路的延迟、下载与上传速度</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/ua">
+            <span class="related-idx" aria-hidden="true">04</span>
+            <span class="related-copy"><strong>UA 解析</strong><small>一眼看懂当前浏览器、系统与设备</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/cidr">
+            <span class="related-idx" aria-hidden="true">05</span>
+            <span class="related-copy"><strong>CIDR 子网计算</strong><small>输入 IP/CIDR，算出网段、掩码、广播地址与可用主机范围</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/harview">
+            <span class="related-idx" aria-hidden="true">19</span>
+            <span class="related-copy"><strong>HAR 性能分析</strong><small>导入浏览器导出的 .har 文件，查看请求耗时瀑布图、状态码、响应头与慢请求排行</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a class="related-card" href="/hdrcmp">
+            <span class="related-idx" aria-hidden="true">20</span>
+            <span class="related-copy"><strong>HTTP 响应头对比</strong><small>粘贴两组 HTTP 响应头，逐项高亮新增、缺失与值变化的字段，快速定位缓存与安全头差异</small></span>
+            <span class="related-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+        </div>
+        <nav class="tool-pager" aria-label="同一只盒子内翻页">
+          <a class="pager-link pager-prev" href="/ip" rel="prev">
+            <span class="pager-kicker"><span aria-hidden="true">←</span> PREV / 上一件</span>
+            <strong>IP 查询</strong>
+          </a>
+          <a class="pager-link pager-next" href="/speed" rel="next">
+            <span class="pager-kicker">NEXT / 下一件 <span aria-hidden="true">→</span></span>
+            <strong>网络测速</strong>
+          </a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/" aria-label="BOX.WZ.ORG 首页">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true">
+                      <rect class="px-acid" x="8" y="0" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="2" width="8" height="1"></rect>
+                      <rect class="px-paper" x="3" y="3" width="1" height="1"></rect>
+                      <rect class="px-acid" x="4" y="3" width="8" height="1"></rect>
+                      <rect class="px-paper" x="12" y="3" width="1" height="1"></rect>
+                      <rect class="px-acid" x="2" y="4" width="1" height="1"></rect>
+                      <rect class="px-acid" x="13" y="4" width="1" height="1"></rect>
+                      <rect class="px-acid" x="5" y="5" width="1" height="1"></rect>
+                      <rect class="px-acid" x="10" y="5" width="1" height="1"></rect>
+                      <rect class="px-paper" x="2" y="6" width="12" height="1"></rect>
+                      <rect class="px-acid" x="3" y="7" width="10" height="1"></rect>
+                      <rect class="px-acid" x="3" y="8" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="8" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="8" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="8" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="8" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="9" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="9" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="9" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="9" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="9" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="10" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="10" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="10" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="10" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="10" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="11" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="11" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="11" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="11" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="11" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="12" width="1" height="1"></rect>
+                      <rect class="px-paper" x="4" y="12" width="3" height="1"></rect>
+                      <rect class="px-acid" x="7" y="12" width="2" height="1"></rect>
+                      <rect class="px-paper" x="9" y="12" width="3" height="1"></rect>
+                      <rect class="px-acid" x="12" y="12" width="1" height="1"></rect>
+                      <rect class="px-acid" x="3" y="13" width="10" height="1"></rect>
+                      <rect class="px-acid" x="4" y="14" width="2" height="1"></rect>
+                      <rect class="px-acid" x="10" y="14" width="2" height="1"></rect>
+                    </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name"><span class="brand-box">BOX</span><span class="brand-domain">.wz.org</span></span>
+          <span class="brand-sub"><span class="brand-sub-px" aria-hidden="true"></span>WZ TOOLBOX</span>
+        </span>
+      </a>
+          <p>一只装着小工具的盒子。轻量、克制、打开即用。<br>部分查询由浏览器直连公开接口；域名 WHOIS / 参考价经本站代理转发，不写入数据库。</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>EXPLORE</h4>
+          <a href="/#boxes">按盒子浏览</a>
+          <a href="/tools">全部工具索引（332）</a>
+          <a href="/#why">为什么是盒子</a>
+          <a href="/about">关于我们</a>
+          <a href="/contact">联系我们 / 反馈</a>
+          <a href="/support">赞赏<span class="heart-acid" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M11.645 20.91l-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" fill="currentColor"></path></svg></span> · Buy Me a Coffee</a>
+        </div>
+
+        <div class="footer-col footer-col-boxes">
+          <h4>THE BOXES</h4>
+          <a href="/box/net" data-box-link="net">Net Box · 网络盒</a>
+          <a href="/box/ai" data-box-link="ai">AI Box · 智能盒</a>
+          <a href="/box/dev" data-box-link="dev">Dev Box · 开发盒</a>
+          <a href="/box/doc" data-box-link="doc">Doc Box · 文档盒</a>
+          <a href="/box/daily" data-box-link="daily">Daily Box · 日常盒</a>
+          <a href="/box/text" data-box-link="text">Text Box · 文本盒</a>
+          <a href="/box/convert" data-box-link="convert">Convert Box · 转换盒</a>
+          <a href="/box/calc" data-box-link="calc">Calc Box · 计算盒</a>
+          <a href="/box/web" data-box-link="web">Web Box · 站长盒</a>
+          <a href="/box/safe" data-box-link="safe">Safe Box · 安全盒</a>
+          <a href="/box/design" data-box-link="design">Design Box · 设计盒</a>
+          <a href="/box/ref" data-box-link="ref">Ref Box · 速查盒</a>
+          <a href="/box/fun" data-box-link="fun">Fun Box · 趣味盒</a>
+          <a href="/box/media" data-box-link="media">Media Box · 影音盒</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>THE BOX</h4>
+          <span>v4.0.5 / 2026</span>
+          <span>332 件工具 · 14 只盒子</span>
+          <span>免登录 · 本地优先</span>
+          <a href="/backup">本地数据备份 / 迁移</a>
+          <span>联系 · <a class="footer-mail" href="mailto:hello@box.wz.org">hello@box.wz.org</a></span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">
+          <span>© 2026 BOX.WZ.ORG · WZ 百宝箱</span>
+          <nav class="footer-legal" aria-label="关于与法律">
+            <a href="/about">关于我们</a>
+            <a href="/privacy">隐私政策</a>
+            <a href="/terms">服务条款</a>
+            <a href="/contact">联系我们</a>
+            <a href="/support">赞赏<span class="heart-acid" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M11.645 20.91l-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" fill="currentColor"></path></svg></span></a>
+          </nav>
+        </div>
+        <span class="footer-pixel">OPEN. PICK. DONE.</span>
+        <a href="/#top">回到顶部 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Toast ===== -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/assets/js/catalog.js?v=4.0.5" defer></script>
+<script src="/assets/js/tools-v31-dns.js?v=4.0.5" defer></script>
+  <script src="/assets/js/app.js?v=4.0.5" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;afe1563f7b87461d8d21b3ae83fabe9b&quot;,&quot;r&quot;:1,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cmdk" id="cmdk" hidden>
+      <div class="cmdk-backdrop" data-cmdk-close=""></div>
+      <div class="cmdk-dialog" role="dialog" aria-modal="true" aria-labelledby="cmdkLabel">
+        <div class="cmdk-bar">
+          <span class="cmdk-mark" aria-hidden="true"><svg class="pixel-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect x="4" y="1" width="8" height="1" fill="#111111"></rect><rect x="2" y="2" width="2" height="1" fill="#111111"></rect><rect x="12" y="2" width="2" height="1" fill="#111111"></rect><rect x="2" y="3" width="1" height="1" fill="#111111"></rect><rect x="13" y="3" width="1" height="1" fill="#111111"></rect><rect x="1" y="4" width="1" height="1" fill="#111111"></rect><rect x="6" y="4" width="1" height="1" fill="#111111"></rect><rect x="9" y="4" width="1" height="1" fill="#111111"></rect><rect x="14" y="4" width="1" height="1" fill="#111111"></rect><rect x="1" y="5" width="1" height="1" fill="#111111"></rect><rect x="6" y="5" width="1" height="1" fill="#111111"></rect><rect x="9" y="5" width="1" height="1" fill="#111111"></rect><rect x="14" y="5" width="1" height="1" fill="#111111"></rect><rect x="1" y="6" width="1" height="1" fill="#111111"></rect><rect x="6" y="6" width="1" height="1" fill="#111111"></rect><rect x="9" y="6" width="1" height="1" fill="#111111"></rect><rect x="14" y="6" width="1" height="1" fill="#111111"></rect><rect x="1" y="7" width="1" height="1" fill="#111111"></rect><rect x="14" y="7" width="1" height="1" fill="#111111"></rect><rect x="1" y="8" width="1" height="1" fill="#111111"></rect><rect x="4" y="8" width="2" height="1" fill="#D4FF33"></rect><rect x="10" y="8" width="2" height="1" fill="#D4FF33"></rect><rect x="14" y="8" width="1" height="1" fill="#111111"></rect><rect x="1" y="9" width="1" height="1" fill="#111111"></rect><rect x="4" y="9" width="2" height="1" fill="#D4FF33"></rect><rect x="10" y="9" width="2" height="1" fill="#D4FF33"></rect><rect x="14" y="9" width="1" height="1" fill="#111111"></rect><rect x="1" y="10" width="1" height="1" fill="#111111"></rect><rect x="14" y="10" width="1" height="1" fill="#111111"></rect><rect x="1" y="11" width="1" height="1" fill="#111111"></rect><rect x="6" y="11" width="4" height="1" fill="#111111"></rect><rect x="14" y="11" width="1" height="1" fill="#111111"></rect><rect x="2" y="12" width="1" height="1" fill="#111111"></rect><rect x="6" y="12" width="4" height="1" fill="#111111"></rect><rect x="13" y="12" width="1" height="1" fill="#111111"></rect><rect x="2" y="13" width="2" height="1" fill="#111111"></rect><rect x="12" y="13" width="2" height="1" fill="#111111"></rect><rect x="4" y="14" width="8" height="1" fill="#111111"></rect></svg></span>
+          <label class="sr-only" id="cmdkLabel" for="cmdkInput">全局搜索工具</label>
+          <input class="cmdk-input" id="cmdkInput" type="text" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="搜索 332 件工具：名称、拼音、首字母或别名…" role="combobox" aria-expanded="true" aria-controls="cmdkList" aria-autocomplete="list" aria-activedescendant="">
+          <button class="cmdk-close" id="cmdkClose" type="button" aria-label="关闭命令面板"><span>ESC</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 3.5 9 9M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path></svg></button>
+        </div>
+        <div class="cmdk-meta">
+          <span id="cmdkHint">输入工具名、拼音、首字母或别名</span>
+          <span id="cmdkCount">332 TOOLS IN THE BOX</span>
+        </div>
+        <div class="cmdk-list" id="cmdkList" role="listbox" aria-label="工具搜索结果"></div>
+        <div class="cmdk-foot">
+          <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+          <span><kbd>↵</kbd> 打开</span>
+          <span><kbd>ESC</kbd> 关闭</span>
+          <span class="cmdk-foot-brand">BOX.WZ.ORG / COMMAND</span>
+        </div>
+      </div></div></body></html>
