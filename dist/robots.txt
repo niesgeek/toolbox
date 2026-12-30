@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://box.wz.org/sitemap.xml
+Sitemap: https://cfi.ccwu.cc/sitemap.xml

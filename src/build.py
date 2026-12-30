@@ -17,7 +17,7 @@ DIST = SRC.parent / "dist"
 VERSION = "1.3.0"
 SITE_NAME = "WZ 百宝箱"
 SITE_DOMAIN = "BOX.WZ.ORG"
-SITE_URL = "https://box.wz.org"  # change to your own domain before deploying
+SITE_URL = "https://cfi.ccwu.cc"
 
 BOXES = json.loads((SRC / "catalog.json").read_text(encoding="utf-8"))
 ALL_TOOLS = [(b, t) for b in BOXES for t in b["tools"]]
