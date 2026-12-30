@@ -1,0 +1,12 @@
+name = "cfi-toolbox"
+main = "worker.js"
+compatibility_date = "2025-12-01"
+
+# public/ 静态站由 Workers Static Assets 托管，worker.js 只处理 /api/domain/*
+[assets]
+directory = "./public"
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+
+[vars]
+TOOLBOX_API_ORIGIN = "https://box.wz.org"
